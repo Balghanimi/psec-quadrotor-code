@@ -1,0 +1,83 @@
+\begin{table}[htbp]
+\centering
+\caption{Dual-regime benchmark, nominal plant. Mean over five disturbance phase offsets; standard deviations are below the last digit shown except where noted in the text. All surfaces use the identical control law and the identical maximum-gain cap $\alpha+\beta=24$.}
+\label{tab:s1}
+\begin{tabular}{lrrr}
+\toprule
+Surface & Peak torque & Steady-state RMS & Chattering \\
+ & (\si{\milli\newton\metre}) & (\si{\milli\radian}) & (\si{\newton\metre\per\second}) \\
+\midrule
+Linear $c=8$ & 132.0 & 1.7627 & 0.05 \\
+Linear $c=10$ & 158.4 & 1.6217 & 0.05 \\
+Linear $c=12$ & 184.8 & 1.4759 & 0.05 \\
+Linear $c=14$ & 211.2 & 1.3391 & 0.05 \\
+Linear $c=16$ & 237.6 & 1.2168 & 0.05 \\
+Linear $c=18$ & 264.0 & 1.1097 & 0.05 \\
+Linear $c=20$ & 290.4 & 1.0167 & 0.05 \\
+Linear $c=24$ & 343.2 & 0.8657 & 0.05 \\
+Linear $c=28$ & 396.0 & 0.7503 & 0.05 \\
+Terminal & 212.6 & 0.1659 & 0.05 \\
+Terminal (tuned) & 195.8 & 0.0089 & 0.96 \\
+Nonsingular terminal & 375.6 & 1.5533 & 0.05 \\
+Nonsingular terminal (tuned) & 950.5 & 0.8754 & 0.05 \\
+\midrule
+\textbf{PSEC (proposed)} & 145.1 & 0.8657 & 0.05 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Dual-regime benchmark with a \SI{30}{\percent} inertia increase applied to the plant but not to the controller model. Mean over five disturbance phase offsets. All surfaces use the identical control law and the identical maximum-gain cap $\alpha+\beta=24$.}
+\label{tab:s2}
+\begin{tabular}{lrrr}
+\toprule
+Surface & Peak torque & Steady-state RMS & Chattering \\
+ & (\si{\milli\newton\metre}) & (\si{\milli\radian}) & (\si{\newton\metre\per\second}) \\
+\midrule
+Linear $c=8$ & 132.0 & 2.3487 & 0.07 \\
+Linear $c=10$ & 158.4 & 2.1681 & 0.07 \\
+Linear $c=12$ & 184.8 & 1.9756 & 0.07 \\
+Linear $c=14$ & 211.2 & 1.7924 & 0.07 \\
+Linear $c=16$ & 237.6 & 1.6275 & 0.07 \\
+Linear $c=18$ & 264.0 & 1.4828 & 0.07 \\
+Linear $c=20$ & 290.4 & 1.3571 & 0.07 \\
+Linear $c=24$ & 343.2 & 1.1531 & 0.07 \\
+Linear $c=28$ & 396.0 & 0.9975 & 0.07 \\
+Terminal & 212.6 & 0.2441 & 0.07 \\
+Terminal (tuned) & 195.8 & 0.0149 & 0.58 \\
+Nonsingular terminal & 374.5 & 1.9809 & 0.07 \\
+Nonsingular terminal (tuned) & 950.5 & 1.1678 & 0.07 \\
+\midrule
+\textbf{PSEC (proposed)} & 152.7 & 1.1531 & 0.07 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Dual-regime benchmark with additive measurement noise (\SI{1}{\milli\radian} attitude, \SI{5}{\milli\radian\per\second} rate). Reported as a limitation: the margin over the constant-slope family narrows. Mean over five disturbance phase offsets. All surfaces use the identical control law and the identical maximum-gain cap $\alpha+\beta=24$.}
+\label{tab:s4}
+\begin{tabular}{lrrr}
+\toprule
+Surface & Peak torque & Steady-state RMS & Chattering \\
+ & (\si{\milli\newton\metre}) & (\si{\milli\radian}) & (\si{\newton\metre\per\second}) \\
+\midrule
+Linear $c=8$ & 132.4 & 2.4708 & 11.8 \\
+Linear $c=10$ & 158.9 & 2.3736 & 13.9 \\
+Linear $c=12$ & 185.4 & 2.2788 & 16.1 \\
+Linear $c=14$ & 211.8 & 2.1958 & 18.4 \\
+Linear $c=16$ & 238.3 & 2.1274 & 20.6 \\
+Linear $c=18$ & 264.8 & 2.0726 & 22.8 \\
+Linear $c=20$ & 291.3 & 2.0292 & 24.9 \\
+Linear $c=24$ & 344.2 & 1.9677 & 28.7 \\
+Linear $c=28$ & 397.2 & 1.9283 & 32.2 \\
+Terminal & 213.1 & 1.8389 & 51.9 \\
+Terminal (tuned) & 196.1 & 1.8196 & 69.5 \\
+Nonsingular terminal & 376.0 & 2.2683 & 9.6 \\
+Nonsingular terminal (tuned) & 951.5 & 1.9458 & 30.1 \\
+\midrule
+\textbf{PSEC (proposed)} & 145.5 & 1.9672 & 28.8 \\
+\bottomrule
+\end{tabular}
+\end{table}
