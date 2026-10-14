@@ -1,0 +1,5329 @@
+[
+ {
+  "kind": "approx",
+  "surface": "PSEC",
+  "e0": 0.1,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.0029564999973474837,
+   "att_dot_vs_fd": 0.0005991940742669788,
+   "att_ddot_vs_fd": 0.012058444278167935,
+   "e_dot_true_vs_fd": 0.002864377040195931,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 92.27914179104476,
+  "peak_torque_axis_mNm": [
+   50.9155223880597,
+   50.9155223880597,
+   92.27914179104476
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.7482975216218135,
+  "settle_s": 0.8845000000000001,
+  "well_defined": {
+   "min_cos_theta": 0.9950041652780258,
+   "max_abs_theta": 0.1,
+   "max_abs_phi": 0.1,
+   "max_cond_W": 1.105355590485906,
+   "lambda_min": 0.38613196354735646,
+   "lambda_max": 1.6908169805941382,
+   "max_abs_sin_att_des": 0.06951402198614094
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 107.86651069126731,
+    "e_rms_steady_mrad": 0.5757215864937444,
+    "edot_true_max_transient": 0.5290105108745609,
+    "edot_true_rms_steady": 0.006596777910839919,
+    "sigma_true_0": -1.6096892792457083,
+    "sigma_reg_0": -1.3970149253731343,
+    "sigma_regulated": {
+     "entry_s": 0.23600000000000018,
+     "excursions": [
+      {
+       "start": 0.33600000000000024,
+       "end": 0.3925000000000003,
+       "t_peak": 0.3705000000000003,
+       "peak": 0.05606516324781988,
+       "A_ref_rate_at_peak": 3.713111503646927,
+       "B_euler_coupling_at_peak": -0.0322911809306691,
+       "residual_at_peak": 3.659786963393353
+      }
+     ],
+     "max_abs_after_entry": 0.05606516324781988,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02464725683064066
+    },
+    "sigma_true": {
+     "entry_s": 0.2430000000000002,
+     "excursions": [
+      {
+       "start": 0.2635000000000002,
+       "end": 0.9459999999999512,
+       "t_peak": 0.3855000000000003,
+       "peak": 0.20676555204746858
+      }
+     ],
+     "max_abs_after_entry": 0.20676555204746858,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.028501490444757353
+    },
+    "residual_true_sup_transient": 10.167771546510869,
+    "residual_true_sup_steady": 0.4073996913350578,
+    "residual_impl_sup_transient": 3.672748482948646,
+    "residual_impl_sup_steady": 0.09660532338249889,
+    "A_ref_rate_sup_transient": 3.7227057697878,
+    "B_euler_coupling_sup_transient": 0.27197818609289515,
+    "A_ref_rate_sup_steady": 0.09775563119800737,
+    "B_euler_coupling_sup_steady": 2.1833820742849242e-05,
+    "decomposition_error_sup": 0.10291689266147097,
+    "margin": {
+     "D_transformed_max": 1.854958496342376,
+     "D_transformed_steady_max": 1.8003321992480747,
+     "theorem_min": 0.16107470658372325,
+     "theorem_min_steady": 0.25940204135346523,
+     "layer_min": 0.41107470658372325,
+     "layer_min_after_entry": 0.46123779581361424,
+     "sampling_or_model_residual_sup_after_entry": 3.672748482948646,
+     "realised_lambda_Wd_max": 2.030005674439934
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 113.68473010292884,
+    "e_rms_steady_mrad": 0.45336836199081154,
+    "edot_true_max_transient": 0.4943254464640261,
+    "edot_true_rms_steady": 0.006196899280603747,
+    "sigma_true_0": -1.6399885067586415,
+    "sigma_reg_0": -1.3970149253731343,
+    "sigma_regulated": {
+     "entry_s": 0.3040000000000002,
+     "excursions": [
+      {
+       "start": 0.3855000000000003,
+       "end": 0.6694999999999817,
+       "t_peak": 0.5464999999999952,
+       "peak": 0.19710723233221394,
+       "A_ref_rate_at_peak": 3.4914368497120436,
+       "B_euler_coupling_at_peak": -0.00156757828531662,
+       "residual_at_peak": 3.485602764236152
+      }
+     ],
+     "max_abs_after_entry": 0.19710723233221394,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02038549692869769
+    },
+    "sigma_true": {
+     "entry_s": 0.2775000000000002,
+     "excursions": [
+      {
+       "start": 0.2970000000000002,
+       "end": 0.811499999999966,
+       "t_peak": 0.5454999999999953,
+       "peak": 0.38942620404600925
+      }
+     ],
+     "max_abs_after_entry": 0.38942620404600925,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023447666211480887
+    },
+    "residual_true_sup_transient": 12.005365832121008,
+    "residual_true_sup_steady": 0.3331422393633535,
+    "residual_impl_sup_transient": 4.394996773919642,
+    "residual_impl_sup_steady": 0.07885788735497001,
+    "A_ref_rate_sup_transient": 4.394230342864861,
+    "B_euler_coupling_sup_transient": 0.2500555081581393,
+    "A_ref_rate_sup_steady": 0.07992971775549433,
+    "B_euler_coupling_sup_steady": 2.5051089093731143e-05,
+    "decomposition_error_sup": 0.11102010533105489,
+    "margin": {
+     "D_transformed_max": 1.53243961457577,
+     "D_transformed_steady_max": 1.5003966263544433,
+     "theorem_min": 0.7416086937636139,
+     "theorem_min_steady": 0.7992860725620021,
+     "layer_min": 0.9916086937636139,
+     "layer_min_after_entry": 1.017781301285884,
+     "sampling_or_model_residual_sup_after_entry": 4.394996773919642,
+     "realised_lambda_Wd_max": 2.2655766161057516
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 100.0,
+    "e_rms_steady_mrad": 0.1514957559017512,
+    "edot_true_max_transient": 0.4603586952946386,
+    "edot_true_rms_steady": 0.0009518092390614876,
+    "sigma_true_0": -1.3970149253731343,
+    "sigma_reg_0": -1.3970149253731343,
+    "sigma_regulated": {
+     "entry_s": 0.19100000000000014,
+     "excursions": [],
+     "max_abs_after_entry": 0.04789576702303766,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005314704300794299
+    },
+    "sigma_true": {
+     "entry_s": 0.18700000000000014,
+     "excursions": [],
+     "max_abs_after_entry": 0.048270326980953765,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005316086628947234
+    },
+    "residual_true_sup_transient": 1.5913378116786228,
+    "residual_true_sup_steady": 0.0010366055057681109,
+    "residual_impl_sup_transient": 0.38727678475918914,
+    "residual_impl_sup_steady": 0.00018772846963591855,
+    "A_ref_rate_sup_transient": 0.0,
+    "B_euler_coupling_sup_transient": 0.38048387065395745,
+    "A_ref_rate_sup_steady": 0.0,
+    "B_euler_coupling_sup_steady": 0.00014608411262872158,
+    "decomposition_error_sup": 0.09847464153934382,
+    "margin": {
+     "D_transformed_max": 0.5505020081281758,
+     "D_transformed_steady_max": 0.4014899414919944,
+     "theorem_min": 2.5090963853692836,
+     "theorem_min_steady": 2.77731810531441,
+     "layer_min": 2.7590963853692836,
+     "layer_min_after_entry": 2.8963863107272405,
+     "sampling_or_model_residual_sup_after_entry": 0.35258930750515954,
+     "realised_lambda_Wd_max": 0.5083794360285842
+    }
+   }
+  },
+  "wall_s": 9.63032776900036
+ },
+ {
+  "kind": "approx",
+  "surface": "PSEC",
+  "e0": 0.1,
+  "dt": 0.00025,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.00147825050356154,
+   "att_dot_vs_fd": 0.00029943524833211943,
+   "att_ddot_vs_fd": 0.006028622409354201,
+   "e_dot_true_vs_fd": 0.0014321893225255344,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 92.27914179104476,
+  "peak_torque_axis_mNm": [
+   50.9155223880597,
+   50.9155223880597,
+   92.27914179104476
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.7482529574218716,
+  "settle_s": 0.88475,
+  "well_defined": {
+   "min_cos_theta": 0.9950041652780258,
+   "max_abs_theta": 0.1,
+   "max_abs_phi": 0.1,
+   "max_cond_W": 1.105355590485906,
+   "lambda_min": 0.38613196354735646,
+   "lambda_max": 1.690816505420735,
+   "max_abs_sin_att_des": 0.06956965740509248
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 107.88788418722703,
+    "e_rms_steady_mrad": 0.5756871404052275,
+    "edot_true_max_transient": 0.5290098392995838,
+    "edot_true_rms_steady": 0.006595252213339455,
+    "sigma_true_0": -1.6096892792457083,
+    "sigma_reg_0": -1.3970149253731343,
+    "sigma_regulated": {
+     "entry_s": 0.23600000000000018,
+     "excursions": [
+      {
+       "start": 0.33624999999999067,
+       "end": 0.3929999999999844,
+       "t_peak": 0.37074999999998687,
+       "peak": 0.05623256598744228,
+       "A_ref_rate_at_peak": 3.716454268937263,
+       "B_euler_coupling_at_peak": -0.032255649979992834,
+       "residual_at_peak": 3.673674916658806
+      }
+     ],
+     "max_abs_after_entry": 0.05623256598744228,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02464353433542443
+    },
+    "sigma_true": {
+     "entry_s": 0.2432500000000002,
+     "excursions": [
+      {
+       "start": 0.2634999999999987,
+       "end": 0.9459999999999236,
+       "t_peak": 0.3859999999999852,
+       "peak": 0.20710942775201688
+      }
+     ],
+     "max_abs_after_entry": 0.20710942775201688,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.028497239948026713
+    },
+    "residual_true_sup_transient": 10.188768298545329,
+    "residual_true_sup_steady": 0.4079818918047543,
+    "residual_impl_sup_transient": 3.6857776778707967,
+    "residual_impl_sup_steady": 0.09716895347791832,
+    "A_ref_rate_sup_transient": 3.7259030146410246,
+    "B_euler_coupling_sup_transient": 0.2716895079839114,
+    "A_ref_rate_sup_steady": 0.09774281414463945,
+    "B_euler_coupling_sup_steady": 2.1830906982864097e-05,
+    "decomposition_error_sup": 0.05151727895354563,
+    "margin": {
+     "D_transformed_max": 1.854958496342376,
+     "D_transformed_steady_max": 1.8003321576507225,
+     "theorem_min": 0.16107470658372325,
+     "theorem_min_steady": 0.25940211622869924,
+     "layer_min": 0.41107470658372325,
+     "layer_min_after_entry": 0.46119755602760426,
+     "sampling_or_model_residual_sup_after_entry": 3.6857776778707967,
+     "realised_lambda_Wd_max": 2.0307732377055965
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 113.71214328696362,
+    "e_rms_steady_mrad": 0.45333868574717484,
+    "edot_true_max_transient": 0.4939785300425824,
+    "edot_true_rms_steady": 0.006196060309962401,
+    "sigma_true_0": -1.6399885067586415,
+    "sigma_reg_0": -1.3970149253731343,
+    "sigma_regulated": {
+     "entry_s": 0.3042499999999942,
+     "excursions": [
+      {
+       "start": 0.38524999999998527,
+       "end": 0.669999999999954,
+       "t_peak": 0.5467499999999675,
+       "peak": 0.19804838790935356,
+       "A_ref_rate_at_peak": 3.494930946454026,
+       "B_euler_coupling_at_peak": -0.0015671671457735143,
+       "residual_at_peak": 3.4912217047049627
+      }
+     ],
+     "max_abs_after_entry": 0.19804838790935356,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02038286309498076
+    },
+    "sigma_true": {
+     "entry_s": 0.2777499999999971,
+     "excursions": [
+      {
+       "start": 0.29724999999999496,
+       "end": 0.8117499999999384,
+       "t_peak": 0.5457499999999676,
+       "peak": 0.39079914751757994
+      }
+     ],
+     "max_abs_after_entry": 0.39079914751757994,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02344468085966847
+    },
+    "residual_true_sup_transient": 12.019745098463087,
+    "residual_true_sup_steady": 0.3337043710091946,
+    "residual_impl_sup_transient": 4.408215210922189,
+    "residual_impl_sup_steady": 0.07938162066493581,
+    "A_ref_rate_sup_transient": 4.398462476427429,
+    "B_euler_coupling_sup_transient": 0.24981235296368057,
+    "A_ref_rate_sup_steady": 0.07991987751030742,
+    "B_euler_coupling_sup_steady": 2.5050189206430494e-05,
+    "decomposition_error_sup": 0.055594275265485216,
+    "margin": {
+     "D_transformed_max": 1.53243961457577,
+     "D_transformed_steady_max": 1.5003965710239282,
+     "theorem_min": 0.7416086937636139,
+     "theorem_min_steady": 0.7992861721569291,
+     "layer_min": 0.9916086937636139,
+     "layer_min_after_entry": 1.017759734492667,
+     "sampling_or_model_residual_sup_after_entry": 4.408215210922189,
+     "realised_lambda_Wd_max": 2.267356158357265
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 100.0,
+    "e_rms_steady_mrad": 0.1514953486667272,
+    "edot_true_max_transient": 0.4600600340983909,
+    "edot_true_rms_steady": 0.0009518010441375089,
+    "sigma_true_0": -1.3970149253731343,
+    "sigma_reg_0": -1.3970149253731343,
+    "sigma_regulated": {
+     "entry_s": 0.19100000000000014,
+     "excursions": [],
+     "max_abs_after_entry": 0.04899927902822923,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.0053146780545867195
+    },
+    "sigma_true": {
+     "entry_s": 0.18700000000000014,
+     "excursions": [],
+     "max_abs_after_entry": 0.049318355779237516,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005316053368802442
+    },
+    "residual_true_sup_transient": 1.5881833512594052,
+    "residual_true_sup_steady": 0.001022969947297836,
+    "residual_impl_sup_transient": 0.3836976274573036,
+    "residual_impl_sup_steady": 0.00016683982359666505,
+    "A_ref_rate_sup_transient": 0.0,
+    "B_euler_coupling_sup_transient": 0.3803084997842893,
+    "A_ref_rate_sup_steady": 0.0,
+    "B_euler_coupling_sup_steady": 0.00014605378051637028,
+    "decomposition_error_sup": 0.04923865572781949,
+    "margin": {
+     "D_transformed_max": 0.5505020081281758,
+     "D_transformed_steady_max": 0.401489733279593,
+     "theorem_min": 2.5090963853692836,
+     "theorem_min_steady": 2.7773184800967328,
+     "layer_min": 2.7590963853692836,
+     "layer_min_after_entry": 2.8962865881648696,
+     "sampling_or_model_residual_sup_after_entry": 0.34910783507344,
+     "realised_lambda_Wd_max": 0.5086937989701958
+    }
+   }
+  },
+  "wall_s": 19.416198881000128
+ },
+ {
+  "kind": "exact",
+  "surface": "PSEC",
+  "e0": 0.1,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.009928259709801601,
+   "att_dot_vs_fd": 0.000676481278353458,
+   "att_ddot_vs_fd": 0.04365372353750119,
+   "e_dot_true_vs_fd": 0.009826446389676113,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 194.22314420389708,
+  "peak_torque_axis_mNm": [
+   179.70304228302712,
+   194.22314420389708,
+   56.96038899359974
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.6168302057318438,
+  "settle_s": 0.343,
+  "well_defined": {
+   "min_cos_theta": 0.9950041652780258,
+   "max_abs_theta": 0.1,
+   "max_abs_phi": 0.1,
+   "max_cond_W": 1.105355590485906,
+   "lambda_min": 0.38613196354735646,
+   "lambda_max": 1.7035794354516296,
+   "max_abs_sin_att_des": 0.047470884871068375
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 102.39894865574958,
+    "e_rms_steady_mrad": 0.4661468905855793,
+    "edot_true_max_transient": 0.4708235846536014,
+    "edot_true_rms_steady": 0.005503230988699038,
+    "sigma_true_0": -1.6096892792457083,
+    "sigma_reg_0": -1.6096892792457083,
+    "sigma_regulated": {
+     "entry_s": 0.19900000000000015,
+     "excursions": [],
+     "max_abs_after_entry": 0.04944020256743423,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023536335159353293
+    },
+    "sigma_true": {
+     "entry_s": 0.19900000000000015,
+     "excursions": [],
+     "max_abs_after_entry": 0.04944020256743423,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023536335159353293
+    },
+    "residual_true_sup_transient": 0.3328497256114318,
+    "residual_true_sup_steady": 0.0011760911117372208,
+    "margin": {
+     "D_transformed_max": 1.854958496342376,
+     "D_transformed_steady_max": 1.8002764230393427,
+     "theorem_min": 0.16107470658372325,
+     "theorem_min_steady": 0.2595024385291831,
+     "layer_min": 0.41107470658372325,
+     "layer_min_after_entry": 0.4815699175795465,
+     "sampling_or_model_residual_sup_after_entry": 0.013504869634159977,
+     "realised_lambda_Wd_max": 1.8546805635065804,
+     "certified_layer_margin_after_entry": 0.4680650479453865
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 103.13552426561878,
+    "e_rms_steady_mrad": 0.374480913285024,
+    "edot_true_max_transient": 0.49855656396084336,
+    "edot_true_rms_steady": 0.005155209918701635,
+    "sigma_true_0": -1.6399885067586415,
+    "sigma_reg_0": -1.6399885067586415,
+    "sigma_regulated": {
+     "entry_s": 0.19700000000000015,
+     "excursions": [],
+     "max_abs_after_entry": 0.04907313082921247,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.01954734736003215
+    },
+    "sigma_true": {
+     "entry_s": 0.19700000000000015,
+     "excursions": [],
+     "max_abs_after_entry": 0.04907313082921247,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.01954734736003215
+    },
+    "residual_true_sup_transient": 0.34490356916083265,
+    "residual_true_sup_steady": 0.0010552272279652497,
+    "margin": {
+     "D_transformed_max": 1.53243961457577,
+     "D_transformed_steady_max": 1.5003268917697903,
+     "theorem_min": 0.7416086937636139,
+     "theorem_min_steady": 0.7994115948143774,
+     "layer_min": 0.9916086937636139,
+     "layer_min_after_entry": 1.0271446168873402,
+     "sampling_or_model_residual_sup_after_entry": 0.011802971214677438,
+     "realised_lambda_Wd_max": 2.1172793151501703,
+     "certified_layer_margin_after_entry": 1.0153416456726627
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 100.0,
+    "e_rms_steady_mrad": 0.15149463583176462,
+    "edot_true_max_transient": 0.4441177927881697,
+    "edot_true_rms_steady": 0.0009518752994933169,
+    "sigma_true_0": -1.3970149253731343,
+    "sigma_reg_0": -1.3970149253731343,
+    "sigma_regulated": {
+     "entry_s": 0.19650000000000015,
+     "excursions": [],
+     "max_abs_after_entry": 0.04948274165530947,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.00532383821475978
+    },
+    "sigma_true": {
+     "entry_s": 0.19650000000000015,
+     "excursions": [],
+     "max_abs_after_entry": 0.04948274165530947,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.00532383821475978
+    },
+    "residual_true_sup_transient": 0.09770837113981834,
+    "residual_true_sup_steady": 5.102316784512395e-05,
+    "margin": {
+     "D_transformed_max": 0.5505020081281758,
+     "D_transformed_steady_max": 0.4012276038568146,
+     "theorem_min": 2.5090963853692836,
+     "theorem_min_steady": 2.777790313057734,
+     "layer_min": 2.7590963853692836,
+     "layer_min_after_entry": 2.9383902211876327,
+     "sampling_or_model_residual_sup_after_entry": 0.009466881704156827,
+     "realised_lambda_Wd_max": 0.5422830571523068,
+     "certified_layer_margin_after_entry": 2.9289233394834757
+    }
+   }
+  },
+  "wall_s": 14.049155822000102
+ },
+ {
+  "kind": "exact",
+  "surface": "PSEC",
+  "e0": 0.1,
+  "dt": 0.00025,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.004964127480022729,
+   "att_dot_vs_fd": 0.00033797491478443353,
+   "att_ddot_vs_fd": 0.021824640893691738,
+   "e_dot_true_vs_fd": 0.004913099945617172,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 194.22314420389708,
+  "peak_torque_axis_mNm": [
+   179.70304228302712,
+   194.22314420389708,
+   56.96038899359974
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.6168028449666911,
+  "settle_s": 0.343,
+  "well_defined": {
+   "min_cos_theta": 0.9950041652780258,
+   "max_abs_theta": 0.1,
+   "max_abs_phi": 0.1,
+   "max_cond_W": 1.105355590485906,
+   "lambda_min": 0.38613196354735646,
+   "lambda_max": 1.703737245152472,
+   "max_abs_sin_att_des": 0.04755640785678804
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 102.42404243422656,
+    "e_rms_steady_mrad": 0.4661236631619821,
+    "edot_true_max_transient": 0.47057003365166145,
+    "edot_true_rms_steady": 0.005502049645014865,
+    "sigma_true_0": -1.6096892792457083,
+    "sigma_reg_0": -1.6096892792457083,
+    "sigma_regulated": {
+     "entry_s": 0.19950000000000015,
+     "excursions": [],
+     "max_abs_after_entry": 0.04896908303785891,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023533344786540268
+    },
+    "sigma_true": {
+     "entry_s": 0.19950000000000015,
+     "excursions": [],
+     "max_abs_after_entry": 0.04896908303785891,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023533344786540268
+    },
+    "residual_true_sup_transient": 0.16387918691098236,
+    "residual_true_sup_steady": 0.0005879826247612296,
+    "margin": {
+     "D_transformed_max": 1.854958496342376,
+     "D_transformed_steady_max": 1.800276397223157,
+     "theorem_min": 0.16107470658372325,
+     "theorem_min_steady": 0.2595024849983174,
+     "layer_min": 0.41107470658372325,
+     "layer_min_after_entry": 0.48151489754331456,
+     "sampling_or_model_residual_sup_after_entry": 0.006759912845342164,
+     "realised_lambda_Wd_max": 1.8572433286249905,
+     "certified_layer_margin_after_entry": 0.4747549846979724
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 103.16183566192166,
+    "e_rms_steady_mrad": 0.3744649315257052,
+    "edot_true_max_transient": 0.49805608158385795,
+    "edot_true_rms_steady": 0.0051546473826282755,
+    "sigma_true_0": -1.6399885067586415,
+    "sigma_reg_0": -1.6399885067586415,
+    "sigma_regulated": {
+     "entry_s": 0.19775000000000015,
+     "excursions": [],
+     "max_abs_after_entry": 0.04929461998206561,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019545488513339558
+    },
+    "sigma_true": {
+     "entry_s": 0.19775000000000015,
+     "excursions": [],
+     "max_abs_after_entry": 0.04929461998206561,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019545488513339558
+    },
+    "residual_true_sup_transient": 0.16986291022595523,
+    "residual_true_sup_steady": 0.0005276282160722179,
+    "margin": {
+     "D_transformed_max": 1.53243961457577,
+     "D_transformed_steady_max": 1.5003268515949,
+     "theorem_min": 0.7416086937636139,
+     "theorem_min_steady": 0.79941166712918,
+     "layer_min": 0.9916086937636139,
+     "layer_min_after_entry": 1.027109245681785,
+     "sampling_or_model_residual_sup_after_entry": 0.005874779229966043,
+     "realised_lambda_Wd_max": 2.116651780008297,
+     "certified_layer_margin_after_entry": 1.021234466451819
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 100.0,
+    "e_rms_steady_mrad": 0.15149420865798144,
+    "edot_true_max_transient": 0.44384400614766867,
+    "edot_true_rms_steady": 0.0009518667633849361,
+    "sigma_true_0": -1.3970149253731343,
+    "sigma_reg_0": -1.3970149253731343,
+    "sigma_regulated": {
+     "entry_s": 0.19675000000000015,
+     "excursions": [],
+     "max_abs_after_entry": 0.04951398316498079,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323807185941007
+    },
+    "sigma_true": {
+     "entry_s": 0.19675000000000015,
+     "excursions": [],
+     "max_abs_after_entry": 0.04951398316498079,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323807185941007
+    },
+    "residual_true_sup_transient": 0.048906333553647485,
+    "residual_true_sup_steady": 2.551202957548626e-05,
+    "margin": {
+     "D_transformed_max": 0.5505020081281758,
+     "D_transformed_steady_max": 0.4012274527682057,
+     "theorem_min": 2.5090963853692836,
+     "theorem_min_steady": 2.7777905850172298,
+     "layer_min": 2.7590963853692836,
+     "layer_min_after_entry": 2.938237723005546,
+     "sampling_or_model_residual_sup_after_entry": 0.00473504227404381,
+     "realised_lambda_Wd_max": 0.5426032812481746,
+     "certified_layer_margin_after_entry": 2.933502680731502
+    }
+   }
+  },
+  "wall_s": 26.656600241999513
+ },
+ {
+  "kind": "approx",
+  "surface": "PSEC",
+  "e0": 0.2,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.004344079202578399,
+   "att_dot_vs_fd": 0.0009553502918577816,
+   "att_ddot_vs_fd": 0.015949700693848712,
+   "e_dot_true_vs_fd": 0.004079808059664902,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 119.45191450777203,
+  "peak_torque_axis_mNm": [
+   65.90824870466322,
+   65.90824870466322,
+   119.45191450777203
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.748297521568283,
+  "settle_s": 1.0325,
+  "well_defined": {
+   "min_cos_theta": 0.9800665778412416,
+   "max_abs_theta": 0.2,
+   "max_abs_phi": 0.2,
+   "max_cond_W": 1.2230488804498652,
+   "lambda_min": 0.20914185130179597,
+   "lambda_max": 1.7975062992728275,
+   "max_abs_sin_att_des": 0.1885518874945634
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 215.05995880312358,
+    "e_rms_steady_mrad": 0.5757215864745331,
+    "edot_true_max_transient": 0.8248474722237666,
+    "edot_true_rms_steady": 0.006596777910849085,
+    "sigma_true_0": -2.5336585179894677,
+    "sigma_reg_0": -2.0145077720207256,
+    "sigma_regulated": {
+     "entry_s": 0.3030000000000002,
+     "excursions": [
+      {
+       "start": 0.4100000000000003,
+       "end": 0.7319999999999748,
+       "t_peak": 0.5099999999999992,
+       "peak": 0.16679521567246447,
+       "A_ref_rate_at_peak": 6.263000564143963,
+       "B_euler_coupling_at_peak": -0.11195281971181109,
+       "residual_at_peak": 6.139595902522943
+      },
+      {
+       "start": 0.8229999999999648,
+       "end": 0.9219999999999539,
+       "t_peak": 0.884499999999958,
+       "peak": 0.06325185896960245,
+       "A_ref_rate_at_peak": 1.756268590447748,
+       "B_euler_coupling_at_peak": 0.001238900337722969,
+       "residual_at_peak": 1.7582670204883493
+      }
+     ],
+     "max_abs_after_entry": 0.16679521567246447,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.024647256830647793
+    },
+    "sigma_true": {
+     "entry_s": 0.3035000000000002,
+     "excursions": [
+      {
+       "start": 0.3165000000000002,
+       "end": 1.0004999999999453,
+       "t_peak": 0.5714999999999925,
+       "peak": 0.5599659219267074
+      }
+     ],
+     "max_abs_after_entry": 0.5599659219267074,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02850149044478536
+    },
+    "residual_true_sup_transient": 8.989337818000466,
+    "residual_true_sup_steady": 0.4073996913369938,
+    "residual_impl_sup_transient": 7.443494794463097,
+    "residual_impl_sup_steady": 0.09660532338296118,
+    "A_ref_rate_sup_transient": 7.582318771220227,
+    "B_euler_coupling_sup_transient": 0.9286919058352944,
+    "A_ref_rate_sup_steady": 0.09775563119847544,
+    "B_euler_coupling_sup_steady": 2.1833820745987282e-05,
+    "decomposition_error_sup": 0.05889340416680966,
+    "margin": {
+     "D_transformed_max": 1.939876132967951,
+     "D_transformed_steady_max": 1.8003321992480774,
+     "theorem_min": 0.008222960657688017,
+     "theorem_min_steady": 0.2594020413534608,
+     "layer_min": 0.258222960657688,
+     "layer_min_after_entry": 0.3604639513195851,
+     "sampling_or_model_residual_sup_after_entry": 7.443494794463097,
+     "realised_lambda_Wd_max": 1.9929130687659324
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 249.39136163385376,
+    "e_rms_steady_mrad": 0.4533683619268914,
+    "edot_true_max_transient": 0.9787772739026793,
+    "edot_true_rms_steady": 0.006196899280621762,
+    "sigma_true_0": -2.7595949569729252,
+    "sigma_reg_0": -2.0145077720207256,
+    "sigma_regulated": {
+     "entry_s": 0.4070000000000003,
+     "excursions": [
+      {
+       "start": 0.43400000000000033,
+       "end": 0.9124999999999549,
+       "t_peak": 0.5959999999999898,
+       "peak": 0.7015025151084555,
+       "A_ref_rate_at_peak": 6.667828434657856,
+       "B_euler_coupling_at_peak": 0.0031294146626673564,
+       "residual_at_peak": 6.658789653431021
+      }
+     ],
+     "max_abs_after_entry": 0.7015025151084555,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.0203854969285793
+    },
+    "sigma_true": {
+     "entry_s": 0.3740000000000003,
+     "excursions": [
+      {
+       "start": 0.3830000000000003,
+       "end": 0.9789999999999476,
+       "t_peak": 0.6724999999999813,
+       "peak": 1.3147094823739058
+      },
+      {
+       "start": 1.0649999999999382,
+       "end": 1.475999999999893,
+       "t_peak": 1.2789999999999146,
+       "peak": -0.11600467736613812
+      }
+     ],
+     "max_abs_after_entry": 1.3147094823739058,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023447666211037485
+    },
+    "residual_true_sup_transient": 17.361235084434483,
+    "residual_true_sup_steady": 0.33314224114901925,
+    "residual_impl_sup_transient": 11.565181716187315,
+    "residual_impl_sup_steady": 0.0788578873480259,
+    "A_ref_rate_sup_transient": 11.537770375999816,
+    "B_euler_coupling_sup_transient": 0.7925035227749389,
+    "A_ref_rate_sup_steady": 0.07992971818751059,
+    "B_euler_coupling_sup_steady": 2.5051089161862245e-05,
+    "decomposition_error_sup": 0.0633813713139304,
+    "margin": {
+     "D_transformed_max": 1.549567599079887,
+     "D_transformed_steady_max": 1.5003966263544435,
+     "theorem_min": 0.7107783216562034,
+     "theorem_min_steady": 0.7992860725620017,
+     "layer_min": 0.9607783216562034,
+     "layer_min_after_entry": 0.99136304789103,
+     "sampling_or_model_residual_sup_after_entry": 11.565181716187315,
+     "realised_lambda_Wd_max": 1.9130650356147687
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 200.0,
+    "e_rms_steady_mrad": 0.15149575590163875,
+    "edot_true_max_transient": 0.7964813782767762,
+    "edot_true_rms_steady": 0.0009518092390596923,
+    "sigma_true_0": -2.0145077720207256,
+    "sigma_reg_0": -2.0145077720207256,
+    "sigma_regulated": {
+     "entry_s": 0.22550000000000017,
+     "excursions": [],
+     "max_abs_after_entry": 0.04847050369335912,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005314704300794299
+    },
+    "sigma_true": {
+     "entry_s": 0.21300000000000016,
+     "excursions": [
+      {
+       "start": 0.3060000000000002,
+       "end": 0.46150000000000035,
+       "t_peak": 0.4015000000000003,
+       "peak": -0.0864346029197477
+      }
+     ],
+     "max_abs_after_entry": 0.0864346029197477,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005316086628946908
+    },
+    "residual_true_sup_transient": 5.357428781138745,
+    "residual_true_sup_steady": 0.0010366055076883388,
+    "residual_impl_sup_transient": 1.5238589577144905,
+    "residual_impl_sup_steady": 0.00018772846963454465,
+    "A_ref_rate_sup_transient": 0.0,
+    "B_euler_coupling_sup_transient": 1.519905646410486,
+    "A_ref_rate_sup_steady": 0.0,
+    "B_euler_coupling_sup_steady": 0.0001460841126259504,
+    "decomposition_error_sup": 0.05886113471250454,
+    "margin": {
+     "D_transformed_max": 0.7040650532630087,
+     "D_transformed_steady_max": 0.40148994149199535,
+     "theorem_min": 2.2326829041265843,
+     "theorem_min_steady": 2.7773181053144085,
+     "layer_min": 2.4826829041265843,
+     "layer_min_after_entry": 2.7534406905639326,
+     "sampling_or_model_residual_sup_after_entry": 1.5238589577144905,
+     "realised_lambda_Wd_max": 0.6576733449972776
+    }
+   }
+  },
+  "wall_s": 10.527933055000176
+ },
+ {
+  "kind": "approx",
+  "surface": "PSEC",
+  "e0": 0.2,
+  "dt": 0.00025,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.002172040591830182,
+   "att_dot_vs_fd": 0.00047754905600644326,
+   "att_ddot_vs_fd": 0.00797468699353665,
+   "e_dot_true_vs_fd": 0.0020399055157271917,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 119.45191450777203,
+  "peak_torque_axis_mNm": [
+   65.90824870466322,
+   65.90824870466322,
+   119.45191450777203
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.7482529573681692,
+  "settle_s": 1.0325,
+  "well_defined": {
+   "min_cos_theta": 0.9800665778412416,
+   "max_abs_theta": 0.2,
+   "max_abs_phi": 0.2,
+   "max_cond_W": 1.2230488804498652,
+   "lambda_min": 0.2092804042703419,
+   "lambda_max": 1.7974424955180848,
+   "max_abs_sin_att_des": 0.18865576549062826
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 215.08878404986535,
+    "e_rms_steady_mrad": 0.575687140385927,
+    "edot_true_max_transient": 0.8248445995558882,
+    "edot_true_rms_steady": 0.006595252213348705,
+    "sigma_true_0": -2.5336585179894677,
+    "sigma_reg_0": -2.0145077720207256,
+    "sigma_regulated": {
+     "entry_s": 0.3032499999999943,
+     "excursions": [
+      {
+       "start": 0.40999999999998255,
+       "end": 0.732999999999947,
+       "t_peak": 0.5109999999999715,
+       "peak": 0.1677122814441009,
+       "A_ref_rate_at_peak": 6.250882115036299,
+       "B_euler_coupling_at_peak": -0.11115937123307217,
+       "residual_at_peak": 6.134070484788256
+      },
+      {
+       "start": 0.8224999999999372,
+       "end": 0.9222499999999262,
+       "t_peak": 0.8842499999999304,
+       "peak": 0.0633068592250147,
+       "A_ref_rate_at_peak": 1.758157898312208,
+       "B_euler_coupling_at_peak": 0.0012681046519265765,
+       "residual_at_peak": 1.7598228596800953
+      }
+     ],
+     "max_abs_after_entry": 0.1677122814441009,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.024643534335431552
+    },
+    "sigma_true": {
+     "entry_s": 0.30374999999999425,
+     "excursions": [
+      {
+       "start": 0.31649999999999284,
+       "end": 1.0007499999999179,
+       "t_peak": 0.5719999999999648,
+       "peak": 0.5615802224617346
+      }
+     ],
+     "max_abs_after_entry": 0.5615802224617346,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.028497239948054684
+    },
+    "residual_true_sup_transient": 9.000534868430249,
+    "residual_true_sup_steady": 0.40798189180670774,
+    "residual_impl_sup_transient": 7.467330538710007,
+    "residual_impl_sup_steady": 0.09716895347835108,
+    "A_ref_rate_sup_transient": 7.587236323765772,
+    "B_euler_coupling_sup_transient": 0.9279245738961704,
+    "A_ref_rate_sup_steady": 0.09774281414510734,
+    "B_euler_coupling_sup_steady": 2.1830906986017746e-05,
+    "decomposition_error_sup": 0.029470331591113563,
+    "margin": {
+     "D_transformed_max": 1.939876132967951,
+     "D_transformed_steady_max": 1.800332157650725,
+     "theorem_min": 0.008222960657688017,
+     "theorem_min_steady": 0.2594021162286948,
+     "layer_min": 0.258222960657688,
+     "layer_min_after_entry": 0.3603657734846464,
+     "sampling_or_model_residual_sup_after_entry": 7.467330538710007,
+     "realised_lambda_Wd_max": 1.9930931847821933
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 249.44641193756945,
+    "e_rms_steady_mrad": 0.45333868568308405,
+    "edot_true_max_transient": 0.979060728043865,
+    "edot_true_rms_steady": 0.006196060309979614,
+    "sigma_true_0": -2.7595949569729252,
+    "sigma_reg_0": -2.0145077720207256,
+    "sigma_regulated": {
+     "entry_s": 0.40724999999998285,
+     "excursions": [
+      {
+       "start": 0.4339999999999799,
+       "end": 0.9132499999999272,
+       "t_peak": 0.5962499999999621,
+       "peak": 0.7019396537438041,
+       "A_ref_rate_at_peak": 6.665558465627431,
+       "B_euler_coupling_at_peak": 0.003125080913426542,
+       "residual_at_peak": 6.662596132057318
+      }
+     ],
+     "max_abs_after_entry": 0.7019396537438041,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.020382863094863583
+    },
+    "sigma_true": {
+     "entry_s": 0.37374999999998654,
+     "excursions": [
+      {
+       "start": 0.3829999999999855,
+       "end": 0.9792499999999199,
+       "t_peak": 0.6724999999999537,
+       "peak": 1.3153246333304047
+      },
+      {
+       "start": 1.0644999999999392,
+       "end": 1.477000000000077,
+       "t_peak": 1.2790000000000108,
+       "peak": -0.11621597232344213
+      }
+     ],
+     "max_abs_after_entry": 1.3153246333304047,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023444680859222432
+    },
+    "residual_true_sup_transient": 17.37851328533662,
+    "residual_true_sup_steady": 0.3337043727965229,
+    "residual_impl_sup_transient": 11.600266061714077,
+    "residual_impl_sup_steady": 0.07938162065712784,
+    "A_ref_rate_sup_transient": 11.543015600064894,
+    "B_euler_coupling_sup_transient": 0.7919158988158513,
+    "A_ref_rate_sup_steady": 0.07991987794283066,
+    "B_euler_coupling_sup_steady": 2.505018927448879e-05,
+    "decomposition_error_sup": 0.03163067958693766,
+    "margin": {
+     "D_transformed_max": 1.549567599079887,
+     "D_transformed_steady_max": 1.5003965710239284,
+     "theorem_min": 0.7107783216562034,
+     "theorem_min_steady": 0.7992861721569287,
+     "layer_min": 0.9607783216562034,
+     "layer_min_after_entry": 0.9913373188132684,
+     "sampling_or_model_residual_sup_after_entry": 11.600266061714077,
+     "realised_lambda_Wd_max": 1.9127664137758233
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 200.0,
+    "e_rms_steady_mrad": 0.15149534866661502,
+    "edot_true_max_transient": 0.7960216313326466,
+    "edot_true_rms_steady": 0.0009518010441357129,
+    "sigma_true_0": -2.0145077720207256,
+    "sigma_reg_0": -2.0145077720207256,
+    "sigma_regulated": {
+     "entry_s": 0.22550000000000017,
+     "excursions": [],
+     "max_abs_after_entry": 0.04962128852822267,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005314678054586719
+    },
+    "sigma_true": {
+     "entry_s": 0.21300000000000016,
+     "excursions": [
+      {
+       "start": 0.30624999999999397,
+       "end": 0.46174999999997685,
+       "t_peak": 0.40174999999998345,
+       "peak": -0.086474576519003
+      }
+     ],
+     "max_abs_after_entry": 0.086474576519003,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005316053368802157
+    },
+    "residual_true_sup_transient": 5.3577433614668575,
+    "residual_true_sup_steady": 0.0010229699492121935,
+    "residual_impl_sup_transient": 1.5231221331386566,
+    "residual_impl_sup_steady": 0.00016683982359484706,
+    "A_ref_rate_sup_transient": 0.0,
+    "B_euler_coupling_sup_transient": 1.521142932126679,
+    "A_ref_rate_sup_steady": 0.0,
+    "B_euler_coupling_sup_steady": 0.00014605378051355745,
+    "decomposition_error_sup": 0.029430759564039732,
+    "margin": {
+     "D_transformed_max": 0.7040650532630087,
+     "D_transformed_steady_max": 0.4014897332795939,
+     "theorem_min": 2.2326829041265843,
+     "theorem_min_steady": 2.777318480096731,
+     "layer_min": 2.4826829041265843,
+     "layer_min_after_entry": 2.7532759271935956,
+     "sampling_or_model_residual_sup_after_entry": 1.5231221331386566,
+     "realised_lambda_Wd_max": 0.6577473563159384
+    }
+   }
+  },
+  "wall_s": 19.00840894399971
+ },
+ {
+  "kind": "exact",
+  "surface": "PSEC",
+  "e0": 0.2,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.008281846999858011,
+   "att_dot_vs_fd": 0.0012332919690485333,
+   "att_ddot_vs_fd": 0.038323964661410415,
+   "e_dot_true_vs_fd": 0.008134737204840703,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 169.1991595079961,
+  "peak_torque_axis_mNm": [
+   126.31991857208929,
+   169.1991595079961,
+   57.289654720213946
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.6168302057316837,
+  "settle_s": 0.442,
+  "well_defined": {
+   "min_cos_theta": 0.9800665778412416,
+   "max_abs_theta": 0.2,
+   "max_abs_phi": 0.2,
+   "max_cond_W": 1.2230488804498652,
+   "lambda_min": 0.7488247069997103,
+   "lambda_max": 1.5468236591647049,
+   "max_abs_sin_att_des": 0.12481437484749738
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 208.36388642589327,
+    "e_rms_steady_mrad": 0.46614689058540254,
+    "edot_true_max_transient": 0.7599016068732269,
+    "edot_true_rms_steady": 0.0055032309886970604,
+    "sigma_true_0": -2.5336585179894677,
+    "sigma_reg_0": -2.5336585179894677,
+    "sigma_regulated": {
+     "entry_s": 0.2575000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.047775877902431846,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023536335159372195
+    },
+    "sigma_true": {
+     "entry_s": 0.2575000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.047775877902431846,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023536335159372195
+    },
+    "residual_true_sup_transient": 0.10056310571539129,
+    "residual_true_sup_steady": 0.0011760911117407735,
+    "margin": {
+     "D_transformed_max": 1.939876132967951,
+     "D_transformed_steady_max": 1.8002764230508275,
+     "theorem_min": 0.008222960657688017,
+     "theorem_min_steady": 0.2595024385085103,
+     "layer_min": 0.258222960657688,
+     "layer_min_after_entry": 0.4311710972045968,
+     "sampling_or_model_residual_sup_after_entry": 0.014271281253485535,
+     "realised_lambda_Wd_max": 2.0132815437007796,
+     "certified_layer_margin_after_entry": 0.41689981595111125
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 215.5544330662767,
+    "e_rms_steady_mrad": 0.37448091328528765,
+    "edot_true_max_transient": 0.9211898161843263,
+    "edot_true_rms_steady": 0.005155209918704443,
+    "sigma_true_0": -2.7595949569729252,
+    "sigma_reg_0": -2.7595949569729252,
+    "sigma_regulated": {
+     "entry_s": 0.34900000000000025,
+     "excursions": [],
+     "max_abs_after_entry": 0.048777019263373966,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.01954734736014902
+    },
+    "sigma_true": {
+     "entry_s": 0.34900000000000025,
+     "excursions": [],
+     "max_abs_after_entry": 0.048777019263373966,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.01954734736014902
+    },
+    "residual_true_sup_transient": 0.11554046914761784,
+    "residual_true_sup_steady": 0.0010552272275262675,
+    "margin": {
+     "D_transformed_max": 1.549567599079887,
+     "D_transformed_steady_max": 1.5003268917707517,
+     "theorem_min": 0.7107783216562034,
+     "theorem_min_steady": 0.7994115948126468,
+     "layer_min": 0.9607783216562034,
+     "layer_min_after_entry": 1.004476455181253,
+     "sampling_or_model_residual_sup_after_entry": 0.011842296593734591,
+     "realised_lambda_Wd_max": 2.2210437157613643,
+     "certified_layer_margin_after_entry": 0.9926341585875185
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 200.0,
+    "e_rms_steady_mrad": 0.15149463583100492,
+    "edot_true_max_transient": 0.7210459848805466,
+    "edot_true_rms_steady": 0.0009518752994876052,
+    "sigma_true_0": -2.0145077720207256,
+    "sigma_reg_0": -2.0145077720207256,
+    "sigma_regulated": {
+     "entry_s": 0.2440000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.04948396516477643,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.00532383821477052
+    },
+    "sigma_true": {
+     "entry_s": 0.2440000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.04948396516477643,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.00532383821477052
+    },
+    "residual_true_sup_transient": 0.054999547421450856,
+    "residual_true_sup_steady": 5.1023167843972095e-05,
+    "margin": {
+     "D_transformed_max": 0.7040650532630087,
+     "D_transformed_steady_max": 0.40122760386043044,
+     "theorem_min": 2.2326829041265843,
+     "theorem_min_steady": 2.7777903130512254,
+     "layer_min": 2.4826829041265843,
+     "layer_min_after_entry": 2.8306286493754147,
+     "sampling_or_model_residual_sup_after_entry": 0.009746864863008908,
+     "realised_lambda_Wd_max": 0.700305058656719,
+     "certified_layer_margin_after_entry": 2.8208817845124057
+    }
+   }
+  },
+  "wall_s": 12.809933305999948
+ },
+ {
+  "kind": "exact",
+  "surface": "PSEC",
+  "e0": 0.2,
+  "dt": 0.00025,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.0041409210339571345,
+   "att_dot_vs_fd": 0.0006162052921018235,
+   "att_ddot_vs_fd": 0.01916132513868085,
+   "e_dot_true_vs_fd": 0.004065744903020696,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 169.1991595079961,
+  "peak_torque_axis_mNm": [
+   126.31991857208929,
+   169.1991595079961,
+   57.289654720213946
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.6168028449664815,
+  "settle_s": 0.44225000000000003,
+  "well_defined": {
+   "min_cos_theta": 0.9800665778412416,
+   "max_abs_theta": 0.2,
+   "max_abs_phi": 0.2,
+   "max_cond_W": 1.2230488804498652,
+   "lambda_min": 0.7488247069997103,
+   "lambda_max": 1.546985485419302,
+   "max_abs_sin_att_des": 0.12494777768084292
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 208.38916142416556,
+    "e_rms_steady_mrad": 0.46612366316179854,
+    "edot_true_max_transient": 0.75956735230672,
+    "edot_true_rms_steady": 0.005502049645012894,
+    "sigma_true_0": -2.5336585179894677,
+    "sigma_reg_0": -2.5336585179894677,
+    "sigma_regulated": {
+     "entry_s": 0.25749999999999934,
+     "excursions": [],
+     "max_abs_after_entry": 0.049483256030073114,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02353334478655907
+    },
+    "sigma_true": {
+     "entry_s": 0.25749999999999934,
+     "excursions": [],
+     "max_abs_after_entry": 0.049483256030073114,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02353334478655907
+    },
+    "residual_true_sup_transient": 0.05013133202653286,
+    "residual_true_sup_steady": 0.0005879826247671138,
+    "margin": {
+     "D_transformed_max": 1.939876132967951,
+     "D_transformed_steady_max": 1.800276397234652,
+     "theorem_min": 0.008222960657688017,
+     "theorem_min_steady": 0.2595024849776264,
+     "layer_min": 0.258222960657688,
+     "layer_min_after_entry": 0.43108776164896234,
+     "sampling_or_model_residual_sup_after_entry": 0.0071283840880629334,
+     "realised_lambda_Wd_max": 2.0128369496390617,
+     "certified_layer_margin_after_entry": 0.4239593775608994
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 215.59761228668995,
+    "e_rms_steady_mrad": 0.37446493152589555,
+    "edot_true_max_transient": 0.9211898161843263,
+    "edot_true_rms_steady": 0.005154647382630897,
+    "sigma_true_0": -2.7595949569729252,
+    "sigma_reg_0": -2.7595949569729252,
+    "sigma_regulated": {
+     "entry_s": 0.34899999999998926,
+     "excursions": [],
+     "max_abs_after_entry": 0.049658280178024566,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019545488513453682
+    },
+    "sigma_true": {
+     "entry_s": 0.34899999999998926,
+     "excursions": [],
+     "max_abs_after_entry": 0.049658280178024566,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019545488513453682
+    },
+    "residual_true_sup_transient": 0.057592223487962,
+    "residual_true_sup_steady": 0.0005276282155057821,
+    "margin": {
+     "D_transformed_max": 1.549567599079887,
+     "D_transformed_steady_max": 1.5003268515958628,
+     "theorem_min": 0.7107783216562034,
+     "theorem_min_steady": 0.7994116671274472,
+     "layer_min": 0.9607783216562034,
+     "layer_min_after_entry": 1.004445046575234,
+     "sampling_or_model_residual_sup_after_entry": 0.00592919962796401,
+     "realised_lambda_Wd_max": 2.220896856522446,
+     "certified_layer_margin_after_entry": 0.9985158469472699
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 200.0,
+    "e_rms_steady_mrad": 0.15149420865722207,
+    "edot_true_max_transient": 0.7206658217450301,
+    "edot_true_rms_steady": 0.0009518667633792194,
+    "sigma_true_0": -2.0145077720207256,
+    "sigma_reg_0": -2.0145077720207256,
+    "sigma_regulated": {
+     "entry_s": 0.2442500000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.04956121341575612,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323807185951756
+    },
+    "sigma_true": {
+     "entry_s": 0.2442500000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.04956121341575612,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323807185951756
+    },
+    "residual_true_sup_transient": 0.02753463363287345,
+    "residual_true_sup_steady": 2.5512029575902595e-05,
+    "margin": {
+     "D_transformed_max": 0.7040650532630087,
+     "D_transformed_steady_max": 0.40122745277182675,
+     "theorem_min": 2.2326829041265843,
+     "theorem_min_steady": 2.777790585010712,
+     "layer_min": 2.4826829041265843,
+     "layer_min_after_entry": 2.8304633421517975,
+     "sampling_or_model_residual_sup_after_entry": 0.004875478052944304,
+     "realised_lambda_Wd_max": 0.7002997323578103,
+     "certified_layer_margin_after_entry": 2.8255878640988534
+    }
+   }
+  },
+  "wall_s": 26.40299140800016
+ },
+ {
+  "kind": "approx",
+  "surface": "PSEC",
+  "e0": 0.3,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.006205788581681304,
+   "att_dot_vs_fd": 0.0013693719487007927,
+   "att_ddot_vs_fd": 0.019919810008208305,
+   "e_dot_true_vs_fd": 0.005762592899506536,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 149.5187258064516,
+  "peak_torque_axis_mNm": [
+   82.49777667493798,
+   85.1632339941602,
+   149.5187258064516
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.7482975215069894,
+  "settle_s": 1.6540000000000001,
+  "well_defined": {
+   "min_cos_theta": 0.955336489125606,
+   "max_abs_theta": 0.3,
+   "max_abs_phi": 0.3,
+   "max_cond_W": 1.3560878511477088,
+   "lambda_min": 0.33001860579325326,
+   "lambda_max": 1.5829737567838835,
+   "max_abs_sin_att_des": 0.32916029928598867
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 316.35330259573516,
+    "e_rms_steady_mrad": 0.5757215864488283,
+    "edot_true_max_transient": 0.9744947169611413,
+    "edot_true_rms_steady": 0.0065967779109732646,
+    "sigma_true_0": -3.4311623307835726,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.34950000000000025,
+     "excursions": [
+      {
+       "start": 0.45350000000000035,
+       "end": 1.040499999999941,
+       "t_peak": 0.6269999999999863,
+       "peak": 0.3709093312848528,
+       "A_ref_rate_at_peak": 6.241153388137657,
+       "B_euler_coupling_at_peak": -0.1435289389605805,
+       "residual_at_peak": 6.091852815141175
+      }
+     ],
+     "max_abs_after_entry": 0.3709093312848528,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02464725683064757
+    },
+    "sigma_true": {
+     "entry_s": 0.34350000000000025,
+     "excursions": [
+      {
+       "start": 0.35400000000000026,
+       "end": 1.0529999999999395,
+       "t_peak": 0.6679999999999818,
+       "peak": 0.9556686330535378
+      },
+      {
+       "start": 1.1474999999999291,
+       "end": 1.4159999999998996,
+       "t_peak": 1.2984999999999125,
+       "peak": -0.08536565130574064
+      },
+      {
+       "start": 1.8464999999998521,
+       "end": 1.9179999999998443,
+       "t_peak": 1.8829999999998481,
+       "peak": -0.05359205315757703
+      }
+     ],
+     "max_abs_after_entry": 0.9556686330535378,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.028501490444783555
+    },
+    "residual_true_sup_transient": 11.415803529359383,
+    "residual_true_sup_steady": 0.40739969133676246,
+    "residual_impl_sup_transient": 9.7794762566674,
+    "residual_impl_sup_steady": 0.0966053233829085,
+    "A_ref_rate_sup_transient": 10.034717974516376,
+    "B_euler_coupling_sup_transient": 2.115292399621397,
+    "A_ref_rate_sup_steady": 0.09775563119841457,
+    "B_euler_coupling_sup_steady": 2.1833820746648215e-05,
+    "decomposition_error_sup": 0.05843239967666669,
+    "margin": {
+     "D_transformed_max": 2.0553307512832553,
+     "D_transformed_steady_max": 1.8003321992480827,
+     "theorem_min": -0.19959535230985948,
+     "theorem_min_steady": 0.259402041353451,
+     "layer_min": 0.050404647690140525,
+     "layer_min_after_entry": 0.22341541925186714,
+     "sampling_or_model_residual_sup_after_entry": 9.7794762566674,
+     "realised_lambda_Wd_max": 2.568016325536425
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 400.76656467258357,
+    "e_rms_steady_mrad": 0.4533683618584091,
+    "edot_true_max_transient": 1.5303617199293256,
+    "edot_true_rms_steady": 0.006196899280677671,
+    "sigma_true_0": -3.9891055645745834,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.46550000000000036,
+     "excursions": [
+      {
+       "start": 0.48150000000000037,
+       "end": 1.1534999999999285,
+       "t_peak": 0.6369999999999852,
+       "peak": 0.9349574108789592,
+       "A_ref_rate_at_peak": 8.435055510502615,
+       "B_euler_coupling_at_peak": 0.017336184553001524,
+       "residual_at_peak": 8.44266023233167
+      },
+      {
+       "start": 1.2054999999999227,
+       "end": 1.5494999999998849,
+       "t_peak": 1.3704999999999046,
+       "peak": -0.4305018835721633,
+       "A_ref_rate_at_peak": -5.192994801769042,
+       "B_euler_coupling_at_peak": 6.39694313072836e-05,
+       "residual_at_peak": -5.183911205044159
+      }
+     ],
+     "max_abs_after_entry": 0.9349574108789592,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.020385496928588268
+    },
+    "sigma_true": {
+     "entry_s": 0.4270000000000003,
+     "excursions": [
+      {
+       "start": 0.43300000000000033,
+       "end": 1.1339999999999306,
+       "t_peak": 0.7424999999999736,
+       "peak": 1.9415992042687893
+      },
+      {
+       "start": 1.1474999999999291,
+       "end": 1.8684999999998497,
+       "t_peak": 1.4059999999999007,
+       "peak": -0.7861654306690685
+      }
+     ],
+     "max_abs_after_entry": 1.9415992042687893,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02344766621108057
+    },
+    "residual_true_sup_transient": 26.243463323022038,
+    "residual_true_sup_steady": 0.33314224160708433,
+    "residual_impl_sup_transient": 17.95361729511729,
+    "residual_impl_sup_steady": 0.07885788734923455,
+    "A_ref_rate_sup_transient": 17.88046167186974,
+    "B_euler_coupling_sup_transient": 1.6756986242750802,
+    "A_ref_rate_sup_steady": 0.07992971829857462,
+    "B_euler_coupling_sup_steady": 2.5051089152212113e-05,
+    "decomposition_error_sup": 0.19336984075222574,
+    "margin": {
+     "D_transformed_max": 1.5524174675859215,
+     "D_transformed_steady_max": 1.500396626354444,
+     "theorem_min": 0.7056485583453411,
+     "theorem_min_steady": 0.7992860725620008,
+     "layer_min": 0.9556485583453411,
+     "layer_min_after_entry": 0.9765364450712575,
+     "sampling_or_model_residual_sup_after_entry": 17.95361729511729,
+     "realised_lambda_Wd_max": 2.0308153903457025
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 300.0,
+    "e_rms_steady_mrad": 0.15149575590151093,
+    "edot_true_max_transient": 1.1395722071857992,
+    "edot_true_rms_steady": 0.0009518092390576939,
+    "sigma_true_0": -2.6977667493796527,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.2485000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.04764948489560178,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005314704300794326
+    },
+    "sigma_true": {
+     "entry_s": 0.22500000000000017,
+     "excursions": [
+      {
+       "start": 0.3040000000000002,
+       "end": 0.5514999999999947,
+       "t_peak": 0.43550000000000033,
+       "peak": -0.19919731593267706
+      },
+      {
+       "start": 0.6889999999999795,
+       "end": 0.7529999999999725,
+       "t_peak": 0.7199999999999761,
+       "peak": 0.052354794492675195
+      }
+     ],
+     "max_abs_after_entry": 0.19919731593267706,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005316086628946947
+    },
+    "residual_true_sup_transient": 6.749178477426431,
+    "residual_true_sup_steady": 0.0010366055076378236,
+    "residual_impl_sup_transient": 2.8877886903237675,
+    "residual_impl_sup_steady": 0.000187728469668004,
+    "A_ref_rate_sup_transient": 0.0,
+    "B_euler_coupling_sup_transient": 2.8854064928563403,
+    "A_ref_rate_sup_steady": 0.0,
+    "B_euler_coupling_sup_steady": 0.00014608411265644384,
+    "decomposition_error_sup": 0.05737632989206176,
+    "margin": {
+     "D_transformed_max": 0.8640043744144348,
+     "D_transformed_steady_max": 0.40148994149199685,
+     "theorem_min": 1.9447921260540173,
+     "theorem_min_steady": 2.777318105314406,
+     "layer_min": 2.1947921260540175,
+     "layer_min_after_entry": 2.6355338008519835,
+     "sampling_or_model_residual_sup_after_entry": 2.8877886903237675,
+     "realised_lambda_Wd_max": 0.7045125695298927
+    }
+   }
+  },
+  "wall_s": 8.890979048999725
+ },
+ {
+  "kind": "approx",
+  "surface": "PSEC",
+  "e0": 0.3,
+  "dt": 0.00025,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.003102895695494823,
+   "att_dot_vs_fd": 0.000684898934650291,
+   "att_ddot_vs_fd": 0.009961034001694902,
+   "e_dot_true_vs_fd": 0.002880757162794345,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 149.5187258064516,
+  "peak_torque_axis_mNm": [
+   82.49777667493798,
+   84.92334003961916,
+   149.5187258064516
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.7482529573068215,
+  "settle_s": 1.6545,
+  "well_defined": {
+   "min_cos_theta": 0.955336489125606,
+   "max_abs_theta": 0.3,
+   "max_abs_phi": 0.3,
+   "max_cond_W": 1.3560878511477088,
+   "lambda_min": 0.3285561267418705,
+   "lambda_max": 1.5827044904083656,
+   "max_abs_sin_att_des": 0.32931014883079457
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 316.3825077569517,
+    "e_rms_steady_mrad": 0.575687140359997,
+    "edot_true_max_transient": 0.974448239518621,
+    "edot_true_rms_steady": 0.0065952522134728854,
+    "sigma_true_0": -3.4311623307835726,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.3494999999999892,
+     "excursions": [
+      {
+       "start": 0.4537499999999777,
+       "end": 1.0407499999999312,
+       "t_peak": 0.6267499999999587,
+       "peak": 0.37213996926097864,
+       "A_ref_rate_at_peak": 6.250679811410451,
+       "B_euler_coupling_at_peak": -0.1445803476221314,
+       "residual_at_peak": 6.1032016907382625
+      }
+     ],
+     "max_abs_after_entry": 0.37213996926097864,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02464353433543131
+    },
+    "sigma_true": {
+     "entry_s": 0.34349999999998987,
+     "excursions": [
+      {
+       "start": 0.3542499999999887,
+       "end": 1.0534999999999355,
+       "t_peak": 0.6679999999999542,
+       "peak": 0.9573546009415286
+      },
+      {
+       "start": 1.1464999999999665,
+       "end": 1.4170000000000569,
+       "t_peak": 1.2985000000000173,
+       "peak": -0.08567148184216142
+      },
+      {
+       "start": 1.8460000000002001,
+       "end": 1.9182500000002243,
+       "t_peak": 1.8830000000002125,
+       "peak": -0.05362642026813322
+      }
+     ],
+     "max_abs_after_entry": 0.9573546009415286,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.028497239948052797
+    },
+    "residual_true_sup_transient": 11.479150189572266,
+    "residual_true_sup_steady": 0.4079818918064366,
+    "residual_impl_sup_transient": 9.808742373850833,
+    "residual_impl_sup_steady": 0.09716895347830401,
+    "A_ref_rate_sup_transient": 10.041411962326938,
+    "B_euler_coupling_sup_transient": 2.1137208066771414,
+    "A_ref_rate_sup_steady": 0.09774281414504518,
+    "B_euler_coupling_sup_steady": 2.1830906986652655e-05,
+    "decomposition_error_sup": 0.02922095229567212,
+    "margin": {
+     "D_transformed_max": 2.0553307512832553,
+     "D_transformed_steady_max": 1.8003321576507303,
+     "theorem_min": -0.19959535230985948,
+     "theorem_min_steady": 0.2594021162286855,
+     "layer_min": 0.050404647690140525,
+     "layer_min_after_entry": 0.22322923248733728,
+     "sampling_or_model_residual_sup_after_entry": 9.808742373850833,
+     "realised_lambda_Wd_max": 2.569863717482399
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 400.85487819209675,
+    "e_rms_steady_mrad": 0.4533386856147976,
+    "edot_true_max_transient": 1.5306373983645871,
+    "edot_true_rms_steady": 0.006196060310034471,
+    "sigma_true_0": -3.9891055645745834,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.46549999999997643,
+     "excursions": [
+      {
+       "start": 0.48174999999997464,
+       "end": 1.153999999999969,
+       "t_peak": 0.6369999999999576,
+       "peak": 0.9355474406421257,
+       "A_ref_rate_at_peak": 8.438193191278732,
+       "B_euler_coupling_at_peak": 0.01747556017224025,
+       "residual_at_peak": 8.450765096623329
+      },
+      {
+       "start": 1.2054999999999862,
+       "end": 1.5502500000001014,
+       "t_peak": 1.3705000000000414,
+       "peak": -0.4313081190313932,
+       "A_ref_rate_at_peak": -5.200417765138852,
+       "B_euler_coupling_at_peak": 5.8656359134623857e-05,
+       "residual_at_peak": -5.195835227759216
+      }
+     ],
+     "max_abs_after_entry": 0.9355474406421257,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.020382863094872708
+    },
+    "sigma_true": {
+     "entry_s": 0.4267499999999807,
+     "excursions": [
+      {
+       "start": 0.43324999999998,
+       "end": 1.1342499999999625,
+       "t_peak": 0.742749999999946,
+       "peak": 1.9425660244201186
+      },
+      {
+       "start": 1.147749999999967,
+       "end": 1.8685000000002077,
+       "t_peak": 1.4062500000000533,
+       "peak": -0.7876193397768999
+      }
+     ],
+     "max_abs_after_entry": 1.9425660244201186,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023444680859265273
+    },
+    "residual_true_sup_transient": 26.264191546561417,
+    "residual_true_sup_steady": 0.33370437324371083,
+    "residual_impl_sup_transient": 18.03968316745139,
+    "residual_impl_sup_steady": 0.07938162065837218,
+    "A_ref_rate_sup_transient": 17.894525901143727,
+    "B_euler_coupling_sup_transient": 1.6745651526555627,
+    "A_ref_rate_sup_steady": 0.07991987805145064,
+    "B_euler_coupling_sup_steady": 2.5050189264536774e-05,
+    "decomposition_error_sup": 0.09595397045869447,
+    "margin": {
+     "D_transformed_max": 1.552417469614249,
+     "D_transformed_steady_max": 1.5003965710239289,
+     "theorem_min": 0.7056485546943518,
+     "theorem_min_steady": 0.7992861721569278,
+     "layer_min": 0.9556485546943518,
+     "layer_min_after_entry": 0.9765069014805579,
+     "sampling_or_model_residual_sup_after_entry": 18.03968316745139,
+     "realised_lambda_Wd_max": 2.030453151064423
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 300.0,
+    "e_rms_steady_mrad": 0.15149534866648762,
+    "edot_true_max_transient": 1.138943793510136,
+    "edot_true_rms_steady": 0.0009518010441337155,
+    "sigma_true_0": -2.6977667493796527,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.2485000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.048818925301852334,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005314678054586719
+    },
+    "sigma_true": {
+     "entry_s": 0.22525000000000017,
+     "excursions": [
+      {
+       "start": 0.30374999999999425,
+       "end": 0.551499999999967,
+       "t_peak": 0.4359999999999797,
+       "peak": -0.19930887458113433
+      },
+      {
+       "start": 0.6884999999999519,
+       "end": 0.7537499999999447,
+       "t_peak": 0.7202499999999484,
+       "peak": 0.052452869974324204
+      }
+     ],
+     "max_abs_after_entry": 0.19930887458113433,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005316053368802194
+    },
+    "residual_true_sup_transient": 6.750394270895874,
+    "residual_true_sup_steady": 0.001022969949160707,
+    "residual_impl_sup_transient": 2.8882358642732524,
+    "residual_impl_sup_steady": 0.0001668398236289309,
+    "A_ref_rate_sup_transient": 0.0,
+    "B_euler_coupling_sup_transient": 2.887042138169392,
+    "A_ref_rate_sup_steady": 0.0,
+    "B_euler_coupling_sup_steady": 0.00014605378054438395,
+    "decomposition_error_sup": 0.028688222466438873,
+    "margin": {
+     "D_transformed_max": 0.8640043744144348,
+     "D_transformed_steady_max": 0.40148973327959536,
+     "theorem_min": 1.9447921260540173,
+     "theorem_min_steady": 2.7773184800967283,
+     "layer_min": 2.1947921260540175,
+     "layer_min_after_entry": 2.6352533058734613,
+     "sampling_or_model_residual_sup_after_entry": 2.8882358642732524,
+     "realised_lambda_Wd_max": 0.7043495504288428
+    }
+   }
+  },
+  "wall_s": 19.066624004000005
+ },
+ {
+  "kind": "exact",
+  "surface": "PSEC",
+  "e0": 0.3,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.01008112919675952,
+   "att_dot_vs_fd": 0.0017867970091282048,
+   "att_ddot_vs_fd": 0.04599716409364918,
+   "e_dot_true_vs_fd": 0.010040918718682512,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 211.31915965509035,
+  "peak_torque_axis_mNm": [
+   128.11273108576123,
+   211.31915965509035,
+   51.61293269046849
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.6168302057313638,
+  "settle_s": 0.5085000000000001,
+  "well_defined": {
+   "min_cos_theta": 0.955336489125606,
+   "max_abs_theta": 0.3,
+   "max_abs_phi": 0.3,
+   "max_cond_W": 1.3560878511477088,
+   "lambda_min": 0.8763497270695487,
+   "lambda_max": 1.4792872713380576,
+   "max_abs_sin_att_des": 0.21219599142503304
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 312.0617933736587,
+    "e_rms_steady_mrad": 0.46614689058505737,
+    "edot_true_max_transient": 1.0018466644819686,
+    "edot_true_rms_steady": 0.00550323098869291,
+    "sigma_true_0": -3.4311623307835726,
+    "sigma_reg_0": -3.4311623307835726,
+    "sigma_regulated": {
+     "entry_s": 0.2995000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.048022620030098634,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023536335159400117
+    },
+    "sigma_true": {
+     "entry_s": 0.2995000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.048022620030098634,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023536335159400117
+    },
+    "residual_true_sup_transient": 0.08648517621092822,
+    "residual_true_sup_steady": 0.0011760911117324468,
+    "margin": {
+     "D_transformed_max": 2.0553307512832553,
+     "D_transformed_steady_max": 1.8002764230662873,
+     "theorem_min": -0.19959535230985948,
+     "theorem_min_steady": 0.2595024384806828,
+     "layer_min": 0.050404647690140525,
+     "layer_min_after_entry": 0.36911733565742866,
+     "sampling_or_model_residual_sup_after_entry": 0.01909543989811424,
+     "realised_lambda_Wd_max": 1.8480454600435736,
+     "certified_layer_margin_after_entry": 0.3500218957593144
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 330.88869829285903,
+    "e_rms_steady_mrad": 0.37448091328544747,
+    "edot_true_max_transient": 1.4281758864694662,
+    "edot_true_rms_steady": 0.005155209918708045,
+    "sigma_true_0": -3.9891055645745834,
+    "sigma_reg_0": -3.9891055645745834,
+    "sigma_regulated": {
+     "entry_s": 0.3980000000000003,
+     "excursions": [],
+     "max_abs_after_entry": 0.04918286719191317,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.01954734736028269
+    },
+    "sigma_true": {
+     "entry_s": 0.3980000000000003,
+     "excursions": [],
+     "max_abs_after_entry": 0.04918286719191317,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.01954734736028269
+    },
+    "residual_true_sup_transient": 0.11305818059917883,
+    "residual_true_sup_steady": 0.0010552272281798558,
+    "margin": {
+     "D_transformed_max": 1.5524174063330984,
+     "D_transformed_steady_max": 1.5003268917720058,
+     "theorem_min": 0.7056486686004226,
+     "theorem_min_steady": 0.7994115948103895,
+     "layer_min": 0.9556486686004226,
+     "layer_min_after_entry": 0.9877389768752001,
+     "sampling_or_model_residual_sup_after_entry": 0.013100017093142902,
+     "realised_lambda_Wd_max": 1.9133861415960212,
+     "certified_layer_margin_after_entry": 0.9746389597820572
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 300.0,
+    "e_rms_steady_mrad": 0.15149463583036965,
+    "edot_true_max_transient": 0.9580991058943531,
+    "edot_true_rms_steady": 0.0009518752994826913,
+    "sigma_true_0": -2.6977667493796527,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.2860000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.049512153086518795,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.0053238382147790305
+    },
+    "sigma_true": {
+     "entry_s": 0.2860000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.049512153086518795,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.0053238382147790305
+    },
+    "residual_true_sup_transient": 0.048284801531146115,
+    "residual_true_sup_steady": 5.102316784426353e-05,
+    "margin": {
+     "D_transformed_max": 0.8640043744144348,
+     "D_transformed_steady_max": 0.40122760386514783,
+     "theorem_min": 1.9447921260540173,
+     "theorem_min_steady": 2.777790313042734,
+     "layer_min": 2.1947921260540175,
+     "layer_min_after_entry": 2.7311573137393603,
+     "sampling_or_model_residual_sup_after_entry": 0.00999664094215072,
+     "realised_lambda_Wd_max": 0.6953517820790452,
+     "certified_layer_margin_after_entry": 2.7211606727972097
+    }
+   }
+  },
+  "wall_s": 13.156177749999188
+ },
+ {
+  "kind": "exact",
+  "surface": "PSEC",
+  "e0": 0.3,
+  "dt": 0.00025,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.005040560969060692,
+   "att_dot_vs_fd": 0.0008927891875332161,
+   "att_ddot_vs_fd": 0.023000313917944215,
+   "e_dot_true_vs_fd": 0.005018458740439158,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 211.31915965509035,
+  "peak_torque_axis_mNm": [
+   128.11273108576123,
+   211.31915965509035,
+   51.53639933481899
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.6168028449662212,
+  "settle_s": 0.50875,
+  "well_defined": {
+   "min_cos_theta": 0.955336489125606,
+   "max_abs_theta": 0.3,
+   "max_abs_phi": 0.3,
+   "max_cond_W": 1.3560878511477088,
+   "lambda_min": 0.8763497270695487,
+   "lambda_max": 1.4793065221264612,
+   "max_abs_sin_att_des": 0.21239484074544424
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 312.08780902043776,
+    "e_rms_steady_mrad": 0.46612366316144604,
+    "edot_true_max_transient": 1.001335466706176,
+    "edot_true_rms_steady": 0.005502049645008757,
+    "sigma_true_0": -3.4311623307835726,
+    "sigma_reg_0": -3.4311623307835726,
+    "sigma_regulated": {
+     "entry_s": 0.2994999999999947,
+     "excursions": [],
+     "max_abs_after_entry": 0.04972987773612794,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023533344786586904
+    },
+    "sigma_true": {
+     "entry_s": 0.2994999999999947,
+     "excursions": [],
+     "max_abs_after_entry": 0.04972987773612794,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023533344786586904
+    },
+    "residual_true_sup_transient": 0.04319727130233275,
+    "residual_true_sup_steady": 0.0005879826247701114,
+    "margin": {
+     "D_transformed_max": 2.0553307512832553,
+     "D_transformed_steady_max": 1.8002763972501237,
+     "theorem_min": -0.19959535230985948,
+     "theorem_min_steady": 0.2595024849497771,
+     "layer_min": 0.050404647690140525,
+     "layer_min_after_entry": 0.3689728260835903,
+     "sampling_or_model_residual_sup_after_entry": 0.009536976551434595,
+     "realised_lambda_Wd_max": 1.8500960380913687,
+     "certified_layer_margin_after_entry": 0.3594358495321557
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 330.96173982607394,
+    "e_rms_steady_mrad": 0.37446493152616234,
+    "edot_true_max_transient": 1.4281758864694662,
+    "edot_true_rms_steady": 0.0051546473826350764,
+    "sigma_true_0": -3.9891055645745834,
+    "sigma_reg_0": -3.9891055645745834,
+    "sigma_regulated": {
+     "entry_s": 0.39799999999998387,
+     "excursions": [],
+     "max_abs_after_entry": 0.0498535624054392,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019545488513589428
+    },
+    "sigma_true": {
+     "entry_s": 0.39799999999998387,
+     "excursions": [],
+     "max_abs_after_entry": 0.0498535624054392,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019545488513589428
+    },
+    "residual_true_sup_transient": 0.05643971578641427,
+    "residual_true_sup_steady": 0.0005276282159921708,
+    "margin": {
+     "D_transformed_max": 1.5524174675324112,
+     "D_transformed_steady_max": 1.5003268515971189,
+     "theorem_min": 0.7056485584416596,
+     "theorem_min_steady": 0.7994116671251859,
+     "layer_min": 0.9556485584416596,
+     "layer_min_after_entry": 0.9877095370196707,
+     "sampling_or_model_residual_sup_after_entry": 0.006554860468141022,
+     "realised_lambda_Wd_max": 1.9127288668203237,
+     "certified_layer_margin_after_entry": 0.9811546765515297
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 300.0,
+    "e_rms_steady_mrad": 0.15149420865658733,
+    "edot_true_max_transient": 0.9576339642683734,
+    "edot_true_rms_steady": 0.0009518667633743124,
+    "sigma_true_0": -2.6977667493796527,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.2862499999999962,
+     "excursions": [],
+     "max_abs_after_entry": 0.049680666888868685,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323807185960262
+    },
+    "sigma_true": {
+     "entry_s": 0.2862499999999962,
+     "excursions": [],
+     "max_abs_after_entry": 0.049680666888868685,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323807185960262
+    },
+    "residual_true_sup_transient": 0.024192539508433697,
+    "residual_true_sup_steady": 2.5512029574459305e-05,
+    "margin": {
+     "D_transformed_max": 0.8640043744144348,
+     "D_transformed_steady_max": 0.4012274527765506,
+     "theorem_min": 1.9447921260540173,
+     "theorem_min_steady": 2.777790585002209,
+     "layer_min": 2.1947921260540175,
+     "layer_min_after_entry": 2.730958113177472,
+     "sampling_or_model_residual_sup_after_entry": 0.005000898392854308,
+     "realised_lambda_Wd_max": 0.6951176476536153,
+     "certified_layer_margin_after_entry": 2.725957214784618
+    }
+   }
+  },
+  "wall_s": 26.39351215700026
+ },
+ {
+  "kind": "approx",
+  "surface": "PSEC",
+  "e0": 0.5,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.014186598422750218,
+   "att_dot_vs_fd": 0.0023408627765333367,
+   "att_ddot_vs_fd": 0.04557644419892615,
+   "e_dot_true_vs_fd": 0.01076554121813289,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 215.01047674418606,
+  "peak_torque_axis_mNm": [
+   118.63320930232558,
+   212.39445192568252,
+   215.01047674418606
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.7482975225852696,
+  "settle_s": 2.3425000000000002,
+  "well_defined": {
+   "min_cos_theta": 0.8709742949308816,
+   "max_abs_theta": 0.5136144977019778,
+   "max_abs_phi": 0.5,
+   "max_cond_W": 1.712253269465975,
+   "lambda_min": 0.40382722943486904,
+   "lambda_max": 1.7365840947248223,
+   "max_abs_sin_att_des": 0.6105609342411057
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 509.86598606963406,
+    "e_rms_steady_mrad": 0.5757215864148092,
+    "edot_true_max_transient": 1.527603726841145,
+    "edot_true_rms_steady": 0.0065967779110756766,
+    "sigma_true_0": -5.042216795303024,
+    "sigma_reg_0": -4.186046511627907,
+    "sigma_regulated": {
+     "entry_s": 0.36500000000000027,
+     "excursions": [
+      {
+       "start": 0.4935000000000004,
+       "end": 1.0914999999999353,
+       "t_peak": 0.9184999999999542,
+       "peak": 0.523241441964155,
+       "A_ref_rate_at_peak": 3.4820329429206245,
+       "B_euler_coupling_at_peak": 0.03935651602117587,
+       "residual_at_peak": 3.5180094424941615
+      }
+     ],
+     "max_abs_after_entry": 0.523241441964155,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.024647256830652543
+    },
+    "sigma_true": {
+     "entry_s": 0.36600000000000027,
+     "excursions": [
+      {
+       "start": 0.3825000000000003,
+       "end": 1.1104999999999332,
+       "t_peak": 0.8624999999999604,
+       "peak": 0.9953107501440139
+      },
+      {
+       "start": 1.166499999999927,
+       "end": 1.95599999999984,
+       "t_peak": 1.2974999999999126,
+       "peak": -0.1026921839583573
+      }
+     ],
+     "max_abs_after_entry": 0.9953107501440139,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.028501490444802373
+    },
+    "residual_true_sup_transient": 10.521827824033286,
+    "residual_true_sup_steady": 0.40739969133807186,
+    "residual_impl_sup_transient": 8.762116612758192,
+    "residual_impl_sup_steady": 0.0966053233831976,
+    "A_ref_rate_sup_transient": 9.204726744041222,
+    "B_euler_coupling_sup_transient": 6.48998903410332,
+    "A_ref_rate_sup_steady": 0.0977556311987017,
+    "B_euler_coupling_sup_steady": 2.183383960943367e-05,
+    "decomposition_error_sup": 0.0908216966914166,
+    "margin": {
+     "D_transformed_max": 2.384637263592946,
+     "D_transformed_steady_max": 1.800332199250363,
+     "theorem_min": -0.7923470744673029,
+     "theorem_min_steady": 0.25940204134934675,
+     "layer_min": -0.5423470744673029,
+     "layer_min_after_entry": -0.09519775049506851,
+     "sampling_or_model_residual_sup_after_entry": 8.762116612758192,
+     "realised_lambda_Wd_max": 1.820337225936016
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 715.8252017377611,
+    "e_rms_steady_mrad": 0.45336836368090006,
+    "edot_true_max_transient": 2.525651875545191,
+    "edot_true_rms_steady": 0.0061968992810879754,
+    "sigma_true_0": -6.4943689992093,
+    "sigma_reg_0": -4.186046511627907,
+    "sigma_regulated": {
+     "entry_s": 0.548499999999995,
+     "excursions": [
+      {
+       "start": 0.557999999999994,
+       "end": 1.3254999999999095,
+       "t_peak": 0.9244999999999536,
+       "peak": 1.8648729021523078,
+       "A_ref_rate_at_peak": 13.120044494498654,
+       "B_euler_coupling_at_peak": -0.009552603492108012,
+       "residual_at_peak": 13.097582269293163
+      },
+      {
+       "start": 1.347999999999907,
+       "end": 2.0369999999998476,
+       "t_peak": 1.6874999999998697,
+       "peak": -0.8263838587580907,
+       "A_ref_rate_at_peak": -7.125664976481944,
+       "B_euler_coupling_at_peak": 0.00112780948678423,
+       "residual_at_peak": -7.119303707139617
+      },
+      {
+       "start": 2.106499999999871,
+       "end": 2.322499999999943,
+       "t_peak": 2.215499999999907,
+       "peak": 0.18849761290773337,
+       "A_ref_rate_at_peak": 5.68185205880922,
+       "B_euler_coupling_at_peak": -2.551052258082251e-05,
+       "residual_at_peak": 5.6654288740440375
+      },
+      {
+       "start": 2.409499999999972,
+       "end": 2.5870000000000313,
+       "t_peak": 2.517000000000008,
+       "peak": 0.09533959771322104,
+       "A_ref_rate_at_peak": 2.6985375170657795,
+       "B_euler_coupling_at_peak": 2.2600172490842516e-05,
+       "residual_at_peak": 2.697890704076992
+      }
+     ],
+     "max_abs_after_entry": 1.8648729021523078,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.020385496928679518
+    },
+    "sigma_true": {
+     "entry_s": 0.4995000000000004,
+     "excursions": [
+      {
+       "start": 0.5035,
+       "end": 1.2954999999999128,
+       "t_peak": 0.848499999999962,
+       "peak": 3.752495214590231
+      },
+      {
+       "start": 1.302499999999912,
+       "end": 2.0374999999998478,
+       "t_peak": 1.6504999999998737,
+       "peak": -1.9069849553723435
+      },
+      {
+       "start": 2.0509999999998523,
+       "end": 2.7590000000000887,
+       "t_peak": 2.247499999999918,
+       "peak": 0.48183666651232127
+      }
+     ],
+     "max_abs_after_entry": 3.752495214590231,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02344766621141625
+    },
+    "residual_true_sup_transient": 47.06616157488196,
+    "residual_true_sup_steady": 0.33314223913534746,
+    "residual_impl_sup_transient": 27.028715657183767,
+    "residual_impl_sup_steady": 0.07885788735384236,
+    "A_ref_rate_sup_transient": 26.550320129702342,
+    "B_euler_coupling_sup_transient": 4.3697088718764725,
+    "A_ref_rate_sup_steady": 0.07992971769990115,
+    "B_euler_coupling_sup_steady": 2.505108918725291e-05,
+    "decomposition_error_sup": 0.8301409096669055,
+    "margin": {
+     "D_transformed_max": 1.5524174632594208,
+     "D_transformed_steady_max": 1.5003966263544444,
+     "theorem_min": 0.7056485661330427,
+     "theorem_min_steady": 0.7992860725619999,
+     "layer_min": 0.9556485661330427,
+     "layer_min_after_entry": 0.9713888753090565,
+     "sampling_or_model_residual_sup_after_entry": 27.028715657183767,
+     "realised_lambda_Wd_max": 1.7391691820467232
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 500.0,
+    "e_rms_steady_mrad": 0.15149575590283287,
+    "edot_true_max_transient": 1.9571831527138233,
+    "edot_true_rms_steady": 0.0009518092390781482,
+    "sigma_true_0": -4.186046511627907,
+    "sigma_reg_0": -4.186046511627907,
+    "sigma_regulated": {
+     "entry_s": 0.2670000000000002,
+     "excursions": [
+      {
+       "start": 0.46300000000000036,
+       "end": 0.5809999999999914,
+       "t_peak": 0.538999999999996,
+       "peak": -0.06923372763750821,
+       "A_ref_rate_at_peak": 0.0,
+       "B_euler_coupling_at_peak": -3.9284902043475594,
+       "residual_at_peak": -3.9256402881801664
+      }
+     ],
+     "max_abs_after_entry": 0.06923372763750821,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005314704300995814
+    },
+    "sigma_true": {
+     "entry_s": 0.21050000000000016,
+     "excursions": [
+      {
+       "start": 0.2480000000000002,
+       "end": 0.2820000000000002,
+       "t_peak": 0.2690000000000002,
+       "peak": 0.07244017788792367
+      },
+      {
+       "start": 0.3090000000000002,
+       "end": 0.630499999999986,
+       "t_peak": 0.46100000000000035,
+       "peak": -0.44628406822019795
+      },
+      {
+       "start": 0.6824999999999802,
+       "end": 0.9469999999999511,
+       "t_peak": 0.8034999999999669,
+       "peak": 0.08724643052523867
+      },
+      {
+       "start": 1.1194999999999322,
+       "end": 1.3339999999999086,
+       "t_peak": 1.2104999999999222,
+       "peak": -0.0710743334507966
+      }
+     ],
+     "max_abs_after_entry": 0.44628406822019795,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005316086628947207
+    },
+    "residual_true_sup_transient": 14.416926932686515,
+    "residual_true_sup_steady": 0.0010366055614135228,
+    "residual_impl_sup_transient": 5.505621503858997,
+    "residual_impl_sup_steady": 0.00018772846964828366,
+    "A_ref_rate_sup_transient": 0.0,
+    "B_euler_coupling_sup_transient": 5.498607745655356,
+    "A_ref_rate_sup_steady": 0.0,
+    "B_euler_coupling_sup_steady": 0.0001460841126349301,
+    "decomposition_error_sup": 0.08124279113371458,
+    "margin": {
+     "D_transformed_max": 1.2194537347656857,
+     "D_transformed_steady_max": 0.4014899414919985,
+     "theorem_min": 1.3049832774217656,
+     "theorem_min_steady": 2.7773181053144027,
+     "layer_min": 1.5549832774217656,
+     "layer_min_after_entry": 2.5001018817523972,
+     "sampling_or_model_residual_sup_after_entry": 4.4009578983781665,
+     "realised_lambda_Wd_max": 0.709306105959803
+    }
+   }
+  },
+  "wall_s": 9.541420052999456
+ },
+ {
+  "kind": "approx",
+  "surface": "PSEC",
+  "e0": 0.5,
+  "dt": 0.00025,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.007066516526031685,
+   "att_dot_vs_fd": 0.001170728339565219,
+   "att_ddot_vs_fd": 0.022706090327898387,
+   "e_dot_true_vs_fd": 0.005382115183177882,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 215.01047674418606,
+  "peak_torque_axis_mNm": [
+   118.63320930232558,
+   211.51876937866683,
+   215.01047674418606
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.7482529583889703,
+  "settle_s": 2.34475,
+  "well_defined": {
+   "min_cos_theta": 0.8708876150494826,
+   "max_abs_theta": 0.5137908894993903,
+   "max_abs_phi": 0.5,
+   "max_cond_W": 1.7126000914692665,
+   "lambda_min": 0.401953253937649,
+   "lambda_max": 1.73798339441267,
+   "max_abs_sin_att_des": 0.6108051502046816
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 509.88385375882683,
+    "e_rms_steady_mrad": 0.5756871403256771,
+    "edot_true_max_transient": 1.5261036264324337,
+    "edot_true_rms_steady": 0.006595252213575248,
+    "sigma_true_0": -5.042216795303024,
+    "sigma_reg_0": -4.186046511627907,
+    "sigma_regulated": {
+     "entry_s": 0.3652499999999875,
+     "excursions": [
+      {
+       "start": 0.4939999999999733,
+       "end": 1.0919999999999483,
+       "t_peak": 0.9184999999999266,
+       "peak": 0.5241439625208648,
+       "A_ref_rate_at_peak": 3.4839464191151204,
+       "B_euler_coupling_at_peak": 0.039322267452326344,
+       "residual_at_peak": 3.5215761185084675
+      }
+     ],
+     "max_abs_after_entry": 0.5241439625208648,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.024643534335436278
+    },
+    "sigma_true": {
+     "entry_s": 0.3659999999999874,
+     "excursions": [
+      {
+       "start": 0.3824999999999856,
+       "end": 1.1109999999999547,
+       "t_peak": 0.8624999999999328,
+       "peak": 0.997942399182338
+      },
+      {
+       "start": 1.1664999999999732,
+       "end": 1.956500000000237,
+       "t_peak": 1.297250000000017,
+       "peak": -0.1030918227504333
+      }
+     ],
+     "max_abs_after_entry": 0.997942399182338,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.028497239948071636
+    },
+    "residual_true_sup_transient": 10.533911048946802,
+    "residual_true_sup_steady": 0.4079818918077749,
+    "residual_impl_sup_transient": 8.791152687746255,
+    "residual_impl_sup_steady": 0.09716895347859311,
+    "A_ref_rate_sup_transient": 9.21385093493705,
+    "B_euler_coupling_sup_transient": 6.485606353171321,
+    "A_ref_rate_sup_steady": 0.09774281414533321,
+    "B_euler_coupling_sup_steady": 2.1830925892365097e-05,
+    "decomposition_error_sup": 0.04539942764850036,
+    "margin": {
+     "D_transformed_max": 2.384637263592946,
+     "D_transformed_steady_max": 1.800332157653037,
+     "theorem_min": -0.7923470744673029,
+     "theorem_min_steady": 0.2594021162245337,
+     "layer_min": -0.5423470744673029,
+     "layer_min_after_entry": -0.0957932358387783,
+     "sampling_or_model_residual_sup_after_entry": 8.791152687746255,
+     "realised_lambda_Wd_max": 1.82046674393535
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 715.9892506868187,
+    "e_rms_steady_mrad": 0.4533386874440661,
+    "edot_true_max_transient": 2.5260262414041517,
+    "edot_true_rms_steady": 0.006196060310453304,
+    "sigma_true_0": -6.4943689992093,
+    "sigma_reg_0": -4.186046511627907,
+    "sigma_regulated": {
+     "entry_s": 0.5484999999999673,
+     "excursions": [
+      {
+       "start": 0.5582499999999663,
+       "end": 1.3260000000000265,
+       "t_peak": 0.9247499999999259,
+       "peak": 1.866620921835611,
+       "A_ref_rate_at_peak": 13.123857718042732,
+       "B_euler_coupling_at_peak": -0.009600719884976025,
+       "residual_at_peak": 13.107799166619458
+      },
+      {
+       "start": 1.348250000000034,
+       "end": 2.0372500000002307,
+       "t_peak": 1.6877500000001473,
+       "peak": -0.8281191544860683,
+       "A_ref_rate_at_peak": -7.133047608809295,
+       "B_euler_coupling_at_peak": 0.0011304483339325245,
+       "residual_at_peak": -7.1292967205706805
+      },
+      {
+       "start": 2.107000000000192,
+       "end": 2.3242500000000716,
+       "t_peak": 2.2162500000001315,
+       "peak": 0.18944162867138306,
+       "A_ref_rate_at_peak": 5.69198170582804,
+       "B_euler_coupling_at_peak": -2.5318846455061862e-05,
+       "residual_at_peak": 5.683746627396874
+      },
+      {
+       "start": 2.408750000000025,
+       "end": 2.5882499999999253,
+       "t_peak": 2.5172499999999647,
+       "peak": 0.09631940722221688,
+       "A_ref_rate_at_peak": 2.706058366719171,
+       "B_euler_coupling_at_peak": 2.2459852295816194e-05,
+       "residual_at_peak": 2.7057486494992014
+      }
+     ],
+     "max_abs_after_entry": 1.866620921835611,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02038286309496517
+    },
+    "sigma_true": {
+     "entry_s": 0.4994999999999727,
+     "excursions": [
+      {
+       "start": 0.5037499999999723,
+       "end": 1.2957500000000164,
+       "t_peak": 0.8487499999999343,
+       "peak": 3.754860224198339
+      },
+      {
+       "start": 1.3025000000000186,
+       "end": 2.0380000000002303,
+       "t_peak": 1.650750000000135,
+       "peak": -1.9093108641815397
+      },
+      {
+       "start": 2.051250000000223,
+       "end": 2.7594999999998304,
+       "t_peak": 2.2482500000001138,
+       "peak": 0.48390944026738636
+      }
+     ],
+     "max_abs_after_entry": 3.754860224198339,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023444680859601483
+    },
+    "residual_true_sup_transient": 47.09080296080569,
+    "residual_true_sup_steady": 0.3337043707818911,
+    "residual_impl_sup_transient": 26.97943313731899,
+    "residual_impl_sup_steady": 0.07938162066125543,
+    "A_ref_rate_sup_transient": 26.630427441753795,
+    "B_euler_coupling_sup_transient": 4.366934296149894,
+    "A_ref_rate_sup_steady": 0.07991987745504205,
+    "B_euler_coupling_sup_steady": 2.5050189299577518e-05,
+    "decomposition_error_sup": 0.4024889036016397,
+    "margin": {
+     "D_transformed_max": 1.5524174230377257,
+     "D_transformed_steady_max": 1.5003965710239293,
+     "theorem_min": 0.7056486385320939,
+     "theorem_min_steady": 0.7992861721569273,
+     "layer_min": 0.9556486385320939,
+     "layer_min_after_entry": 0.9713263203819915,
+     "sampling_or_model_residual_sup_after_entry": 26.97943313731899,
+     "realised_lambda_Wd_max": 1.7390140479276854
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 500.0,
+    "e_rms_steady_mrad": 0.15149534866781128,
+    "edot_true_max_transient": 1.9561402782134134,
+    "edot_true_rms_steady": 0.0009518010441542012,
+    "sigma_true_0": -4.186046511627907,
+    "sigma_reg_0": -4.186046511627907,
+    "sigma_regulated": {
+     "entry_s": 0.2669999999999983,
+     "excursions": [
+      {
+       "start": 0.46274999999997674,
+       "end": 0.5814999999999637,
+       "t_peak": 0.5392499999999684,
+       "peak": -0.0694631341104229,
+       "A_ref_rate_at_peak": 0.0,
+       "B_euler_coupling_at_peak": -3.9304939322924297,
+       "residual_at_peak": -3.9290682647780155
+      }
+     ],
+     "max_abs_after_entry": 0.0694631341104229,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.0053146780547887705
+    },
+    "sigma_true": {
+     "entry_s": 0.21050000000000016,
+     "excursions": [
+      {
+       "start": 0.2482500000000002,
+       "end": 0.2822499999999966,
+       "t_peak": 0.2689999999999981,
+       "peak": 0.07192927335760438
+      },
+      {
+       "start": 0.30924999999999364,
+       "end": 0.6307499999999583,
+       "t_peak": 0.4612499999999769,
+       "peak": -0.44662246899336544
+      },
+      {
+       "start": 0.6824999999999526,
+       "end": 0.9474999999999234,
+       "t_peak": 0.8037499999999392,
+       "peak": 0.08750479183934555
+      },
+      {
+       "start": 1.1189999999999574,
+       "end": 1.3345000000000293,
+       "t_peak": 1.210749999999988,
+       "peak": -0.07136184100972301
+      }
+     ],
+     "max_abs_after_entry": 0.44662246899336544,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.00531605336880246
+    },
+    "residual_true_sup_transient": 14.395055855266722,
+    "residual_true_sup_steady": 0.0010229700029941724,
+    "residual_impl_sup_transient": 5.500989297557707,
+    "residual_impl_sup_steady": 0.0001668398236077534,
+    "A_ref_rate_sup_transient": 0.0,
+    "B_euler_coupling_sup_transient": 5.497486793839416,
+    "A_ref_rate_sup_steady": 0.0,
+    "B_euler_coupling_sup_steady": 0.00014605378052472286,
+    "decomposition_error_sup": 0.0406214323361489,
+    "margin": {
+     "D_transformed_max": 1.2194537347656857,
+     "D_transformed_steady_max": 0.4014897332795971,
+     "theorem_min": 1.3049832774217656,
+     "theorem_min_steady": 2.777318480096725,
+     "layer_min": 1.5549832774217656,
+     "layer_min_after_entry": 2.49933265185771,
+     "sampling_or_model_residual_sup_after_entry": 4.403623881787716,
+     "realised_lambda_Wd_max": 0.7088543914960882
+    }
+   }
+  },
+  "wall_s": 18.947693605000495
+ },
+ {
+  "kind": "exact",
+  "surface": "PSEC",
+  "e0": 0.5,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.014466998191409175,
+   "att_dot_vs_fd": 0.0027670603043825626,
+   "att_ddot_vs_fd": 0.05549619693366026,
+   "e_dot_true_vs_fd": 0.015077345620759797,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 300.23398929701466,
+  "peak_torque_axis_mNm": [
+   125.29688283735096,
+   300.23398929701466,
+   86.3029300157486
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.616830205730571,
+  "settle_s": 0.5875,
+  "well_defined": {
+   "min_cos_theta": 0.8775825618903728,
+   "max_abs_theta": 0.5,
+   "max_abs_phi": 0.5,
+   "max_cond_W": 1.6857964171683395,
+   "lambda_min": 0.9570515805428715,
+   "lambda_max": 1.4997281309643502,
+   "max_abs_sin_att_des": 0.3912745942324734
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 511.54679586724336,
+    "e_rms_steady_mrad": 0.4661468905841017,
+    "edot_true_max_transient": 1.448266920213681,
+    "edot_true_rms_steady": 0.005503230988681174,
+    "sigma_true_0": -5.042216795303024,
+    "sigma_reg_0": -5.042216795303024,
+    "sigma_regulated": {
+     "entry_s": 0.36600000000000027,
+     "excursions": [],
+     "max_abs_after_entry": 0.04935285171742812,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023536335159469346
+    },
+    "sigma_true": {
+     "entry_s": 0.36600000000000027,
+     "excursions": [],
+     "max_abs_after_entry": 0.04935285171742812,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023536335159469346
+    },
+    "residual_true_sup_transient": 0.08447475798145376,
+    "residual_true_sup_steady": 0.0011760911117513762,
+    "margin": {
+     "D_transformed_max": 2.384637263592946,
+     "D_transformed_steady_max": 1.8002764231028539,
+     "theorem_min": -0.7923470744673029,
+     "theorem_min_steady": 0.259502438414863,
+     "layer_min": -0.5423470744673029,
+     "layer_min_after_entry": 0.21137268208767246,
+     "sampling_or_model_residual_sup_after_entry": 0.023656551897271783,
+     "realised_lambda_Wd_max": 2.1892920353850434,
+     "certified_layer_margin_after_entry": 0.18771613019040068
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 560.2045251124795,
+    "e_rms_steady_mrad": 0.37448091328565125,
+    "edot_true_max_transient": 2.396315913471978,
+    "edot_true_rms_steady": 0.00515520991871515,
+    "sigma_true_0": -6.4943689992093,
+    "sigma_reg_0": -6.4943689992093,
+    "sigma_regulated": {
+     "entry_s": 0.45700000000000035,
+     "excursions": [],
+     "max_abs_after_entry": 0.04908900848910017,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019547347360560956
+    },
+    "sigma_true": {
+     "entry_s": 0.45700000000000035,
+     "excursions": [],
+     "max_abs_after_entry": 0.04908900848910017,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019547347360560956
+    },
+    "residual_true_sup_transient": 0.16814835464319344,
+    "residual_true_sup_steady": 0.0010552272277642438,
+    "margin": {
+     "D_transformed_max": 1.552417253089974,
+     "D_transformed_steady_max": 1.5003268917750046,
+     "theorem_min": 0.7056489444380465,
+     "theorem_min_steady": 0.7994115948049916,
+     "layer_min": 0.9556489444380465,
+     "layer_min_after_entry": 0.9664455163546877,
+     "sampling_or_model_residual_sup_after_entry": 0.01914120261817409,
+     "realised_lambda_Wd_max": 1.6576078217399766,
+     "certified_layer_margin_after_entry": 0.9473043137365136
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 500.0,
+    "e_rms_steady_mrad": 0.1514946358295787,
+    "edot_true_max_transient": 1.413089631841911,
+    "edot_true_rms_steady": 0.000951875299476133,
+    "sigma_true_0": -4.186046511627907,
+    "sigma_reg_0": -4.186046511627907,
+    "sigma_regulated": {
+     "entry_s": 0.35500000000000026,
+     "excursions": [],
+     "max_abs_after_entry": 0.048777497554386984,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323838214788116
+    },
+    "sigma_true": {
+     "entry_s": 0.35500000000000026,
+     "excursions": [],
+     "max_abs_after_entry": 0.048777497554386984,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323838214788116
+    },
+    "residual_true_sup_transient": 0.05560751896642202,
+    "residual_true_sup_steady": 5.102316784669214e-05,
+    "margin": {
+     "D_transformed_max": 1.2194537347656857,
+     "D_transformed_steady_max": 0.4012276038764262,
+     "theorem_min": 1.3049832774217656,
+     "theorem_min_steady": 2.777790313022433,
+     "layer_min": 1.5549832774217656,
+     "layer_min_after_entry": 2.5394520730565597,
+     "sampling_or_model_residual_sup_after_entry": 0.010363900491790964,
+     "realised_lambda_Wd_max": 0.632283781307599,
+     "certified_layer_margin_after_entry": 2.529088172564769
+    }
+   }
+  },
+  "wall_s": 13.518254565000461
+ },
+ {
+  "kind": "exact",
+  "surface": "PSEC",
+  "e0": 0.5,
+  "dt": 0.00025,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.00723349339826207,
+   "att_dot_vs_fd": 0.0013826060221444614,
+   "att_ddot_vs_fd": 0.027760264569501203,
+   "e_dot_true_vs_fd": 0.007536060996657934,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 300.23398929701466,
+  "peak_torque_axis_mNm": [
+   125.29688283735096,
+   300.23398929701466,
+   86.12654545214004
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.6168028449653918,
+  "settle_s": 0.5875,
+  "well_defined": {
+   "min_cos_theta": 0.8775825618903728,
+   "max_abs_theta": 0.5,
+   "max_abs_phi": 0.5,
+   "max_cond_W": 1.6857964171683395,
+   "lambda_min": 0.9570581310018769,
+   "lambda_max": 1.4996379695663589,
+   "max_abs_sin_att_des": 0.3916087048375254
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 511.5657765799022,
+    "e_rms_steady_mrad": 0.46612366316047577,
+    "edot_true_max_transient": 1.4473178507068791,
+    "edot_true_rms_steady": 0.005502049644997051,
+    "sigma_true_0": -5.042216795303024,
+    "sigma_reg_0": -5.042216795303024,
+    "sigma_regulated": {
+     "entry_s": 0.36649999999998734,
+     "excursions": [],
+     "max_abs_after_entry": 0.04904089747151594,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023533344786655974
+    },
+    "sigma_true": {
+     "entry_s": 0.36649999999998734,
+     "excursions": [],
+     "max_abs_after_entry": 0.04904089747151594,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023533344786655974
+    },
+    "residual_true_sup_transient": 0.042320847526752914,
+    "residual_true_sup_steady": 0.0005879826247818798,
+    "margin": {
+     "D_transformed_max": 2.384637263592946,
+     "D_transformed_steady_max": 1.8002763972867157,
+     "theorem_min": -0.7923470744673029,
+     "theorem_min_steady": 0.2595024848839116,
+     "layer_min": -0.5423470744673029,
+     "layer_min_after_entry": 0.2110485680080627,
+     "sampling_or_model_residual_sup_after_entry": 0.01180763048214628,
+     "realised_lambda_Wd_max": 2.18889201605555,
+     "certified_layer_margin_after_entry": 0.19924093752591643
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 560.3416611717552,
+    "e_rms_steady_mrad": 0.3744649315263235,
+    "edot_true_max_transient": 2.396315913471978,
+    "edot_true_rms_steady": 0.005154647382641623,
+    "sigma_true_0": -6.4943689992093,
+    "sigma_reg_0": -6.4943689992093,
+    "sigma_regulated": {
+     "entry_s": 0.45699999999997737,
+     "excursions": [],
+     "max_abs_after_entry": 0.04984204677070386,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019545488513866525
+    },
+    "sigma_true": {
+     "entry_s": 0.45699999999997737,
+     "excursions": [],
+     "max_abs_after_entry": 0.04984204677070386,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019545488513866525
+    },
+    "residual_true_sup_transient": 0.08402451304735337,
+    "residual_true_sup_steady": 0.00052762821572927,
+    "margin": {
+     "D_transformed_max": 1.552417438526859,
+     "D_transformed_steady_max": 1.5003268516001211,
+     "theorem_min": 0.7056486106516537,
+     "theorem_min_steady": 0.7994116671197817,
+     "layer_min": 0.9556486106516537,
+     "layer_min_after_entry": 0.9664243672164354,
+     "sampling_or_model_residual_sup_after_entry": 0.009573017528178296,
+     "realised_lambda_Wd_max": 1.6573340575857516,
+     "certified_layer_margin_after_entry": 0.9568513496882571
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 500.0,
+    "e_rms_steady_mrad": 0.15149420865579794,
+    "edot_true_max_transient": 1.4125419371484382,
+    "edot_true_rms_steady": 0.0009518667633678005,
+    "sigma_true_0": -4.186046511627907,
+    "sigma_reg_0": -4.186046511627907,
+    "sigma_regulated": {
+     "entry_s": 0.3552499999999886,
+     "excursions": [],
+     "max_abs_after_entry": 0.049289265908559865,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323807185969302
+    },
+    "sigma_true": {
+     "entry_s": 0.3552499999999886,
+     "excursions": [],
+     "max_abs_after_entry": 0.049289265908559865,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323807185969302
+    },
+    "residual_true_sup_transient": 0.0279066909741168,
+    "residual_true_sup_steady": 2.5512029567936745e-05,
+    "margin": {
+     "D_transformed_max": 1.2194537347656857,
+     "D_transformed_steady_max": 0.4012274527878429,
+     "theorem_min": 1.3049832774217656,
+     "theorem_min_steady": 2.777790584981883,
+     "layer_min": 1.5549832774217656,
+     "layer_min_after_entry": 2.539159981908317,
+     "sampling_or_model_residual_sup_after_entry": 0.005185422702429901,
+     "realised_lambda_Wd_max": 0.6323965021997912,
+     "certified_layer_margin_after_entry": 2.533974559205887
+    }
+   }
+  },
+  "wall_s": 26.31238670899984
+ },
+ {
+  "kind": "approx",
+  "surface": "PSEC",
+  "e0": 0.3,
+  "dt": 0.000125,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.001551448023384694,
+   "att_dot_vs_fd": 0.0003425026702762457,
+   "att_ddot_vs_fd": 0.00498079870198298,
+   "e_dot_true_vs_fd": 0.0014402435757133736,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 149.5187258064516,
+  "peak_torque_axis_mNm": [
+   82.49777667493798,
+   84.80179867477051,
+   149.5187258064516
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.7482218595918845,
+  "settle_s": 1.65475,
+  "well_defined": {
+   "min_cos_theta": 0.955336489125606,
+   "max_abs_theta": 0.3,
+   "max_abs_phi": 0.3,
+   "max_cond_W": 1.3560878511477088,
+   "lambda_min": 0.32782850006916564,
+   "lambda_max": 1.5825695649644467,
+   "max_abs_sin_att_des": 0.3293850060843532
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 316.39712309721205,
+    "e_rms_steady_mrad": 0.5756721118540857,
+    "edot_true_max_transient": 0.974421657478509,
+    "edot_true_rms_steady": 0.006594838653405166,
+    "sigma_true_0": -3.4311623307835726,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.34962499999997537,
+     "excursions": [
+      {
+       "start": 0.4537499999999639,
+       "end": 1.040875000000103,
+       "t_peak": 0.6268750000000012,
+       "peak": 0.37275545132201776,
+       "A_ref_rate_at_peak": 6.250741045123922,
+       "B_euler_coupling_at_peak": -0.144508815984175,
+       "residual_at_peak": 6.104781288648651
+      }
+     ],
+     "max_abs_after_entry": 0.37275545132201776,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.024641612989493487
+    },
+    "sigma_true": {
+     "entry_s": 0.34362499999997603,
+     "excursions": [
+      {
+       "start": 0.35424999999997486,
+       "end": 1.053625000000096,
+       "t_peak": 0.668125000000015,
+       "peak": 0.9581963517662753
+      },
+      {
+       "start": 1.1461250000000447,
+       "end": 1.4172499999998944,
+       "t_peak": 1.2983749999999603,
+       "peak": -0.08582479643233157
+      },
+      {
+       "start": 1.8458749999996569,
+       "end": 1.9184999999996166,
+       "t_peak": 1.8831249999996362,
+       "peak": -0.05364366224770763
+      }
+     ],
+     "max_abs_after_entry": 0.9581963517662753,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.028495135351294665
+    },
+    "residual_true_sup_transient": 11.497437221561082,
+    "residual_true_sup_steady": 0.4082723354835853,
+    "residual_impl_sup_transient": 9.823311641699837,
+    "residual_impl_sup_steady": 0.09745058934954254,
+    "A_ref_rate_sup_transient": 10.044731250818606,
+    "B_euler_coupling_sup_transient": 2.112936697224028,
+    "A_ref_rate_sup_steady": 0.09773623787223036,
+    "B_euler_coupling_sup_steady": 2.1829379103843302e-05,
+    "decomposition_error_sup": 0.014611666638897347,
+    "margin": {
+     "D_transformed_max": 2.0553307512832553,
+     "D_transformed_steady_max": 1.8003321366904976,
+     "theorem_min": -0.19959535230985948,
+     "theorem_min_steady": 0.2594021539571041,
+     "layer_min": 0.050404647690140525,
+     "layer_min_after_entry": 0.22313607350503117,
+     "sampling_or_model_residual_sup_after_entry": 9.823311641699837,
+     "realised_lambda_Wd_max": 2.5707818585748043
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 400.8989854673808,
+    "e_rms_steady_mrad": 0.4533067161520983,
+    "edot_true_max_transient": 1.530769967604689,
+    "edot_true_rms_steady": 0.006195742483280623,
+    "sigma_true_0": -3.9891055645745834,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.4653749999999626,
+     "excursions": [
+      {
+       "start": 0.4818749999999608,
+       "end": 1.1543750000000401,
+       "t_peak": 0.6370000000000046,
+       "peak": 0.9358413786879545,
+       "A_ref_rate_at_peak": 8.439769315704552,
+       "B_euler_coupling_at_peak": 0.017545479597441033,
+       "residual_at_peak": 8.45485335802971
+      },
+      {
+       "start": 1.2056250000000117,
+       "end": 1.5504999999998206,
+       "t_peak": 1.3704999999999203,
+       "peak": -0.4317096542996273,
+       "A_ref_rate_at_peak": -5.204132799660837,
+       "B_euler_coupling_at_peak": 5.596918121558365e-05,
+       "residual_at_peak": -5.201811342631613
+      }
+     ],
+     "max_abs_after_entry": 0.9358413786879545,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.020381539636073434
+    },
+    "sigma_true": {
+     "entry_s": 0.42687499999996686,
+     "excursions": [
+      {
+       "start": 0.43324999999996616,
+       "end": 1.134625000000051,
+       "t_peak": 0.7428750000000399,
+       "peak": 1.9430485263837427
+      },
+      {
+       "start": 1.1478750000000437,
+       "end": 1.8684999999996443,
+       "t_peak": 1.4063749999999005,
+       "peak": -0.7883435966711687
+      }
+     ],
+     "max_abs_after_entry": 1.9430485263837427,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02344317957715448
+    },
+    "residual_true_sup_transient": 26.274543165517212,
+    "residual_true_sup_steady": 0.33398499116355485,
+    "residual_impl_sup_transient": 18.08271271639011,
+    "residual_impl_sup_steady": 0.07964333552350134,
+    "A_ref_rate_sup_transient": 17.901400538932645,
+    "B_euler_coupling_sup_transient": 1.6739996630204494,
+    "A_ref_rate_sup_steady": 0.07991491928733821,
+    "B_euler_coupling_sup_steady": 2.5049720549006234e-05,
+    "decomposition_error_sup": 0.04779846837201873,
+    "margin": {
+     "D_transformed_max": 1.5524174693223352,
+     "D_transformed_steady_max": 1.500396543483637,
+     "theorem_min": 0.7056485552197969,
+     "theorem_min_steady": 0.7992862217294534,
+     "layer_min": 0.9556485552197969,
+     "layer_min_after_entry": 0.9764921535281652,
+     "sampling_or_model_residual_sup_after_entry": 18.08271271639011,
+     "realised_lambda_Wd_max": 2.030270065081189
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 300.0,
+    "e_rms_steady_mrad": 0.15149452761072207,
+    "edot_true_max_transient": 1.1386300836727987,
+    "edot_true_rms_steady": 0.0009518007779669271,
+    "sigma_true_0": -2.6977667493796527,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.2483749999999865,
+     "excursions": [],
+     "max_abs_after_entry": 0.04999578120989279,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.0053146660100573
+    },
+    "sigma_true": {
+     "entry_s": 0.22524999999998904,
+     "excursions": [
+      {
+       "start": 0.3037499999999804,
+       "end": 0.5517499999999761,
+       "t_peak": 0.43599999999996586,
+       "peak": -0.19936427271588908
+      },
+      {
+       "start": 0.6881250000000216,
+       "end": 0.7542500000000437,
+       "t_peak": 0.7203750000000324,
+       "peak": 0.05250191027038072
+      }
+     ],
+     "max_abs_after_entry": 0.19936427271588908,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005316036677173914
+    },
+    "residual_true_sup_transient": 6.750982197604394,
+    "residual_true_sup_steady": 0.0010161565477333767,
+    "residual_impl_sup_transient": 2.888455099830375,
+    "residual_impl_sup_steady": 0.0001564224912980472,
+    "A_ref_rate_sup_transient": 0.0,
+    "B_euler_coupling_sup_transient": 2.8878569632527076,
+    "A_ref_rate_sup_steady": 0.0,
+    "B_euler_coupling_sup_steady": 0.00014603860382589613,
+    "decomposition_error_sup": 0.014344118421444563,
+    "margin": {
+     "D_transformed_max": 0.8640043744144348,
+     "D_transformed_steady_max": 0.40148962961280776,
+     "theorem_min": 1.9447921260540173,
+     "theorem_min_steady": 2.777318666696946,
+     "layer_min": 2.1947921260540175,
+     "layer_min_after_entry": 2.635113096886914,
+     "sampling_or_model_residual_sup_after_entry": 2.888455099830375,
+     "realised_lambda_Wd_max": 0.7042674050080734
+    }
+   }
+  },
+  "wall_s": 38.00214633500036
+ },
+ {
+  "kind": "approx",
+  "surface": "PSEC",
+  "e0": 0.3,
+  "dt": 0.0005,
+  "phase": 0.0,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.0059630497024620865,
+   "att_dot_vs_fd": 0.0015045375659912402,
+   "att_ddot_vs_fd": 0.018200503814793212,
+   "e_dot_true_vs_fd": 0.005560503578229237,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 149.5187258064516,
+  "peak_torque_axis_mNm": [
+   82.49777667493798,
+   82.49777667493798,
+   149.5187258064516
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.7482926610067832,
+  "settle_s": 1.7710000000000001,
+  "well_defined": {
+   "min_cos_theta": 0.955336489125606,
+   "max_abs_theta": 0.3,
+   "max_abs_phi": 0.3,
+   "max_cond_W": 1.3560878511477088,
+   "lambda_min": 0.20026258005757858,
+   "lambda_max": 1.794167309233229,
+   "max_abs_sin_att_des": 0.342055934767757
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 317.4015818254095,
+    "e_rms_steady_mrad": 0.5757285874070052,
+    "edot_true_max_transient": 0.9492760851957016,
+    "edot_true_rms_steady": 0.00659683278831609,
+    "sigma_true_0": -3.4311623307835726,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.4140000000000003,
+     "excursions": [
+      {
+       "start": 0.44450000000000034,
+       "end": 0.8939999999999569,
+       "t_peak": 0.6474999999999841,
+       "peak": 0.6389046373034651,
+       "A_ref_rate_at_peak": 6.304735082237521,
+       "B_euler_coupling_at_peak": -0.10348178655773146,
+       "residual_at_peak": 6.193946960852213
+      }
+     ],
+     "max_abs_after_entry": 0.6389046373034651,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.024353517026750628
+    },
+    "sigma_true": {
+     "entry_s": 0.3970000000000003,
+     "excursions": [
+      {
+       "start": 0.4055000000000003,
+       "end": 1.0059999999999447,
+       "t_peak": 0.7179999999999763,
+       "peak": 1.2798426110318553
+      },
+      {
+       "start": 1.1049999999999338,
+       "end": 1.6729999999998713,
+       "t_peak": 1.4519999999998956,
+       "peak": -0.0940809942052565
+      }
+     ],
+     "max_abs_after_entry": 1.2798426110318553,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.028113643392305442
+    },
+    "residual_true_sup_transient": 14.333549375692442,
+    "residual_true_sup_steady": 0.3944974063365853,
+    "residual_impl_sup_transient": 10.467650698899224,
+    "residual_impl_sup_steady": 0.0935724501782339,
+    "A_ref_rate_sup_transient": 10.877266831601167,
+    "B_euler_coupling_sup_transient": 2.104561468187035,
+    "A_ref_rate_sup_steady": 0.09467944018524968,
+    "B_euler_coupling_sup_steady": 2.197435950552443e-05,
+    "decomposition_error_sup": 0.05991927783612461,
+    "margin": {
+     "D_transformed_max": 2.0553307512832553,
+     "D_transformed_steady_max": 1.8003309872648374,
+     "theorem_min": -0.19959535230985948,
+     "theorem_min_steady": 0.2594042229232927,
+     "layer_min": 0.050404647690140525,
+     "layer_min_after_entry": 0.1993999147209773,
+     "sampling_or_model_residual_sup_after_entry": 10.467650698899224,
+     "realised_lambda_Wd_max": 3.2418124826519263
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 416.7707365122295,
+    "e_rms_steady_mrad": 0.4533613356226156,
+    "edot_true_max_transient": 1.517480682091753,
+    "edot_true_rms_steady": 0.006196773435521707,
+    "sigma_true_0": -3.9891055645745834,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.47050000000000036,
+     "excursions": [
+      {
+       "start": 0.4945000000000004,
+       "end": 1.1089999999999334,
+       "t_peak": 0.7434999999999735,
+       "peak": 0.9838564839787661,
+       "A_ref_rate_at_peak": 7.7491142194046265,
+       "B_euler_coupling_at_peak": -0.014561038186447097,
+       "residual_at_peak": 7.72886050855792
+      },
+      {
+       "start": 1.2259999999999205,
+       "end": 1.711999999999867,
+       "t_peak": 1.5194999999998882,
+       "peak": -0.41613434734708876,
+       "A_ref_rate_at_peak": -4.236958690354955,
+       "B_euler_coupling_at_peak": 0.00048042291341393394,
+       "residual_at_peak": -4.232832930635227
+      }
+     ],
+     "max_abs_after_entry": 0.9838564839787661,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.020451874167919375
+    },
+    "sigma_true": {
+     "entry_s": 0.4205000000000003,
+     "excursions": [
+      {
+       "start": 0.4275000000000003,
+       "end": 1.111999999999933,
+       "t_peak": 0.766499999999971,
+       "peak": 2.044551378615933
+      },
+      {
+       "start": 1.1264999999999314,
+       "end": 1.8049999999998567,
+       "t_peak": 1.5254999999998875,
+       "peak": -0.7777098211067333
+      }
+     ],
+     "max_abs_after_entry": 2.044551378615933,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02352094155719849
+    },
+    "residual_true_sup_transient": 26.248349842551644,
+    "residual_true_sup_steady": 0.3330235182262012,
+    "residual_impl_sup_transient": 19.4934784081509,
+    "residual_impl_sup_steady": 0.07884205106585507,
+    "A_ref_rate_sup_transient": 19.32364208438982,
+    "B_euler_coupling_sup_transient": 1.6595074266078294,
+    "A_ref_rate_sup_steady": 0.07990897951005203,
+    "B_euler_coupling_sup_steady": 2.9470557033030034e-05,
+    "decomposition_error_sup": 0.16660778499424467,
+    "margin": {
+     "D_transformed_max": 1.5524174687233188,
+     "D_transformed_steady_max": 1.5003925719170723,
+     "theorem_min": 0.7056485562980264,
+     "theorem_min_steady": 0.79929337054927,
+     "layer_min": 0.9556485562980264,
+     "layer_min_after_entry": 0.9721522880044935,
+     "sampling_or_model_residual_sup_after_entry": 19.4934784081509,
+     "realised_lambda_Wd_max": 1.7518561193690223
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 300.0,
+    "e_rms_steady_mrad": 0.15146616625974646,
+    "edot_true_max_transient": 1.1162631057027712,
+    "edot_true_rms_steady": 0.0009517427826983415,
+    "sigma_true_0": -2.6977667493796527,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.2700000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.049940231766629845,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005315696684561582
+    },
+    "sigma_true": {
+     "entry_s": 0.2415000000000002,
+     "excursions": [
+      {
+       "start": 0.3145000000000002,
+       "end": 0.5474999999999951,
+       "t_peak": 0.44150000000000034,
+       "peak": -0.18782996040711228
+      },
+      {
+       "start": 0.6324999999999857,
+       "end": 0.8554999999999612,
+       "t_peak": 0.7464999999999732,
+       "peak": 0.08120370335269235
+      }
+     ],
+     "max_abs_after_entry": 0.18782996040711228,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005318011154605631
+    },
+    "residual_true_sup_transient": 5.8178711823486555,
+    "residual_true_sup_steady": 0.0011507441577636932,
+    "residual_impl_sup_transient": 2.6842472932969805,
+    "residual_impl_sup_steady": 0.00019491494657403186,
+    "A_ref_rate_sup_transient": 0.0,
+    "B_euler_coupling_sup_transient": 2.6819090560693857,
+    "A_ref_rate_sup_steady": 0.0,
+    "B_euler_coupling_sup_steady": 0.00016054578756729534,
+    "decomposition_error_sup": 0.0570151623996793,
+    "margin": {
+     "D_transformed_max": 0.8640043744144348,
+     "D_transformed_steady_max": 0.40147476945735294,
+     "theorem_min": 1.9447921260540173,
+     "theorem_min_steady": 2.7773454149767645,
+     "layer_min": 2.1947921260540175,
+     "layer_min_after_entry": 2.588772367798127,
+     "sampling_or_model_residual_sup_after_entry": 2.6842472932969805,
+     "realised_lambda_Wd_max": 0.579349489576189
+    }
+   }
+  },
+  "wall_s": 10.305733330999828
+ },
+ {
+  "kind": "approx",
+  "surface": "Linear c=24",
+  "e0": 0.1,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.0,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.004359250725172181,
+   "att_dot_vs_fd": 0.0005113802715316362,
+   "att_ddot_vs_fd": 0.017472901165677124,
+   "e_dot_true_vs_fd": 0.004243898684919145,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 136.4155,
+  "peak_torque_axis_mNm": [
+   75.26800000000001,
+   75.26800000000001,
+   136.4155
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.7482906304285782,
+  "settle_s": 0.912,
+  "well_defined": {
+   "min_cos_theta": 0.9950041652780258,
+   "max_abs_theta": 0.1,
+   "max_abs_phi": 0.1,
+   "max_cond_W": 1.105355590485906,
+   "lambda_min": 1.0,
+   "lambda_max": 1.0,
+   "max_abs_sin_att_des": 0.06563985612256837
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 104.64600909956934,
+    "e_rms_steady_mrad": 0.5756933254494149,
+    "edot_true_max_transient": 0.3726544275218758,
+    "edot_true_rms_steady": 0.006597598092134374,
+    "sigma_true_0": -2.757670985437703,
+    "sigma_reg_0": -2.4000000000000004,
+    "sigma_regulated": {
+     "entry_s": 0.33100000000000024,
+     "excursions": [],
+     "max_abs_after_entry": 0.04976610108970542,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.024667436035639277
+    },
+    "sigma_true": {
+     "entry_s": 0.32000000000000023,
+     "excursions": [
+      {
+       "start": 0.33200000000000024,
+       "end": 0.9484999999999509,
+       "t_peak": 0.3985000000000003,
+       "peak": 0.18596023651311389
+      }
+     ],
+     "max_abs_after_entry": 0.18596023651311389,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02852560935123293
+    },
+    "residual_true_sup_transient": 10.857002736247065,
+    "residual_true_sup_steady": 0.40621619208154347,
+    "residual_impl_sup_transient": 8.483339922072329,
+    "residual_impl_sup_steady": 0.09667440433718139,
+    "A_ref_rate_sup_transient": 8.647643114841276,
+    "B_euler_coupling_sup_transient": 0.895135953090139,
+    "A_ref_rate_sup_steady": 0.09782678977953516,
+    "B_euler_coupling_sup_steady": 2.1839219691266107e-05,
+    "decomposition_error_sup": 0.10076372843253623,
+    "margin": {
+     "D_transformed_max": 1.854958496342376,
+     "D_transformed_steady_max": 1.8003323137017913,
+     "theorem_min": 1.645041503657624,
+     "theorem_min_steady": 1.6996676862982087,
+     "layer_min": 1.895041503657624,
+     "layer_min_after_entry": 1.9257469233431395,
+     "sampling_or_model_residual_sup_after_entry": 3.49767212517746,
+     "realised_lambda_Wd_max": 1.801148686860271
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 108.72344482893723,
+    "e_rms_steady_mrad": 0.453392660210433,
+    "edot_true_max_transient": 0.43522046762568467,
+    "edot_true_rms_steady": 0.006197385994265342,
+    "sigma_true_0": -2.835220467625685,
+    "sigma_reg_0": -2.4000000000000004,
+    "sigma_regulated": {
+     "entry_s": 0.3895000000000003,
+     "excursions": [
+      {
+       "start": 0.4240000000000003,
+       "end": 0.6994999999999784,
+       "t_peak": 0.5674999999999929,
+       "peak": 0.18682063592589895,
+       "A_ref_rate_at_peak": 3.9217208884710106,
+       "B_euler_coupling_at_peak": -0.0012674804155992092,
+       "residual_at_peak": 3.9151545309884415
+      }
+     ],
+     "max_abs_after_entry": 0.18682063592589895,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02039943029690871
+    },
+    "sigma_true": {
+     "entry_s": 0.3725000000000003,
+     "excursions": [
+      {
+       "start": 0.3850000000000003,
+       "end": 0.8439999999999624,
+       "t_peak": 0.5534999999999944,
+       "peak": 0.3524177166958462
+      }
+     ],
+     "max_abs_after_entry": 0.3524177166958462,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023464289721825085
+    },
+    "residual_true_sup_transient": 14.78015619431525,
+    "residual_true_sup_steady": 0.33255029198442176,
+    "residual_impl_sup_transient": 10.993712165272457,
+    "residual_impl_sup_steady": 0.07890212176833516,
+    "A_ref_rate_sup_transient": 10.519816531970664,
+    "B_euler_coupling_sup_transient": 0.834747351070861,
+    "A_ref_rate_sup_steady": 0.07997528827502105,
+    "B_euler_coupling_sup_steady": 2.5057299351953152e-05,
+    "decomposition_error_sup": 0.08406111088310553,
+    "margin": {
+     "D_transformed_max": 1.53243961457577,
+     "D_transformed_steady_max": 1.5003967790568442,
+     "theorem_min": 1.96756038542423,
+     "theorem_min_steady": 1.9996032209431558,
+     "layer_min": 2.21756038542423,
+     "layer_min_after_entry": 2.2333877630529058,
+     "sampling_or_model_residual_sup_after_entry": 4.2729443922405554,
+     "realised_lambda_Wd_max": 1.4975894166868506
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 100.0,
+    "e_rms_steady_mrad": 0.15149639694560377,
+    "edot_true_max_transient": 0.4609589896962339,
+    "edot_true_rms_steady": 0.0009518133434781991,
+    "sigma_true_0": -2.4000000000000004,
+    "sigma_reg_0": -2.4000000000000004,
+    "sigma_regulated": {
+     "entry_s": 0.2635000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.04900885593023885,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005314805210768775
+    },
+    "sigma_true": {
+     "entry_s": 0.2650000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.04893236074629834,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005316194031353653
+    },
+    "residual_true_sup_transient": 1.6595045921755904,
+    "residual_true_sup_steady": 0.0010371113183922157,
+    "residual_impl_sup_transient": 0.9800350392386363,
+    "residual_impl_sup_steady": 0.0001877123966449526,
+    "A_ref_rate_sup_transient": 0.0,
+    "B_euler_coupling_sup_transient": 0.9708594451802179,
+    "A_ref_rate_sup_steady": 0.0,
+    "B_euler_coupling_sup_steady": 0.00014608037370182365,
+    "decomposition_error_sup": 0.1018535684383739,
+    "margin": {
+     "D_transformed_max": 0.5505020081281758,
+     "D_transformed_steady_max": 0.40149051611109543,
+     "theorem_min": 2.9494979918718243,
+     "theorem_min_steady": 3.0985094838889045,
+     "layer_min": 3.1994979918718243,
+     "layer_min_after_entry": 3.281791181692727,
+     "sampling_or_model_residual_sup_after_entry": 0.2305825753106734,
+     "realised_lambda_Wd_max": 0.4413231317955705
+    }
+   }
+  },
+  "wall_s": 7.661820413999521
+ },
+ {
+  "kind": "approx",
+  "surface": "Linear c=24",
+  "e0": 0.2,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.0,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.008769697452226666,
+   "att_dot_vs_fd": 0.0009358172340228066,
+   "att_ddot_vs_fd": 0.0315014300614731,
+   "e_dot_true_vs_fd": 0.008360148622695296,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 242.02750000000003,
+  "peak_torque_axis_mNm": [
+   133.54000000000002,
+   133.54000000000002,
+   242.02750000000003
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.7482906303789368,
+  "settle_s": 1.0915,
+  "well_defined": {
+   "min_cos_theta": 0.9800665778412416,
+   "max_abs_theta": 0.2,
+   "max_abs_phi": 0.2,
+   "max_cond_W": 1.2230488804498652,
+   "lambda_min": 1.0,
+   "lambda_max": 1.0,
+   "max_abs_sin_att_des": 0.15810643203494607
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 207.0041356460071,
+    "e_rms_steady_mrad": 0.5756933254317353,
+    "edot_true_max_transient": 0.6241057216857376,
+    "edot_true_rms_steady": 0.006597598092159494,
+    "sigma_true_0": -5.424105721685739,
+    "sigma_reg_0": -4.800000000000001,
+    "sigma_regulated": {
+     "entry_s": 0.4255000000000003,
+     "excursions": [
+      {
+       "start": 0.45400000000000035,
+       "end": 0.9774999999999477,
+       "t_peak": 0.6614999999999825,
+       "peak": 0.2610082478641586,
+       "A_ref_rate_at_peak": 5.327490642719153,
+       "B_euler_coupling_at_peak": -0.0031447788149316924,
+       "residual_at_peak": 5.320090782855548
+      }
+     ],
+     "max_abs_after_entry": 0.2610082478641586,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.024667436035644322
+    },
+    "sigma_true": {
+     "entry_s": 0.4025000000000003,
+     "excursions": [
+      {
+       "start": 0.4125000000000003,
+       "end": 1.003999999999945,
+       "t_peak": 0.6319999999999858,
+       "peak": 0.49109454488904614
+      }
+     ],
+     "max_abs_after_entry": 0.49109454488904614,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.028525609351252722
+    },
+    "residual_true_sup_transient": 15.15725584061912,
+    "residual_true_sup_steady": 0.40621619208291126,
+    "residual_impl_sup_transient": 14.777841484405343,
+    "residual_impl_sup_steady": 0.09667440433751168,
+    "A_ref_rate_sup_transient": 15.084874447147964,
+    "B_euler_coupling_sup_transient": 3.5808370073493343,
+    "A_ref_rate_sup_steady": 0.09782678977986226,
+    "B_euler_coupling_sup_steady": 2.1839219693873396e-05,
+    "decomposition_error_sup": 0.2006958360523612,
+    "margin": {
+     "D_transformed_max": 1.939876132967951,
+     "D_transformed_steady_max": 1.800332313701794,
+     "theorem_min": 1.560123867032049,
+     "theorem_min_steady": 1.699667686298206,
+     "layer_min": 1.810123867032049,
+     "layer_min_after_entry": 1.8858926901201865,
+     "sampling_or_model_residual_sup_after_entry": 6.6530180407857,
+     "realised_lambda_Wd_max": 1.807416209559716
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 227.3752689335429,
+    "e_rms_steady_mrad": 0.45339266015098645,
+    "edot_true_max_transient": 0.9211898161843263,
+    "edot_true_rms_steady": 0.006197385994287568,
+    "sigma_true_0": -5.721189816184327,
+    "sigma_reg_0": -4.800000000000001,
+    "sigma_regulated": {
+     "entry_s": 0.46000000000000035,
+     "excursions": [
+      {
+       "start": 0.47050000000000036,
+       "end": 1.084999999999936,
+       "t_peak": 0.7234999999999757,
+       "peak": 0.9659466818455558,
+       "A_ref_rate_at_peak": 8.777825973149842,
+       "B_euler_coupling_at_peak": -0.00751780404614788,
+       "residual_at_peak": 8.762358365288657
+      }
+     ],
+     "max_abs_after_entry": 0.9659466818455558,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.020399430296753885
+    },
+    "sigma_true": {
+     "entry_s": 0.43700000000000033,
+     "excursions": [
+      {
+       "start": 0.44300000000000034,
+       "end": 1.0779999999999368,
+       "t_peak": 0.6904999999999794,
+       "peak": 1.3472916566997635
+      },
+      {
+       "start": 1.1279999999999313,
+       "end": 1.4634999999998943,
+       "t_peak": 1.2789999999999146,
+       "peak": -0.1091410330651364
+      }
+     ],
+     "max_abs_after_entry": 1.3472916566997635,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023464289721232205
+    },
+    "residual_true_sup_transient": 33.80383587435098,
+    "residual_true_sup_steady": 0.33255029345707937,
+    "residual_impl_sup_transient": 24.520730265964275,
+    "residual_impl_sup_steady": 0.07890212175878208,
+    "A_ref_rate_sup_transient": 22.26667504616191,
+    "B_euler_coupling_sup_transient": 3.1011557277852706,
+    "A_ref_rate_sup_steady": 0.07997528863276403,
+    "B_euler_coupling_sup_steady": 2.5057299399253857e-05,
+    "decomposition_error_sup": 0.12695274606142348,
+    "margin": {
+     "D_transformed_max": 1.549567599079887,
+     "D_transformed_steady_max": 1.5003967790568444,
+     "theorem_min": 1.950432400920113,
+     "theorem_min_steady": 1.9996032209431556,
+     "layer_min": 2.2004324009201133,
+     "layer_min_after_entry": 2.2217018645731614,
+     "sampling_or_model_residual_sup_after_entry": 10.76853860670975,
+     "realised_lambda_Wd_max": 1.500576355315871
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 200.0,
+    "e_rms_steady_mrad": 0.15149639694550113,
+    "edot_true_max_transient": 0.884594969732548,
+    "edot_true_rms_steady": 0.0009518133434765681,
+    "sigma_true_0": -4.800000000000001,
+    "sigma_reg_0": -4.800000000000001,
+    "sigma_regulated": {
+     "entry_s": 0.36550000000000027,
+     "excursions": [],
+     "max_abs_after_entry": 0.04964700263935451,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005314805210768775
+    },
+    "sigma_true": {
+     "entry_s": 0.3820000000000003,
+     "excursions": [],
+     "max_abs_after_entry": 0.04961554266803697,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.0053161940313532
+    },
+    "residual_true_sup_transient": 5.8182074050292805,
+    "residual_true_sup_steady": 0.0010371113196858406,
+    "residual_impl_sup_transient": 3.5479432509504925,
+    "residual_impl_sup_steady": 0.00018771239664824857,
+    "A_ref_rate_sup_transient": 0.0,
+    "B_euler_coupling_sup_transient": 3.5368243482858164,
+    "A_ref_rate_sup_steady": 0.0,
+    "B_euler_coupling_sup_steady": 0.0001460803737041473,
+    "decomposition_error_sup": 0.1984192945626475,
+    "margin": {
+     "D_transformed_max": 0.7040650532630087,
+     "D_transformed_steady_max": 0.4014905161110963,
+     "theorem_min": 2.7959349467369914,
+     "theorem_min_steady": 3.0985094838889036,
+     "layer_min": 3.0459349467369914,
+     "layer_min_after_entry": 3.221823085269538,
+     "sampling_or_model_residual_sup_after_entry": 0.7771687853678004,
+     "realised_lambda_Wd_max": 0.449775468564855
+    }
+   }
+  },
+  "wall_s": 7.608038757999566
+ },
+ {
+  "kind": "approx",
+  "surface": "Linear c=24",
+  "e0": 0.3,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.0,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.014366479106686647,
+   "att_dot_vs_fd": 0.0013593711033380584,
+   "att_ddot_vs_fd": 0.04493773810671131,
+   "e_dot_true_vs_fd": 0.013570422581078545,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 347.6395,
+  "peak_torque_axis_mNm": [
+   191.812,
+   191.812,
+   347.6395
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.7482906303039031,
+  "settle_s": 1.5395,
+  "well_defined": {
+   "min_cos_theta": 0.955336489125606,
+   "max_abs_theta": 0.3,
+   "max_abs_phi": 0.3,
+   "max_cond_W": 1.3560878511477088,
+   "lambda_min": 1.0,
+   "lambda_max": 1.0,
+   "max_abs_sin_att_des": 0.2580322497890494
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 306.7463387619393,
+    "e_rms_steady_mrad": 0.5756933254080573,
+    "edot_true_max_transient": 0.8695707548086163,
+    "edot_true_rms_steady": 0.00659759809228669,
+    "sigma_true_0": -7.995558425935128,
+    "sigma_reg_0": -7.199999999999999,
+    "sigma_regulated": {
+     "entry_s": 0.47250000000000036,
+     "excursions": [
+      {
+       "start": 0.4910000000000004,
+       "end": 1.0914999999999353,
+       "t_peak": 0.8579999999999609,
+       "peak": 0.6381540510822789,
+       "A_ref_rate_at_peak": 4.936845237088873,
+       "B_euler_coupling_at_peak": 0.011115892564916852,
+       "residual_at_peak": 4.9466475523135
+      }
+     ],
+     "max_abs_after_entry": 0.6381540510822789,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.024667436035642844
+    },
+    "sigma_true": {
+     "entry_s": 0.44650000000000034,
+     "excursions": [
+      {
+       "start": 0.45500000000000035,
+       "end": 1.0924999999999352,
+       "t_peak": 0.7124999999999769,
+       "peak": 0.9147272883859269
+      },
+      {
+       "start": 1.1499999999999289,
+       "end": 1.420499999999899,
+       "t_peak": 1.2909999999999133,
+       "peak": -0.09042822566693669
+      },
+      {
+       "start": 1.8604999999998506,
+       "end": 1.9039999999998458,
+       "t_peak": 1.8824999999998482,
+       "peak": -0.051364476794641414
+      }
+     ],
+     "max_abs_after_entry": 0.9147272883859269,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.028525609351245932
+    },
+    "residual_true_sup_transient": 17.52050858958618,
+    "residual_true_sup_steady": 0.40621619208230814,
+    "residual_impl_sup_transient": 18.767604910138864,
+    "residual_impl_sup_steady": 0.09667440433737284,
+    "A_ref_rate_sup_transient": 19.195533576426197,
+    "B_euler_coupling_sup_transient": 8.500696581367954,
+    "A_ref_rate_sup_steady": 0.09782678977971784,
+    "B_euler_coupling_sup_steady": 2.1839219696792936e-05,
+    "decomposition_error_sup": 0.3257973123042319,
+    "margin": {
+     "D_transformed_max": 2.0553307512832553,
+     "D_transformed_steady_max": 1.800332313701799,
+     "theorem_min": 1.4446692487167447,
+     "theorem_min_steady": 1.699667686298201,
+     "layer_min": 1.6946692487167447,
+     "layer_min_after_entry": 1.8373498687120793,
+     "sampling_or_model_residual_sup_after_entry": 8.859745798117995,
+     "realised_lambda_Wd_max": 1.8205184854548035
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 353.1877489870838,
+    "e_rms_steady_mrad": 0.453392660057261,
+    "edot_true_max_transient": 1.4281758864694662,
+    "edot_true_rms_steady": 0.0061973859943377,
+    "sigma_true_0": -8.628175886469466,
+    "sigma_reg_0": -7.199999999999999,
+    "sigma_regulated": {
+     "entry_s": 0.4910000000000004,
+     "excursions": [
+      {
+       "start": 0.4970000000000004,
+       "end": 1.2079999999999225,
+       "t_peak": 0.7894999999999684,
+       "peak": 1.9623173609863345,
+       "A_ref_rate_at_peak": 13.864297377329876,
+       "B_euler_coupling_at_peak": -0.01982927859310113,
+       "residual_at_peak": 13.832134442429657
+      },
+      {
+       "start": 1.2364999999999193,
+       "end": 1.5329999999998867,
+       "t_peak": 1.3814999999999034,
+       "peak": -0.24073610994288694,
+       "A_ref_rate_at_peak": -4.6501763540402345,
+       "B_euler_coupling_at_peak": 0.00025393433348330774,
+       "residual_at_peak": -4.642909463579619
+      }
+     ],
+     "max_abs_after_entry": 1.9623173609863345,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02039943029676261
+    },
+    "sigma_true": {
+     "entry_s": 0.46400000000000036,
+     "excursions": [
+      {
+       "start": 0.46850000000000036,
+       "end": 1.193499999999924,
+       "t_peak": 0.7554999999999722,
+       "peak": 2.5664589023911324
+      },
+      {
+       "start": 1.2049999999999228,
+       "end": 1.9004999999998462,
+       "t_peak": 1.374999999999904,
+       "peak": -0.43511908640832214
+      }
+     ],
+     "max_abs_after_entry": 2.5664589023911324,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023464289721267326
+    },
+    "residual_true_sup_transient": 56.29837357236652,
+    "residual_true_sup_steady": 0.33255029516624623,
+    "residual_impl_sup_transient": 39.91063609920274,
+    "residual_impl_sup_steady": 0.07890212175997025,
+    "A_ref_rate_sup_transient": 34.47205257547662,
+    "B_euler_coupling_sup_transient": 6.848597116759544,
+    "A_ref_rate_sup_steady": 0.07997528904764074,
+    "B_euler_coupling_sup_steady": 2.5057299377167358e-05,
+    "decomposition_error_sup": 0.1540628789463625,
+    "margin": {
+     "D_transformed_max": 1.5524174260899775,
+     "D_transformed_steady_max": 1.5003967790568447,
+     "theorem_min": 1.9475825739100225,
+     "theorem_min_steady": 1.9996032209431553,
+     "layer_min": 2.1975825739100223,
+     "layer_min_after_entry": 2.2152142600744025,
+     "sampling_or_model_residual_sup_after_entry": 17.870270868950012,
+     "realised_lambda_Wd_max": 1.5061479651500214
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 300.0,
+    "e_rms_steady_mrad": 0.15149639694536077,
+    "edot_true_max_transient": 1.370754988129723,
+    "edot_true_rms_steady": 0.0009518133434743852,
+    "sigma_true_0": -7.199999999999999,
+    "sigma_reg_0": -7.199999999999999,
+    "sigma_regulated": {
+     "entry_s": 0.44200000000000034,
+     "excursions": [],
+     "max_abs_after_entry": 0.04950906602957486,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005314805210768825
+    },
+    "sigma_true": {
+     "entry_s": 0.4940000000000004,
+     "excursions": [],
+     "max_abs_after_entry": 0.04965060408899888,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005316194031353237
+    },
+    "residual_true_sup_transient": 12.68490564493446,
+    "residual_true_sup_steady": 0.0010371113183734806,
+    "residual_impl_sup_transient": 7.804730586848251,
+    "residual_impl_sup_steady": 0.00018771239668444878,
+    "A_ref_rate_sup_transient": 0.0,
+    "B_euler_coupling_sup_transient": 7.7919412762857245,
+    "A_ref_rate_sup_steady": 0.0,
+    "B_euler_coupling_sup_steady": 0.0001460803737379588,
+    "decomposition_error_sup": 0.31075301726735916,
+    "margin": {
+     "D_transformed_max": 0.8640043744144348,
+     "D_transformed_steady_max": 0.40149051611109765,
+     "theorem_min": 2.635995625585565,
+     "theorem_min_steady": 3.0985094838889022,
+     "layer_min": 2.885995625585565,
+     "layer_min_after_entry": 3.1772834968668486,
+     "sampling_or_model_residual_sup_after_entry": 1.3148631236325996,
+     "realised_lambda_Wd_max": 0.45333562415373596
+    }
+   }
+  },
+  "wall_s": 7.127290660999279
+ },
+ {
+  "kind": "approx",
+  "surface": "Linear c=24",
+  "e0": 0.5,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.0,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.029636999377746776,
+   "att_dot_vs_fd": 0.002153567605577944,
+   "att_ddot_vs_fd": 0.0650218753903502,
+   "e_dot_true_vs_fd": 0.027776900073700483,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 558.8634999999999,
+  "peak_torque_axis_mNm": [
+   308.356,
+   308.356,
+   558.8634999999999
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.748290630589465,
+  "settle_s": 1.9785000000000001,
+  "well_defined": {
+   "min_cos_theta": 0.8775825618903728,
+   "max_abs_theta": 0.5,
+   "max_abs_phi": 0.5,
+   "max_cond_W": 1.6857964171683395,
+   "lambda_min": 1.0,
+   "lambda_max": 1.0,
+   "max_abs_sin_att_des": 0.45797485739808685
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 503.7280339607816,
+    "e_rms_steady_mrad": 0.5756933253806985,
+    "edot_true_max_transient": 2.1251799129659306,
+    "edot_true_rms_steady": 0.006597598092394518,
+    "sigma_true_0": -12.876096609393123,
+    "sigma_reg_0": -12.0,
+    "sigma_regulated": {
+     "entry_s": 0.521499999999998,
+     "excursions": [
+      {
+       "start": 0.539499999999996,
+       "end": 1.1649999999999272,
+       "t_peak": 0.8994999999999563,
+       "peak": 0.9401104551060196,
+       "A_ref_rate_at_peak": 6.4719082201285785,
+       "B_euler_coupling_at_peak": 0.03845546650788112,
+       "residual_at_peak": 6.504607985658076
+      }
+     ],
+     "max_abs_after_entry": 0.9401104551060196,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02466743603564461
+    },
+    "sigma_true": {
+     "entry_s": 0.4955000000000004,
+     "excursions": [
+      {
+       "start": 0.5044999999999998,
+       "end": 1.1609999999999276,
+       "t_peak": 0.8669999999999599,
+       "peak": 1.2251531624064675
+      },
+      {
+       "start": 1.1874999999999247,
+       "end": 1.6784999999998707,
+       "t_peak": 1.3004999999999123,
+       "peak": -0.12317534354302662
+      },
+      {
+       "start": 1.7914999999998582,
+       "end": 1.9429999999998415,
+       "t_peak": 1.875999999999849,
+       "peak": -0.06244827497659004
+      }
+     ],
+     "max_abs_after_entry": 1.2251531624064675,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.02852560935125214
+    },
+    "residual_true_sup_transient": 22.631118874234907,
+    "residual_true_sup_steady": 0.4062161920826635,
+    "residual_impl_sup_transient": 20.35939755850746,
+    "residual_impl_sup_steady": 0.09667440433744057,
+    "A_ref_rate_sup_transient": 21.052257544279957,
+    "B_euler_coupling_sup_transient": 27.08241275001324,
+    "A_ref_rate_sup_steady": 0.09782678977979446,
+    "B_euler_coupling_sup_steady": 2.183922423018743e-05,
+    "decomposition_error_sup": 0.6669210669275003,
+    "margin": {
+     "D_transformed_max": 2.384637263592946,
+     "D_transformed_steady_max": 1.8003323137017948,
+     "theorem_min": 1.1153627364070542,
+     "theorem_min_steady": 1.6996676862982052,
+     "layer_min": 1.3653627364070542,
+     "layer_min_after_entry": 1.7306982257520769,
+     "sampling_or_model_residual_sup_after_entry": 9.996933482561317,
+     "realised_lambda_Wd_max": 1.8536589629024194
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 614.7582315925133,
+    "e_rms_steady_mrad": 0.4533926605631899,
+    "edot_true_max_transient": 2.396315913471978,
+    "edot_true_rms_steady": 0.0061973859944367765,
+    "sigma_true_0": -14.396315913471978,
+    "sigma_reg_0": -12.0,
+    "sigma_regulated": {
+     "entry_s": 0.530499999999997,
+     "excursions": [
+      {
+       "start": 0.5339999999999966,
+       "end": 1.2984999999999125,
+       "t_peak": 0.8509999999999617,
+       "peak": 4.193237593900608,
+       "A_ref_rate_at_peak": 25.130751557334328,
+       "B_euler_coupling_at_peak": -0.04421903879864075,
+       "residual_at_peak": 25.063427658061098
+      },
+      {
+       "start": 1.3089999999999113,
+       "end": 2.0074999999998377,
+       "t_peak": 1.6359999999998753,
+       "peak": -1.0293826592272182,
+       "A_ref_rate_at_peak": -8.485425732717996,
+       "B_euler_coupling_at_peak": 0.002397827221851667,
+       "residual_at_peak": -8.478930827171286
+      }
+     ],
+     "max_abs_after_entry": 4.193237593900608,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.020399430296786807
+    },
+    "sigma_true": {
+     "entry_s": 0.5005000000000003,
+     "excursions": [
+      {
+       "start": 0.503,
+       "end": 1.276499999999915,
+       "t_peak": 0.8159999999999655,
+       "peak": 5.292570380340625
+      },
+      {
+       "start": 1.2834999999999142,
+       "end": 2.0039999999998366,
+       "t_peak": 1.574999999999882,
+       "peak": -1.4104470444688224
+      },
+      {
+       "start": 2.0309999999998456,
+       "end": 2.2699999999999254,
+       "t_peak": 2.112499999999873,
+       "peak": 0.10378955266932222
+      },
+      {
+       "start": 2.394499999999967,
+       "end": 2.544500000000017,
+       "t_peak": 2.472999999999993,
+       "peak": 0.05903027907948601
+      }
+     ],
+     "max_abs_after_entry": 5.292570380340625,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023464289721355037
+    },
+    "residual_true_sup_transient": 108.87436600192794,
+    "residual_true_sup_steady": 0.3325502911741392,
+    "residual_impl_sup_transient": 73.61556743814421,
+    "residual_impl_sup_steady": 0.07890212176052497,
+    "A_ref_rate_sup_transient": 57.6058966287169,
+    "B_euler_coupling_sup_transient": 18.742020981304428,
+    "A_ref_rate_sup_steady": 0.07997528807820348,
+    "B_euler_coupling_sup_steady": 2.5057299386123735e-05,
+    "decomposition_error_sup": 0.16630345485290832,
+    "margin": {
+     "D_transformed_max": 1.5524173145544673,
+     "D_transformed_steady_max": 1.5003967790568449,
+     "theorem_min": 1.9475826854455327,
+     "theorem_min_steady": 1.9996032209431551,
+     "layer_min": 2.197582685445533,
+     "layer_min_after_entry": 2.2120520877225416,
+     "sampling_or_model_residual_sup_after_entry": 33.30730633024801,
+     "realised_lambda_Wd_max": 1.5105716840335932
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 500.0,
+    "e_rms_steady_mrad": 0.15149639694568445,
+    "edot_true_max_transient": 2.5647179919049172,
+    "edot_true_rms_steady": 0.0009518133434793958,
+    "sigma_true_0": -12.0,
+    "sigma_reg_0": -12.0,
+    "sigma_regulated": {
+     "entry_s": 0.5429999999999956,
+     "excursions": [],
+     "max_abs_after_entry": 0.04989767566935199,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005314805210814146
+    },
+    "sigma_true": {
+     "entry_s": 0.5519999999999946,
+     "excursions": [
+      {
+       "start": 0.6229999999999868,
+       "end": 0.8974999999999566,
+       "t_peak": 0.7349999999999745,
+       "peak": 0.08741237235183863
+      }
+     ],
+     "max_abs_after_entry": 0.08741237235183863,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.0053161940313533095
+    },
+    "residual_true_sup_transient": 35.98433739502081,
+    "residual_true_sup_steady": 0.0010371113330045964,
+    "residual_impl_sup_transient": 22.257333986227664,
+    "residual_impl_sup_steady": 0.00018771239674228446,
+    "A_ref_rate_sup_transient": 0.0,
+    "B_euler_coupling_sup_transient": 22.24098431218423,
+    "A_ref_rate_sup_steady": 0.0,
+    "B_euler_coupling_sup_steady": 0.00014608037379381517,
+    "decomposition_error_sup": 0.5906217296582099,
+    "margin": {
+     "D_transformed_max": 1.2194537347656857,
+     "D_transformed_steady_max": 0.40149051611109915,
+     "theorem_min": 2.2805462652343143,
+     "theorem_min_steady": 3.098509483888901,
+     "layer_min": 2.5305462652343143,
+     "layer_min_after_entry": 3.1282555676590995,
+     "sampling_or_model_residual_sup_after_entry": 1.6734164468528052,
+     "realised_lambda_Wd_max": 0.5248270012451649
+    }
+   }
+  },
+  "wall_s": 7.809490339000149
+ },
+ {
+  "kind": "exact",
+  "surface": "PSEC",
+  "e0": 0.3,
+  "dt": 0.000125,
+  "phase": 2.748893571891069,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.0025202800308932183,
+   "att_dot_vs_fd": 0.0004462426801427055,
+   "att_ddot_vs_fd": 0.011500591846460129,
+   "e_dot_true_vs_fd": 0.002508729454712366,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 211.31915965509035,
+  "peak_torque_axis_mNm": [
+   128.11273108576123,
+   211.31915965509035,
+   51.498153827747124
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.6167792204404382,
+  "settle_s": 0.50875,
+  "well_defined": {
+   "min_cos_theta": 0.955336489125606,
+   "max_abs_theta": 0.3,
+   "max_abs_phi": 0.3,
+   "max_cond_W": 1.3560878511477088,
+   "lambda_min": 0.8763497270695487,
+   "lambda_max": 1.4793161320246224,
+   "max_abs_sin_att_des": 0.21249428423181485
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 312.10087903741413,
+    "e_rms_steady_mrad": 0.46611031847610446,
+    "edot_true_max_transient": 1.0010808560395628,
+    "edot_true_rms_steady": 0.005501779116322846,
+    "sigma_true_0": -3.4311623307835726,
+    "sigma_reg_0": -3.4311623307835726,
+    "sigma_regulated": {
+     "entry_s": 0.2996249999999809,
+     "excursions": [],
+     "max_abs_after_entry": 0.049898492827619184,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023531844921814694
+    },
+    "sigma_true": {
+     "entry_s": 0.2996249999999809,
+     "excursions": [],
+     "max_abs_after_entry": 0.049898492827619184,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023531844921814694
+    },
+    "residual_true_sup_transient": 0.021587354738585418,
+    "residual_true_sup_steady": 0.00029397576045497864,
+    "margin": {
+     "D_transformed_max": 2.0553307512832553,
+     "D_transformed_steady_max": 1.800276384350945,
+     "theorem_min": -0.19959535230985948,
+     "theorem_min_steady": 0.2595025081682989,
+     "layer_min": 0.050404647690140525,
+     "layer_min_after_entry": 0.36890059611696735,
+     "sampling_or_model_residual_sup_after_entry": 0.004765832329152397,
+     "realised_lambda_Wd_max": 1.8511154626771809,
+     "certified_layer_margin_after_entry": 0.36413476378781495
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 330.99824087262834,
+    "e_rms_steady_mrad": 0.3744429603735197,
+    "edot_true_max_transient": 1.4281758864694662,
+    "edot_true_rms_steady": 0.005154465065025056,
+    "sigma_true_0": -3.9891055645745834,
+    "sigma_reg_0": -3.9891055645745834,
+    "sigma_regulated": {
+     "entry_s": 0.39812499999997003,
+     "excursions": [],
+     "max_abs_after_entry": 0.04966757974697722,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.01954456271038318
+    },
+    "sigma_true": {
+     "entry_s": 0.39812499999997003,
+     "excursions": [],
+     "max_abs_after_entry": 0.04966757974697722,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.01954456271038318
+    },
+    "residual_true_sup_transient": 0.028197799966676484,
+    "residual_true_sup_steady": 0.0002638176789040436,
+    "margin": {
+     "D_transformed_max": 1.552417466354838,
+     "D_transformed_steady_max": 1.5003268313634435,
+     "theorem_min": 0.7056485605612917,
+     "theorem_min_steady": 0.7994117035458017,
+     "layer_min": 0.9556485605612917,
+     "layer_min_after_entry": 0.9876948291702541,
+     "sampling_or_model_residual_sup_after_entry": 0.003278656154822812,
+     "realised_lambda_Wd_max": 1.9124032138115648,
+     "certified_layer_margin_after_entry": 0.9844161730154313
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 300.0,
+    "e_rms_steady_mrad": 0.15149338996779282,
+    "edot_true_max_transient": 0.9574022473674085,
+    "edot_true_rms_steady": 0.0009518665742815576,
+    "sigma_true_0": -2.6977667493796527,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.28637499999998234,
+     "excursions": [],
+     "max_abs_after_entry": 0.049764216180735926,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323790158570442
+    },
+    "sigma_true": {
+     "entry_s": 0.28637499999998234,
+     "excursions": [],
+     "max_abs_after_entry": 0.049764216180735926,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323790158570442
+    },
+    "residual_true_sup_transient": 0.012108766264191217,
+    "residual_true_sup_steady": 1.2756122875101639e-05,
+    "margin": {
+     "D_transformed_max": 0.8640043744144348,
+     "D_transformed_steady_max": 0.4012273766823297,
+     "theorem_min": 1.9447921260540173,
+     "theorem_min_steady": 2.7777907219718063,
+     "layer_min": 2.1947921260540175,
+     "layer_min_after_entry": 2.7308585364237405,
+     "sampling_or_model_residual_sup_after_entry": 0.00250107835273522,
+     "realised_lambda_Wd_max": 0.6950008491050929,
+     "certified_layer_margin_after_entry": 2.7283574580710055
+    }
+   }
+  },
+  "wall_s": 52.407745106999755
+ },
+ {
+  "kind": "exact",
+  "surface": "PSEC",
+  "e0": 0.3,
+  "dt": 0.0005,
+  "phase": 0.0,
+  "mu": 0.8,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.009654628332356197,
+   "att_dot_vs_fd": 0.0017044477153697057,
+   "att_ddot_vs_fd": 0.0442778551255647,
+   "e_dot_true_vs_fd": 0.00961553360688061,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 211.31915965509035,
+  "peak_torque_axis_mNm": [
+   128.11273108576123,
+   211.31915965509035,
+   49.30333404755667
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.6168261472576252,
+  "settle_s": 0.5115000000000001,
+  "well_defined": {
+   "min_cos_theta": 0.955336489125606,
+   "max_abs_theta": 0.3,
+   "max_abs_phi": 0.3,
+   "max_cond_W": 1.3560878511477088,
+   "lambda_min": 0.8763497270695487,
+   "lambda_max": 1.492553936545272,
+   "max_abs_sin_att_des": 0.21977686685481085
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 312.598468398481,
+    "e_rms_steady_mrad": 0.4661443315242559,
+    "edot_true_max_transient": 0.9264940577609866,
+    "edot_true_rms_steady": 0.00550311370740439,
+    "sigma_true_0": -3.4311623307835726,
+    "sigma_reg_0": -3.4311623307835726,
+    "sigma_regulated": {
+     "entry_s": 0.3780000000000003,
+     "excursions": [],
+     "max_abs_after_entry": 0.048697718951392244,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023255970104733764
+    },
+    "sigma_true": {
+     "entry_s": 0.3780000000000003,
+     "excursions": [],
+     "max_abs_after_entry": 0.048697718951392244,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023255970104733764
+    },
+    "residual_true_sup_transient": 0.084213159595798,
+    "residual_true_sup_steady": 0.0011699397785274734,
+    "margin": {
+     "D_transformed_max": 2.0553307512832553,
+     "D_transformed_steady_max": 1.8002754158692669,
+     "theorem_min": -0.19959535230985948,
+     "theorem_min_steady": 0.2595042514353194,
+     "layer_min": 0.050404647690140525,
+     "layer_min_after_entry": 0.3595036768960145,
+     "sampling_or_model_residual_sup_after_entry": 0.014036878535079067,
+     "realised_lambda_Wd_max": 2.31160053889709,
+     "certified_layer_margin_after_entry": 0.3454667983609354
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 332.924480789528,
+    "e_rms_steady_mrad": 0.37448520494777404,
+    "edot_true_max_transient": 1.4281758864694662,
+    "edot_true_rms_steady": 0.00515534195950155,
+    "sigma_true_0": -3.9891055645745834,
+    "sigma_reg_0": -3.9891055645745834,
+    "sigma_regulated": {
+     "entry_s": 0.33450000000000024,
+     "excursions": [],
+     "max_abs_after_entry": 0.04794452001913693,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.0196078248680328
+    },
+    "sigma_true": {
+     "entry_s": 0.33450000000000024,
+     "excursions": [],
+     "max_abs_after_entry": 0.04794452001913693,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.0196078248680328
+    },
+    "residual_true_sup_transient": 0.10655233195309677,
+    "residual_true_sup_steady": 0.0010596114825156544,
+    "margin": {
+     "D_transformed_max": 1.5524174547992318,
+     "D_transformed_steady_max": 1.5003218354474928,
+     "theorem_min": 0.7056485813613826,
+     "theorem_min_steady": 0.7994206961945132,
+     "layer_min": 0.9556485813613826,
+     "layer_min_after_entry": 0.9858712035546842,
+     "sampling_or_model_residual_sup_after_entry": 0.02280513539603468,
+     "realised_lambda_Wd_max": 1.818234841814143,
+     "certified_layer_margin_after_entry": 0.9630660681586495
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 300.0,
+    "e_rms_steady_mrad": 0.1514753755688156,
+    "edot_true_max_transient": 0.9190566201802063,
+    "edot_true_rms_steady": 0.0009517630428097375,
+    "sigma_true_0": -2.6977667493796527,
+    "sigma_reg_0": -2.6977667493796527,
+    "sigma_regulated": {
+     "entry_s": 0.32400000000000023,
+     "excursions": [],
+     "max_abs_after_entry": 0.049132763834972504,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.00532330030521129
+    },
+    "sigma_true": {
+     "entry_s": 0.32400000000000023,
+     "excursions": [],
+     "max_abs_after_entry": 0.049132763834972504,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.00532330030521129
+    },
+    "residual_true_sup_transient": 0.04681344121409836,
+    "residual_true_sup_steady": 5.101094648277127e-05,
+    "margin": {
+     "D_transformed_max": 0.8640043744144348,
+     "D_transformed_steady_max": 0.4012086481647594,
+     "theorem_min": 1.9447921260540173,
+     "theorem_min_steady": 2.777824433303433,
+     "layer_min": 2.1947921260540175,
+     "layer_min_after_entry": 2.7183409379233145,
+     "sampling_or_model_residual_sup_after_entry": 0.00962441304860126,
+     "realised_lambda_Wd_max": 0.6067043052432273,
+     "certified_layer_margin_after_entry": 2.7087165248747134
+    }
+   }
+  },
+  "wall_s": 13.45374579000054
+ },
+ {
+  "kind": "exact",
+  "surface": "Linear c=24",
+  "e0": 0.1,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.0,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.007345977981770835,
+   "att_dot_vs_fd": 0.0007178122729364356,
+   "att_ddot_vs_fd": 0.032818784487426145,
+   "e_dot_true_vs_fd": 0.0072262117787983415,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 146.42246357334403,
+  "peak_torque_axis_mNm": [
+   120.65842996631018,
+   146.42246357334403,
+   109.78912230367976
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.6169556515472643,
+  "settle_s": 0.3755,
+  "well_defined": {
+   "min_cos_theta": 0.9950041652780258,
+   "max_abs_theta": 0.1,
+   "max_abs_phi": 0.1,
+   "max_cond_W": 1.105355590485906,
+   "lambda_min": 1.0,
+   "lambda_max": 1.0,
+   "max_abs_sin_att_des": 0.045887570826883134
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 102.82286011435009,
+    "e_rms_steady_mrad": 0.46625626128286046,
+    "edot_true_max_transient": 0.452413376903405,
+    "edot_true_rms_steady": 0.005505154766006249,
+    "sigma_true_0": -2.757670985437703,
+    "sigma_reg_0": -2.757670985437703,
+    "sigma_regulated": {
+     "entry_s": 0.2755000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.049929032294094344,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023559187129871657
+    },
+    "sigma_true": {
+     "entry_s": 0.2755000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.049929032294094344,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023559187129871657
+    },
+    "residual_true_sup_transient": 0.17758701202974692,
+    "residual_true_sup_steady": 0.0011781840926253229,
+    "margin": {
+     "D_transformed_max": 1.854958496342376,
+     "D_transformed_steady_max": 1.800276545711017,
+     "theorem_min": 1.645041503657624,
+     "theorem_min_steady": 1.699723454288983,
+     "layer_min": 1.895041503657624,
+     "layer_min_after_entry": 1.9356511981111488,
+     "sampling_or_model_residual_sup_after_entry": 0.02617534509145858,
+     "realised_lambda_Wd_max": 1.800960610583971,
+     "certified_layer_margin_after_entry": 1.9094758530196903
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 103.8183871586581,
+    "e_rms_steady_mrad": 0.3745511375896181,
+    "edot_true_max_transient": 0.47464599633118854,
+    "edot_true_rms_steady": 0.00515628997092621,
+    "sigma_true_0": -2.835220467625685,
+    "sigma_reg_0": -2.835220467625685,
+    "sigma_regulated": {
+     "entry_s": 0.33350000000000024,
+     "excursions": [],
+     "max_abs_after_entry": 0.04897910516127563,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019561292844823355
+    },
+    "sigma_true": {
+     "entry_s": 0.33350000000000024,
+     "excursions": [],
+     "max_abs_after_entry": 0.04897910516127563,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019561292844823355
+    },
+    "residual_true_sup_transient": 0.2062779550122933,
+    "residual_true_sup_steady": 0.0010565228627029133,
+    "margin": {
+     "D_transformed_max": 1.53243961457577,
+     "D_transformed_steady_max": 1.500327078282334,
+     "theorem_min": 1.96756038542423,
+     "theorem_min_steady": 1.999672921717666,
+     "layer_min": 2.21756038542423,
+     "layer_min_after_entry": 2.2378999144055536,
+     "sampling_or_model_residual_sup_after_entry": 0.012370870698226621,
+     "realised_lambda_Wd_max": 1.4966861580700868,
+     "certified_layer_margin_after_entry": 2.225529043707327
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 100.0,
+    "e_rms_steady_mrad": 0.15149528085376554,
+    "edot_true_max_transient": 0.4304081709110711,
+    "edot_true_rms_steady": 0.0009518793747070412,
+    "sigma_true_0": -2.4000000000000004,
+    "sigma_reg_0": -2.4000000000000004,
+    "sigma_regulated": {
+     "entry_s": 0.2740000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.04863652497007048,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323945011921984
+    },
+    "sigma_true": {
+     "entry_s": 0.2740000000000002,
+     "excursions": [],
+     "max_abs_after_entry": 0.04863652497007048,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323945011921984
+    },
+    "residual_true_sup_transient": 0.09241629708026622,
+    "residual_true_sup_steady": 5.102497501477399e-05,
+    "margin": {
+     "D_transformed_max": 0.5505020081281758,
+     "D_transformed_steady_max": 0.40122830527976494,
+     "theorem_min": 2.9494979918718243,
+     "theorem_min_steady": 3.0987716947202353,
+     "layer_min": 3.1994979918718243,
+     "layer_min_after_entry": 3.301661232432031,
+     "sampling_or_model_residual_sup_after_entry": 0.018171304239248398,
+     "realised_lambda_Wd_max": 0.4421111898621896,
+     "certified_layer_margin_after_entry": 3.2834899281927825
+    }
+   }
+  },
+  "wall_s": 11.586229829999866
+ },
+ {
+  "kind": "exact",
+  "surface": "Linear c=24",
+  "e0": 0.2,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.0,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.013867099673214867,
+   "att_dot_vs_fd": 0.0014244832208766267,
+   "att_ddot_vs_fd": 0.0645360287906378,
+   "e_dot_true_vs_fd": 0.013787942321314417,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 289.90334910892545,
+  "peak_torque_axis_mNm": [
+   198.96627363015733,
+   289.90334910892545,
+   135.51959917475673
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.6169556515471354,
+  "settle_s": 0.4645,
+  "well_defined": {
+   "min_cos_theta": 0.9800665778412416,
+   "max_abs_theta": 0.2,
+   "max_abs_phi": 0.2,
+   "max_cond_W": 1.2230488804498652,
+   "lambda_min": 1.0,
+   "lambda_max": 1.0,
+   "max_abs_sin_att_des": 0.10408525527026938
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 204.88498528906632,
+    "e_rms_steady_mrad": 0.4662562612827175,
+    "edot_true_max_transient": 0.7912476122737078,
+    "edot_true_rms_steady": 0.005505154766004626,
+    "sigma_true_0": -5.424105721685739,
+    "sigma_reg_0": -5.424105721685739,
+    "sigma_regulated": {
+     "entry_s": 0.3875000000000003,
+     "excursions": [],
+     "max_abs_after_entry": 0.049863720737894246,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023559187129886458
+    },
+    "sigma_true": {
+     "entry_s": 0.3875000000000003,
+     "excursions": [],
+     "max_abs_after_entry": 0.049863720737894246,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023559187129886458
+    },
+    "residual_true_sup_transient": 0.3029707890091089,
+    "residual_true_sup_steady": 0.0011781840926223808,
+    "margin": {
+     "D_transformed_max": 1.939876132967951,
+     "D_transformed_steady_max": 1.8002765457199017,
+     "theorem_min": 1.560123867032049,
+     "theorem_min_steady": 1.6997234542800983,
+     "layer_min": 1.810123867032049,
+     "layer_min_after_entry": 1.918074009165309,
+     "sampling_or_model_residual_sup_after_entry": 0.024166068353639436,
+     "realised_lambda_Wd_max": 1.8033775562662595,
+     "certified_layer_margin_after_entry": 1.8939079408116695
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 209.18611584613146,
+    "e_rms_steady_mrad": 0.37455113758982916,
+    "edot_true_max_transient": 0.9211898161843263,
+    "edot_true_rms_steady": 0.00515628997092809,
+    "sigma_true_0": -5.721189816184327,
+    "sigma_reg_0": -5.721189816184327,
+    "sigma_regulated": {
+     "entry_s": 0.44000000000000034,
+     "excursions": [],
+     "max_abs_after_entry": 0.04866650813133849,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.01956129284491747
+    },
+    "sigma_true": {
+     "entry_s": 0.44000000000000034,
+     "excursions": [],
+     "max_abs_after_entry": 0.04866650813133849,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.01956129284491747
+    },
+    "residual_true_sup_transient": 0.3955618371581693,
+    "residual_true_sup_steady": 0.0010565228629595969,
+    "margin": {
+     "D_transformed_max": 1.549567599079887,
+     "D_transformed_steady_max": 1.500327078283107,
+     "theorem_min": 1.950432400920113,
+     "theorem_min_steady": 1.999672921716893,
+     "layer_min": 2.2004324009201133,
+     "layer_min_after_entry": 2.229196855627629,
+     "sampling_or_model_residual_sup_after_entry": 0.020766230876216207,
+     "realised_lambda_Wd_max": 1.4977918346997052,
+     "certified_layer_margin_after_entry": 2.208430624751413
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 200.0,
+    "e_rms_steady_mrad": 0.15149528085315847,
+    "edot_true_max_transient": 0.7644512887422638,
+    "edot_true_rms_steady": 0.000951879374702474,
+    "sigma_true_0": -4.800000000000001,
+    "sigma_reg_0": -4.800000000000001,
+    "sigma_regulated": {
+     "entry_s": 0.3830000000000003,
+     "excursions": [],
+     "max_abs_after_entry": 0.04844762529414823,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323945011930561
+    },
+    "sigma_true": {
+     "entry_s": 0.3830000000000003,
+     "excursions": [],
+     "max_abs_after_entry": 0.04844762529414823,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323945011930561
+    },
+    "residual_true_sup_transient": 0.16459010503186988,
+    "residual_true_sup_steady": 5.102497501430214e-05,
+    "margin": {
+     "D_transformed_max": 0.7040650532630087,
+     "D_transformed_steady_max": 0.4012283052826733,
+     "theorem_min": 2.7959349467369914,
+     "theorem_min_steady": 3.0987716947173265,
+     "layer_min": 3.0459349467369914,
+     "layer_min_after_entry": 3.2583822219572838,
+     "sampling_or_model_residual_sup_after_entry": 0.01881247526209706,
+     "realised_lambda_Wd_max": 0.46388994936754574,
+     "certified_layer_margin_after_entry": 3.239569746695187
+    }
+   }
+  },
+  "wall_s": 11.840526375000081
+ },
+ {
+  "kind": "exact",
+  "surface": "Linear c=24",
+  "e0": 0.3,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.0,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.020346509656210543,
+   "att_dot_vs_fd": 0.0021645565732970606,
+   "att_ddot_vs_fd": 0.09349545704579088,
+   "e_dot_true_vs_fd": 0.020556205325687138,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 437.1599936338211,
+  "peak_torque_axis_mNm": [
+   251.60670748388293,
+   437.1599936338211,
+   102.55007680367045
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.6169556515469597,
+  "settle_s": 0.515,
+  "well_defined": {
+   "min_cos_theta": 0.955336489125606,
+   "max_abs_theta": 0.3,
+   "max_abs_phi": 0.3,
+   "max_cond_W": 1.3560878511477088,
+   "lambda_min": 1.0,
+   "lambda_max": 1.0,
+   "max_abs_sin_att_des": 0.16579565057198076
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 305.72505698611656,
+    "e_rms_steady_mrad": 0.46625626128253356,
+    "edot_true_max_transient": 1.1264276913327003,
+    "edot_true_rms_steady": 0.0055051547660024715,
+    "sigma_true_0": -7.995558425935128,
+    "sigma_reg_0": -7.995558425935128,
+    "sigma_regulated": {
+     "entry_s": 0.4975000000000004,
+     "excursions": [],
+     "max_abs_after_entry": 0.049239287429282796,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023559187129903604
+    },
+    "sigma_true": {
+     "entry_s": 0.4975000000000004,
+     "excursions": [],
+     "max_abs_after_entry": 0.049239287429282796,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023559187129903604
+    },
+    "residual_true_sup_transient": 0.4012592758246072,
+    "residual_true_sup_steady": 0.0011781840926187725,
+    "margin": {
+     "D_transformed_max": 2.0553307512832553,
+     "D_transformed_steady_max": 1.8002765457298517,
+     "theorem_min": 1.4446692487167447,
+     "theorem_min_steady": 1.6997234542701483,
+     "layer_min": 1.6946692487167447,
+     "layer_min_after_entry": 1.9001896667824063,
+     "sampling_or_model_residual_sup_after_entry": 0.013142477328994984,
+     "realised_lambda_Wd_max": 1.8062075435503542,
+     "certified_layer_margin_after_entry": 1.8870471894534113
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 315.00842895808955,
+    "e_rms_steady_mrad": 0.3745511375899639,
+    "edot_true_max_transient": 1.4281758864694662,
+    "edot_true_rms_steady": 0.005156289970931424,
+    "sigma_true_0": -8.628175886469466,
+    "sigma_reg_0": -8.628175886469466,
+    "sigma_regulated": {
+     "entry_s": 0.4970000000000004,
+     "excursions": [],
+     "max_abs_after_entry": 0.049670030976714685,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019561292845021335
+    },
+    "sigma_true": {
+     "entry_s": 0.4970000000000004,
+     "excursions": [],
+     "max_abs_after_entry": 0.049670030976714685,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019561292845021335
+    },
+    "residual_true_sup_transient": 0.5871063500049516,
+    "residual_true_sup_steady": 0.0010565228623781175,
+    "margin": {
+     "D_transformed_max": 1.5524174601540484,
+     "D_transformed_steady_max": 1.5003270782840796,
+     "theorem_min": 1.9475825398459516,
+     "theorem_min_steady": 1.9996729217159204,
+     "layer_min": 2.1975825398459516,
+     "layer_min_after_entry": 2.223297905751293,
+     "sampling_or_model_residual_sup_after_entry": 0.02477023000835521,
+     "realised_lambda_Wd_max": 1.49873205546052,
+     "certified_layer_margin_after_entry": 2.198527675742938
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 300.0,
+    "e_rms_steady_mrad": 0.1514952808526764,
+    "edot_true_max_transient": 1.0985896138288052,
+    "edot_true_rms_steady": 0.000951879374698738,
+    "sigma_true_0": -7.199999999999999,
+    "sigma_reg_0": -7.199999999999999,
+    "sigma_regulated": {
+     "entry_s": 0.45550000000000035,
+     "excursions": [],
+     "max_abs_after_entry": 0.048770129817568286,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323945011936993
+    },
+    "sigma_true": {
+     "entry_s": 0.45550000000000035,
+     "excursions": [],
+     "max_abs_after_entry": 0.048770129817568286,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323945011936993
+    },
+    "residual_true_sup_transient": 0.23660541708171934,
+    "residual_true_sup_steady": 5.1024975016175644e-05,
+    "margin": {
+     "D_transformed_max": 0.8640043744144348,
+     "D_transformed_steady_max": 0.4012283052863305,
+     "theorem_min": 2.635995625585565,
+     "theorem_min_steady": 3.0987716947136694,
+     "layer_min": 2.885995625585565,
+     "layer_min_after_entry": 3.2252307229362516,
+     "sampling_or_model_residual_sup_after_entry": 0.018268107654928256,
+     "realised_lambda_Wd_max": 0.4805197811433009,
+     "certified_layer_margin_after_entry": 3.2069626152813235
+    }
+   }
+  },
+  "wall_s": 11.314076562999617
+ },
+ {
+  "kind": "exact",
+  "surface": "Linear c=24",
+  "e0": 0.5,
+  "dt": 0.0005,
+  "phase": 2.748893571891069,
+  "mu": 0.0,
+  "checks": {
+   "W_Winv_minus_I": 3.3306690738754696e-16,
+   "Wdot_vs_fd": 0.03261800638798551,
+   "att_dot_vs_fd": 0.003508084153116542,
+   "att_ddot_vs_fd": 0.12649044448018998,
+   "e_dot_true_vs_fd": 0.034000487341010466,
+   "steps_excluded_saturation_switch": 0,
+   "clip_active_fraction": {
+    "az": 0.0,
+    "u1": 0.0,
+    "phi_d": 0.0,
+    "theta_d": 0.0
+   },
+   "outer_loop_identical_to_controller": true
+  },
+  "peak_torque_mNm": 702.4212466620563,
+  "peak_torque_axis_mNm": [
+   286.3677683326698,
+   702.4212466620563,
+   136.61572632161938
+  ],
+  "peak_torque_time_s": 0.0,
+  "ss_rms_mrad": 0.6169556515465584,
+  "settle_s": 0.584,
+  "well_defined": {
+   "min_cos_theta": 0.8775825618903728,
+   "max_abs_theta": 0.5,
+   "max_abs_phi": 0.5,
+   "max_cond_W": 1.6857964171683395,
+   "lambda_min": 1.0,
+   "lambda_max": 1.0,
+   "max_abs_sin_att_des": 0.2930189687143253
+  },
+  "axes": {
+   "roll": {
+    "e_max_transient_mrad": 504.7311252059672,
+    "e_rms_steady_mrad": 0.46625626128209907,
+    "edot_true_max_transient": 1.789028186993314,
+    "edot_true_rms_steady": 0.005505154765997344,
+    "sigma_true_0": -12.876096609393123,
+    "sigma_reg_0": -12.876096609393123,
+    "sigma_regulated": {
+     "entry_s": 0.6019999999999891,
+     "excursions": [],
+     "max_abs_after_entry": 0.04983083213400702,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023559187129942014
+    },
+    "sigma_true": {
+     "entry_s": 0.6019999999999891,
+     "excursions": [],
+     "max_abs_after_entry": 0.04983083213400702,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.023559187129942014
+    },
+    "residual_true_sup_transient": 0.5303400197906285,
+    "residual_true_sup_steady": 0.0011781840926328169,
+    "margin": {
+     "D_transformed_max": 2.384637263592946,
+     "D_transformed_steady_max": 1.800276545751794,
+     "theorem_min": 1.1153627364070542,
+     "theorem_min_steady": 1.699723454248206,
+     "layer_min": 1.3653627364070542,
+     "layer_min_after_entry": 1.8729078244998105,
+     "sampling_or_model_residual_sup_after_entry": 0.016456665050135655,
+     "realised_lambda_Wd_max": 1.8124314828455748,
+     "certified_layer_margin_after_entry": 1.8564511594496749
+    }
+   },
+   "pitch": {
+    "e_max_transient_mrad": 525.961313780989,
+    "e_rms_steady_mrad": 0.37455113759008435,
+    "edot_true_max_transient": 2.396315913471978,
+    "edot_true_rms_steady": 0.005156289970936943,
+    "sigma_true_0": -14.396315913471978,
+    "sigma_reg_0": -14.396315913471978,
+    "sigma_regulated": {
+     "entry_s": 0.5824999999999912,
+     "excursions": [],
+     "max_abs_after_entry": 0.04895764986741674,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019561292845238474
+    },
+    "sigma_true": {
+     "entry_s": 0.5824999999999912,
+     "excursions": [],
+     "max_abs_after_entry": 0.04895764986741674,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.019561292845238474
+    },
+    "residual_true_sup_transient": 0.9431839046452808,
+    "residual_true_sup_steady": 0.0010565228627765766,
+    "margin": {
+     "D_transformed_max": 1.5524171489059753,
+     "D_transformed_steady_max": 1.500327078286415,
+     "theorem_min": 1.9475828510940247,
+     "theorem_min_steady": 1.999672921713585,
+     "layer_min": 2.1975828510940247,
+     "layer_min_after_entry": 2.2152168792301747,
+     "sampling_or_model_residual_sup_after_entry": 0.023739932256564567,
+     "realised_lambda_Wd_max": 1.5001029769811272,
+     "certified_layer_margin_after_entry": 2.1914769469736104
+    }
+   },
+   "yaw": {
+    "e_max_transient_mrad": 500.0,
+    "e_rms_steady_mrad": 0.15149528085208172,
+    "edot_true_max_transient": 1.7671869334547663,
+    "edot_true_rms_steady": 0.0009518793746937826,
+    "sigma_true_0": -12.0,
+    "sigma_reg_0": -12.0,
+    "sigma_regulated": {
+     "entry_s": 0.5559999999999942,
+     "excursions": [],
+     "max_abs_after_entry": 0.04833756001427478,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323945011943727
+    },
+    "sigma_true": {
+     "entry_s": 0.5559999999999942,
+     "excursions": [],
+     "max_abs_after_entry": 0.04833756001427478,
+     "steady_fraction_in_layer": 1.0,
+     "steady_max_abs": 0.005323945011943727
+    },
+    "residual_true_sup_transient": 0.38019726415537747,
+    "residual_true_sup_steady": 5.102497501700831e-05,
+    "margin": {
+     "D_transformed_max": 1.2194537347656857,
+     "D_transformed_steady_max": 0.40122830529511466,
+     "theorem_min": 2.2805462652343143,
+     "theorem_min_steady": 3.0987716947048853,
+     "layer_min": 2.5305462652343143,
+     "layer_min_after_entry": 3.173895564059971,
+     "sampling_or_model_residual_sup_after_entry": 0.017055211661137326,
+     "realised_lambda_Wd_max": 0.5254490646492366,
+     "certified_layer_margin_after_entry": 3.1568403523988335
+    }
+   }
+  },
+  "wall_s": 12.281544041000416
+ }
+]

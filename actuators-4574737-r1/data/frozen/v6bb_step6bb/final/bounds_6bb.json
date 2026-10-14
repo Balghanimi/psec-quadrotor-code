@@ -1,0 +1,337 @@
+{
+ "Linear:grid:13": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "Linear:grid:24": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "Linear:grid:44": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "Linear:grid:53": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "Linear:grid:80": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "Linear:grid:12": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "PSEC_R:s10:1452": {
+  "bound_activity": [
+   "alpha at lower bound (1)",
+   "log10 gamma at upper bound (3.475)"
+  ],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": true,
+   "0.5": true
+  },
+  "monotonicity_margin": 0.049994954157654536
+ },
+ "PSEC_R:s11:1362": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": true,
+   "0.5": false
+  },
+  "monotonicity_margin": 0.08936187007265017
+ },
+ "PSEC_R:s11:1189": {
+  "bound_activity": [
+   "alpha + beta at cap (24 / 24)"
+  ],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": true,
+   "0.5": false
+  },
+  "monotonicity_margin": 20.548567650242763
+ },
+ "PSEC_R:s11:1392": {
+  "bound_activity": [
+   "alpha + beta at cap (23.97 / 24)"
+  ],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": true,
+   "0.5": true
+  },
+  "monotonicity_margin": 0.3563049603771735
+ },
+ "PSEC_R:s10:1117": {
+  "bound_activity": [
+   "beta at lower bound (1)",
+   "alpha + beta at cap (23.93 / 24)"
+  ],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": true,
+   "0.5": false
+  },
+  "monotonicity_margin": 182.4736501812935
+ },
+ "PSEC_R:s11:1324": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": true,
+   "0.5": true
+  },
+  "monotonicity_margin": 0.2164253017659441
+ },
+ "PSEC_R:s10:1262": {
+  "bound_activity": [
+   "alpha + beta at cap (23.97 / 24)"
+  ],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": true,
+   "0.5": true
+  },
+  "monotonicity_margin": 4.311400397029689
+ },
+ "PSEC_U:s11:932": {
+  "bound_activity": [
+   "alpha at lower bound (1)"
+  ],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": true,
+   "0.5": true
+  },
+  "monotonicity_margin": 0.1331849326711918
+ },
+ "PSEC_U:s10:1046": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": true,
+   "0.5": true
+  },
+  "monotonicity_margin": 0.008261888567659526
+ },
+ "PSEC_U:s11:1056": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": true,
+   "0.5": true
+  },
+  "monotonicity_margin": 0.09206417333486705
+ },
+ "PSEC_U:s10:1062": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": true,
+   "0.5": false
+  },
+  "monotonicity_margin": 0.07354815392445513
+ },
+ "PSEC_U:s11:847": {
+  "bound_activity": [
+   "log10 gamma at upper bound (3.5)",
+   "mu at upper bound (0.8)"
+  ],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": false,
+   "0.5": false
+  },
+  "monotonicity_margin": 0.012120839125055127
+ },
+ "PSEC_U:s11:1011": {
+  "bound_activity": [
+   "beta at upper bound (49.97)",
+   "mu at upper bound (0.7988)"
+  ],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": false,
+   "0.5": false
+  },
+  "monotonicity_margin": 0.22719099420528455
+ },
+ "PSEC_U:s11:961": {
+  "bound_activity": [
+   "alpha + beta at cap (59.94 / 60)"
+  ],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": false,
+   "0.5": false
+  },
+  "monotonicity_margin": 1.0767096977288277
+ },
+ "PSEC_U:s10:446": {
+  "bound_activity": [
+   "alpha + beta at cap (59.95 / 60)"
+  ],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": true,
+   "0.5": true
+  },
+  "monotonicity_margin": 1.6729810334002524
+ },
+ "TSM:s10:705": {
+  "bound_activity": [
+   "log10 beta at lower bound (-0.3)"
+  ],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "TSM:s11:744": {
+  "bound_activity": [
+   "log10 beta at lower bound (-0.3)"
+  ],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "TSM:s11:691": {
+  "bound_activity": [
+   "log10 beta at lower bound (-0.3)"
+  ],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "TSM:s11:579": {
+  "bound_activity": [
+   "log10 beta at lower bound (-0.3)"
+  ],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "TSM:s10:656": {
+  "bound_activity": [
+   "r at lower bound (0.3)"
+  ],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "TSM:s10:615": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "TSM:s11:656": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "TSM:s10:667": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "NTSM:s10:547": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "NTSM:s11:612": {
+  "bound_activity": [
+   "q/p at lower bound (1.05)"
+  ],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "NTSM:s10:579": {
+  "bound_activity": [
+   "q/p at lower bound (1.05)"
+  ],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "NTSM:s11:402": {
+  "bound_activity": [
+   "q/p at lower bound (1.05)"
+  ],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "NTSM:s10:713": {
+  "bound_activity": [
+   "q/p at lower bound (1.05)"
+  ],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "NTSM:s10:115": {
+  "bound_activity": [],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "NTSM:s11:696": {
+  "bound_activity": [
+   "q/p at lower bound (1.05)"
+  ],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "NTSM:s11:624": {
+  "bound_activity": [
+   "q/p at lower bound (1.05)"
+  ],
+  "certificate_coverage_by_e0": null,
+  "monotonicity_margin": null
+ },
+ "ref:PSEC": {
+  "bound_activity": [
+   "published (not searched)"
+  ],
+  "certificate_coverage_by_e0": {
+   "0.1": true,
+   "0.2": true,
+   "0.3": false,
+   "0.5": false
+  },
+  "monotonicity_margin": 3.0
+ },
+ "_summary": {
+  "tolerance_fraction_of_range": 0.01,
+  "designs_with_active_bound": {
+   "PSEC_R": 5,
+   "PSEC_U": 5,
+   "TSM": 5,
+   "NTSM": 6,
+   "Linear": 0
+  },
+  "designs": {
+   "PSEC_R": 7,
+   "PSEC_U": 8,
+   "TSM": 8,
+   "NTSM": 8,
+   "Linear": 6
+  }
+ }
+}

@@ -1,0 +1,709 @@
+{
+ "version": "opt-v1.0",
+ "created_utc": "2026-10-11T16:10:48Z",
+ "status": "FROZEN for Step 6B-a (training and model selection). Step 6B-b holdout NOT authorised.",
+ "lineage": {
+  "step6A_draft": "opt_protocol_DRAFT.json sha256 7ff909e8aefdaac378a40e498e692113925cb2326982e70adf0c99267583070a",
+  "pilot": "pilot_protocol_v0.1.json sha256 d8d563ae37086f46dcbb51f0b3743e32d7a28cb2a20d187bbce05ec4dbad3a73",
+  "addendum": "pilot_protocol_v0.2_addendum.json sha256 932d4ed4dd44ea3cadb77c92ac84ebc5ea2b10885bb8d0469e5c250d89f43d07",
+  "evaluator_code": {
+   "sim/opt_eval.py": "ee3e2567e67ab5e7e9cd717c981699f75b1fb7806b6b8c1583c0a57af89fb794",
+   "holdout driver": "sim/run_rebaseline.py as frozen in v5_step5 (Step-5 benchmark)"
+  },
+  "rc1": "opt_protocol_v1.0-rc1.json sha256 154df46693187d75f30339244fbb364a2771fd9d7d8d76eb8b59120a2ed9ad4f",
+  "author_decision": "Step 6B-1 accepted; Step 6B-a authorised with conditions (11 Oct 2026)"
+ },
+ "changes_from_step6A_draft": [
+  {
+   "item": "search algorithm",
+   "draft": "NSGA-II, 5 objectives, pop 40 x 12 generations, 5 seeds",
+   "rc1": "SOBOL_REFINE: scrambled Sobol global design + two rounds of local Sobol refinement around the per-e0 fronts",
+   "reason": "pilot: 5-objective NSGA-II/III did not beat Latin-hypercube random sampling by the pre-registered 2 % HV margin (best score 1.0054); populations became 100 % non-dominated by generation 8-11 (selection by crowding only); NSGA-III lost parameter diversity (0.79 -> 0.41); pre-registered v0.1 rule: no evolutionary method beat RANDOM by 2 % on HV; addendum v0.2 confirmed the fallback against its pre-registered criteria"
+  },
+  {
+   "item": "training data",
+   "draft": "S1 at phase B0 / seed 0",
+   "rc1": "S1 at phase 0.2*pi (not a benchmark phase)",
+   "reason": "B0 is a holdout phase; tuning on it would let the holdout guide optimisation"
+  },
+  {
+   "item": "settling constraint",
+   "draft": "settle <= 1.5 s at every e0",
+   "rc1": "settle <= 3.0 s at every e0 (measurement-validity rule); attainment versus settle limit reported",
+   "reason": "1.5 s is not neutral: it excludes 456/1360 (33.5 %) finite TSM designs versus 137/2524 (5.4 %) PSEC_U and 3/87 Linear, and removes 38-76 TSM front points per e0 (55-68 %) versus 11-14 PSEC_U (16-27 %)"
+  },
+  {
+   "item": "bound extension",
+   "draft": "pre-declared single x2 extension rule (G4)",
+   "rc1": "no automatic extension; bound touching is reported; any extension needs written justification, author approval and a new protocol version",
+   "reason": "author directive 4.3"
+  },
+  {
+   "item": "effort counting",
+   "draft": "480 evaluations per seed",
+   "rc1": "equal numbers of VALID (simulated) candidates per family and seed; invalid candidates archived and not counted",
+   "reason": "pilot: 29-31 % of PSEC_U box samples are invalid by construction (alpha <= beta/8 or alpha + beta > 60) at zero simulation cost, so equal candidate counts gave PSEC_U fewer simulations than TSM (V6)"
+  },
+  {
+   "item": "objectives",
+   "draft": "5 objectives [log10 RMS, peak x 4]",
+   "rc1": "four 2-D Pareto problems (peak_e0, log10 true RMS), one shared archive; no aggregation or weighting",
+   "reason": "peak objectives are rank-correlated 0.89-0.99 (PSEC_U) and 0.98-0.999 (TSM), so the 5-objective problem is nearly degenerate and loses selection pressure; per-e0 fronts are what the paper reports"
+  },
+  {
+   "item": "HV reference",
+   "draft": "(1000 mN.m, 2 mrad) primary",
+   "rc1": "kept for reporting continuity only; front quality reported with IGD / additive epsilon against the pooled front and with matched-level staircases",
+   "reason": "HV ratios under five scalings stay within +/-1 % of random because the references are far from the fronts (insensitive); IGD separates methods"
+  },
+  {
+   "item": "model selection and holdout",
+   "draft": "re-evaluation of selected designs on the benchmark",
+   "rc1": "three disjoint sets: training / model selection / holdout (data_partition)",
+   "reason": "author directive section 5"
+  },
+  {
+   "item": "pymoo pin",
+   "draft": "0.6.1.5",
+   "rc1": "0.6.2 if an evolutionary method is used; not needed for Sobol methods",
+   "reason": "0.6.1.5 calls numpy.row_stack, removed in numpy 2.5.3 used by all frozen steps"
+  },
+  {
+   "item": "training peak objective",
+   "draft": "peak_e0 at one tuning condition",
+   "rc1": "peak_e0 = mean over two training phases {0.2*pi, 1.1*pi} (second phase: four 3 s transient runs); RMS from 0.2*pi only. AUTHOR DECISION (alternative: single phase as piloted, limitation disclosed)",
+   "reason": "V7: re-evaluated at the model-selection phases, 41/122 selected PSEC_U designs (34 %) changed peak by > 1 % (max 28 %) and 41/132 TSM (31 %) by > 1 % (max 7.5 %); Linear 0. RMS generalised (<= 3e-5 relative for Linear/PSEC_U, <= 6.4 % TSM). A single-phase peak therefore overfits the training phase; +50 % training cost"
+  },
+  {
+   "item": "RMS window",
+   "draft": "[10, 15) s",
+   "rc1": "unchanged; the shorter [6, 10) s window is rejected",
+   "reason": "pilot: [6,10) differs from [10,15) by up to 3.2 % for TSM (7 % of TSM designs > 1 %); <= 7e-5 for PSEC_U and Linear"
+  }
+ ],
+ "preserved_findings_not_to_be_overwritten": [
+  "exact kinematics is the primary implementation; the small-angle law is not an exact implementation of the scalar reaching law",
+  "about 51.7 % peak reduction versus c = 24 at e0 = 0.3 (not 58 %); about +32.6 % (PSEC worse) at e0 = 0.1",
+  "exact-law accuracy gains are not unique to PSEC; tuned TSM is a serious competitor (lower RMS by two decades, lower peak at e0 = 0.1 and 0.5)",
+  "the 33x claim is sampling-dependent; S2 and S4 results are empirical only (no theorem coverage)",
+  "peak torque is commanded torque only (no rotor/ESC dynamics, no saturation)",
+  "the common gain cap does not establish equal authority; identical numbers do not imply equal margins",
+  "the textbook NTSM exponent q/p = 5/7 is inadmissible",
+  "favourable and unfavourable outcomes are reported alike"
+ ],
+ "fixed_for_all_families": {
+  "law": "exact kinematics",
+  "K": 5.0,
+  "eta_att": 3.5,
+  "phi_s": 0.05,
+  "outer_loop": {
+   "kp": 6.0,
+   "kd": 4.0
+  },
+  "Ts_s": 0.0005,
+  "plant_step_s": 0.0005,
+  "disturbance": "benchmark disturbance, design bound D = (1.8, 1.5, 0.4) rad/s^2",
+  "windows_s": {
+   "peak": [
+    0.0,
+    3.0
+   ],
+   "rms": [
+    10.0,
+    15.0
+   ],
+   "spectral": [
+    11.0,
+    15.0
+   ]
+  },
+  "measurements": "controllers use only the measured (noisy, where applicable) state; the true state is used only to compute metrics. No hidden-state information enters any controller.",
+  "torque": "commanded body torque (controller output); not rotor thrust or ESC command",
+  "frozen_benchmark": "K and phi_s of the main benchmark are not changed by any study in this protocol"
+ },
+ "families_and_tiers": {
+  "Tier_R (slope-restricted)": {
+   "members": {
+    "Linear": "c in [2, 24] (subset of the 87-point grid)",
+    "PSEC_R": "alpha [1,24], beta [1,23], log10 gamma [0,3.5], mu [0.05,0.8], alpha + beta <= 24"
+   },
+   "meaning": "nominal origin slope bounded by 24 for both families; the PSEC effective feed-forward slope (dsigma/de)/lambda can still exceed 24 when lambda < 1 (reported per design)"
+  },
+  "Tier_U (broader)": {
+   "members": {
+    "Linear": "c in [2, 60]",
+    "PSEC_U": "alpha [1,40], beta [1,50], log10 gamma [0,3.5], mu [0.05,0.8], alpha + beta <= 60",
+    "TSM": "log10 beta [-0.3, 2], r in [0.30, 0.95] (0 < r < 1), published law with dsigma/de capped at 24 and |e| floor 1e-12",
+    "NTSM": "log10 beta [-0.3, 2], q/p in [1.05, 1.95] (1 < q/p < 2), published law with lambda floored at 1/24; sigma in rad"
+   },
+   "not_equal_authority": "Tier U is NOT an equal-authority comparison. Pilot: the TSM cap (24) is active in the steady window for 97 % of feasible TSM designs (median fraction of steady samples 1.0); PSEC_U effective slope (dsigma/de)/lambda reached 153 (1.6 % of feasible designs > 60); Linear slope = c. Cap/floor activity and effective slopes are reported for every reported design.",
+   "units": "PSEC, Linear and TSM sigma in rad/s; NTSM sigma in rad, so its eta and phi act on a differently scaled variable (identical numbers, different margins)"
+  }
+ },
+ "validity_checks (decode, before simulation; violations archived)": [
+  "finite, correct-length vector inside the closed box",
+  "PSEC: alpha > beta/8 strictly (dsigma/de > 0 everywhere; alpha = beta/8 is excluded although sigma is then still strictly increasing in e, because dsigma/de vanishes on {edot = 0, gamma e^2 = 3})",
+  "PSEC: mu = beta sqrt(a)/4 < 1 (well-posedness, lambda in [1-mu, 1+mu]); a = (4 mu / beta)^2 by construction",
+  "PSEC: mu <= 0.8 (SEARCH RESTRICTION, not a certificate)",
+  "PSEC: alpha + beta <= tier slope bound (24 or 60)",
+  "TSM: 0 < r < 1;  NTSM: 1 < q/p < 2 (textbook 5/7 rejected);  Linear: c > 0"
+ ],
+ "mathematical_conditions": {
+  "monotonicity": "inf dsigma/de = alpha - beta/8 (attained at edot = 0, gamma e^2 = 3), sup = alpha + beta (origin). alpha > beta/8 <=> dsigma/de > 0 everywhere; alpha = beta/8 => dsigma/de >= 0 with zeros only on {edot = 0, gamma e^2 = 3}: sigma strictly increasing in e but derivative not strictly positive; alpha < beta/8 => not monotone. Verified numerically (V2).",
+  "reaching_scalar": "eta > (1 + mu) max_i D_i holds for mu < 0.944 with eta = 3.5",
+  "reaching_euler_system": "with the exact kinematics the matched disturbance is transformed by W(attitude): D_tilde_i = sum_j |W_ij| D_j grows with tilt. Required eta at mu = 0.8 / largest mu admissible with eta = 3.5, equal-angle attitude: {\"0.0\": {\"eta_needed_mu_0p8\": 3.24, \"max_mu_for_eta_3p5\": 0.944}, \"0.1\": {\"eta_needed_mu_0p8\": 3.3389, \"max_mu_for_eta_3p5\": 0.887}, \"0.2\": {\"eta_needed_mu_0p8\": 3.4918, \"max_mu_for_eta_3p5\": 0.804}, \"0.3\": {\"eta_needed_mu_0p8\": 3.6996, \"max_mu_for_eta_3p5\": 0.703}, \"0.5\": {\"eta_needed_mu_0p8\": 4.2923, \"max_mu_for_eta_3p5\": 0.468}}",
+  "consequence": "mu <= 0.8 is a search restriction; the Euler-system reaching certificate at 0.5 rad equal-angle tilt holds only for mu <= 0.468 (31 % of pilot PSEC_U front members exceed it). For every reported PSEC design the protocol reports mu, the certificate tilt range and Step-5-style trajectory margins; no theorem coverage is claimed beyond it, nor for S2/S4.",
+  "terminal": "TSM cap and |e| floor, NTSM lambda floor are implementation modifications that change the law; they are reported, never hidden"
+ },
+ "objectives_and_constraints": {
+  "metrics": {
+   "peak_e0": "max |commanded body torque| over axes and samples 0..6000 (t in [0, 3] s), mN.m, for e0 in {0.1, 0.2, 0.3, 0.5} rad",
+   "rms": "true steady-state attitude-error RMS on [10, 15) s, mrad, e0 = 0.3, S1 (training)",
+   "settle_e0": "last sample with ||e|| > 0.02 ||e(0)|| plus one sample, s",
+   "hf": "leakage-free RMS of commanded torque above 10 and 50 Hz on [11, 15) s, mN.m (reported, not optimised)"
+  },
+  "pareto_problems": "for each e0 separately: minimise (peak_e0 [mN.m], log10 rms [log10 mrad]); four fronts from one archive; NO weighted sum, NO universal torque budget, NO cross-e0 aggregation",
+  "normalisation": "fronts in raw units (mN.m) and decades of RMS; diagnostic metrics (IGD, epsilon) in front-normalised space with the pooled-front ideal/nadir of the family, stated per figure",
+  "feasibility": "valid parameters; all runs finite; settle_e0 <= 3.0 s for every e0",
+  "settling_rule": {
+   "recommended": "3.0 s = the transient window over which the peak is measured: a design that has not settled by 3 s has an incompletely measured transient. This is a measurement-validity condition, not a performance preference.",
+   "neutrality_evidence": "3.0 s excludes 72/1360 TSM (5.3 %) and 1/2524 PSEC_U (0.04 %); if admitted, excluded TSM designs would lie on 8-21 of the per-e0 TSM fronts (low-peak end). 1.5 s excludes 33.5 % TSM vs 5.4 % PSEC_U and removes 55-68 % of TSM front points (16-27 % for PSEC_U). Neither is neutral; 3.0 s is the least restrictive rule with a measurement justification.",
+   "reporting": "fronts are also shown as attainment versus settle limit (none*, 3.0, 2.0, 1.5 s) for every family (*with transient runs extended to 6 s for designs not settled at 3 s, at model-selection stage only)"
+  },
+  "reported_not_optimised": [
+   "hf10, hf50",
+   "settle per e0",
+   "lambda range",
+   "effective feed-forward slope (dsigma/de)/lambda",
+   "cap/floor active fraction",
+   "peak time and axis (87-100 % of pilot peaks occur at t = 0)",
+   "mu and certificate tilt range (PSEC)"
+  ],
+  "ranking": "Pareto dominance per e0 only; comparisons between families only at matched levels (Study A) on model-selection and holdout data; no scalar score"
+ },
+ "search_algorithm": {
+  "name": "SOBOL_REFINE: scrambled Sobol global design + two rounds of local Sobol refinement around the per-e0 fronts",
+  "stage1": "scrambled Sobol sequence (scipy.stats.qmc.Sobol, seed 30000+s) over the family box, evaluated in sequence order until N1 VALID candidates (invalid ones archived, not counted)",
+  "stage2": "rounds k = 1, 2: F = union over e0 of the per-e0 non-dominated sets (peak_e0, log10 rms) among feasible designs of this seed, ordered by record id; N2 valid points x = clip(x_F[j mod |F|] + h_k v_j (hi - lo)), v_j scrambled Sobol on [-1,1]^d (seed 40000+100 s+k), h = (0.10, 0.05); invalid ones archived, not counted",
+  "why": "pre-registered v0.1 rule: no evolutionary method beat RANDOM by 2 % on HV; addendum v0.2 confirmed the fallback against its pre-registered criteria",
+  "software": "numpy/scipy only for the search (pymoo not needed)",
+  "addendum_evidence": {
+   "note": "training-phase pilot, 480 candidates per run, within-family comparison only; diagnostic, not evidence of any ranking",
+   "hv_S_B_score_vs_random": {
+    "NSGA2_5": 1.0054,
+    "NSGA2_2": 1.0016,
+    "NSGA3_5": 0.9937,
+    "SOBOL_REFINE": 1.0098
+   },
+   "igd_median_over_seeds": {
+    "PSEC_U": {
+     "RANDOM": 0.0709,
+     "NSGA2_5": 0.0435,
+     "NSGA2_2": 0.0496,
+     "NSGA3_5": 0.0676,
+     "SOBOL_REFINE": 0.0332
+    },
+    "TSM": {
+     "RANDOM": 0.0174,
+     "NSGA2_5": 0.0082,
+     "NSGA2_2": 0.014,
+     "NSGA3_5": null,
+     "SOBOL_REFINE": 0.009
+    }
+   },
+   "decision": {
+    "C1_hv_S_B_score": 1.0097637160992956,
+    "C1": true,
+    "C2a_igd_not_worse_than_random": true,
+    "C2b_mean_igd_ratio_to_best_EA": 0.9330406560715099,
+    "best_EA_igd": {
+     "PSEC_U": 0.04354802502460284,
+     "TSM": 0.008183857194369395
+    },
+    "C2b": true,
+    "outcome": "RECOMMEND SOBOL_REFINE (pre-registered fallback confirmed)"
+   }
+  },
+  "budget": {
+   "N1_valid": 384,
+   "N2_valid_per_round": 192,
+   "rounds": 2,
+   "proportion_note": "refinement share 50 %, as validated in the addendum (256 + 2 x 112 = 47 %); reduced scope halves every count (192 + 2 x 96)",
+   "seeds": [
+    10,
+    11
+   ],
+   "seed_note": "fresh seeds: pilot archives (seeds 0, 1) are diagnostic only and are not reused as evidence",
+   "valid_per_family": 1536,
+   "Linear": "87-point grid (2-30 step 0.5, 31-60 step 1)"
+  }
+ },
+ "data_partition": {
+  "training": "S1, Ts 0.5 ms. Phase A = 0.2*pi: e0 = 0.3 for 15 s (RMS, HF, lambda, slopes) and 3 s at e0 = 0.1, 0.2, 0.5; phase B = 1.1*pi: 3 s at all four e0. Primary peak_e0 = mean(A, B); worst-phase peak recorded. Neither phase is a model-selection, Step-5 benchmark or reserved holdout phase (asserted in code).",
+  "model_selection": {
+   "S1": "phases 0.6*pi, pi, 1.4*pi, all e0; metrics = mean over the three phases",
+   "S2": "phase 0.6*pi, e0 = 0.3 (inertia x1.3), robustness screen",
+   "S4": "phase 0.6*pi, seeds 101-103, e0 = 0.3, robustness screen",
+   "use": "(1) ALL per-e0 training-front members (union over seeds) re-evaluated on MS-S1; (2) matched-level designs chosen with MS-S1 metrics; (3) chosen designs screened on MS-S2/S4 (excluded if non-finite or settle > 3 s, exclusions reported)"
+  },
+  "holdout": {
+   "step5_benchmark (previously examined)": "S1/S2/S4 x four e0 x phases 2*pi*i/5 with seeds i = 0..4; reproducibility / re-benchmark use only; never described as unseen",
+   "prospective_independent_holdout (Step 6B-b only, not run or inspected in 6B-a)": "20 phases pi*(k + 0.25)/10, k = 0..19, S1 and S4 with noise seeds 200-219, e0 = 0.3; noise amplitude x0.5 and x2 (S4)",
+   "sensitivity_conditions (Step 6B-b)": "Ts 0.125 / 0.25 / 1 ms and the per-sample versus fixed-PSD noise convention, on the previously examined benchmark phases (labelled as such)",
+   "rule": "evaluated once, after selection is frozen; no reselection or retuning after holdout results; any deviation documented"
+  },
+  "separation_assertions": "training/model-selection phases and seeds are disjoint from holdout phases/seeds (asserted in code before any run)"
+ },
+ "overfitting_check": "pilot V7 (single training phase): RMS generalised (<= 3e-5 Linear/PSEC_U, <= 6.4 % TSM), peaks did not (34 % of PSEC_U and 31 % of TSM designs > 1 %). Protocol: selection uses MS means only; training-to-model-selection deviation of RMS and peaks, Spearman rank correlation and per-e0 front retention per family (pilot V7 measured these); designs whose MS metrics depart from training by > 5 % (RMS) or > 1 % (peak) are flagged",
+ "studies (designed here, executed only after approval)": {
+  "A_matched_accuracy": {
+   "rms_levels_mrad": [
+    1.2062,
+    0.9101,
+    0.617,
+    0.5431,
+    0.3,
+    0.1,
+    0.03,
+    0.01
+   ],
+   "anchors": "first four = Step-5 RMS of Linear c = 8, 14, 24, 28",
+   "selection": "per family and e0: the design with minimum MS-mean peak_e0 among designs with MS-mean RMS <= level (staircase); dual: minimum MS-mean RMS subject to peak_e0 <= Step-5 peak of c = 8 / 14 / 24 at that e0",
+   "holdout_designs_per_family": "union of the selections, capped at 8: e0 = 0.3 selections first, then e0 = 0.1 and 0.5, then 0.2",
+   "claims": "a difference is described only where it exceeds the holdout phase/seed spread (G6); unattainable levels are reported as unattainable (e.g. PSEC and Linear cannot reach 0.1 mrad, TSM can)"
+  },
+  "B_matched_noise": {
+   "designs": "per family the A-designs at 0.9101 and 0.6170 mrad (where attainable) and the published configurations",
+   "phi_s": [
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.8
+   ],
+   "runs": "S4 e0 = 0.3 x 5 benchmark seeds + S1 B0",
+   "metrics": "true RMS (S4), noise-induced torque sd, spectral HF10/HF50, switching statistics (outside-layer fraction, sigma sign changes per second)",
+   "comparison": "true RMS at matched noise-induced torque and noise-induced torque at matched true RMS; the main benchmark keeps phi_s = 0.05"
+  },
+  "R2-3_sensitivity": "global sensitivity of PSEC (alpha, beta, gamma, mu) from the training archive (no extra runs) + one-at-a-time K in {2.5, 5, 10} and phi_s in {0.025, 0.05, 0.1} for the selected PSEC, TSM and Linear designs (training evaluator)",
+  "optional_not_budgeted (each needs separate approval)": {
+   "R1-3_PD_gains": "one-at-a-time kp in {4, 6, 9}, kd in {3, 4, 5} for the selected designs, training evaluator, about 0.2 h",
+   "R2-1_disturbance_mismatch": "benchmark disturbance scaled x1.25 and x1.5 at fixed eta = 3.5 for the selected designs (needs a driver option), about 0.3 h"
+  },
+  "V10_detectors_on_reported_designs": "D1 sampled-data oscillation (HF50 at 0.5 ms > 0.1 mN.m and > 10x its 0.125 ms value), D2 noise-convention change > 20 %, D3 S4 slew index flagged as proxy"
+ },
+ "gates": {
+  "G1": "V1-V10 resolved in Step 6B-1 (pass, or failed and corrected in this protocol: V4 algorithm, V6 effort counting, V7 training peak)",
+  "G2": "seed-to-seed IGD of each family's front and HV(S_B) spread reported; if (max-min)/median HV(S_B) > 5 % the front is labelled seed-sensitive",
+  "G3": "bound touching (front members within 2 % of a box edge) reported per parameter; no automatic extension",
+  "G4": "training versus model-selection fidelity: flags per overfitting_check",
+  "G5": "holdout evaluated once; no reselection",
+  "G6": "comparative statements only where matched-level differences exceed holdout spread",
+  "G7": "manuscript-length policy check before resubmission"
+ },
+ "compute_estimate_h_on_4_workers": {
+  "full": {
+   "training_h": 4.7,
+   "model_selection_h": 1.26,
+   "holdout_h": 4.7,
+   "studies_h": 0.46,
+   "total_h": 11.12
+  },
+  "reduced_scope_fallback": {
+   "training_h": 2.38,
+   "model_selection_h": 0.72,
+   "holdout_h": 2.33,
+   "studies_h": 0.46,
+   "total_h": 5.9
+  },
+  "basis": "training evaluator 7.25 s per valid candidate per worker (pilot, 3,971 valid) x 1.50 for the second training phase; MS-S1 7.25 s per phase; Step-5 driver per-run times; 4 workers",
+  "full_definition": "2 seeds x 768 valid per family (PSEC_R, PSEC_U, TSM, NTSM) + Linear grid; MS-S1 for all front members (budgeted at 150 per family); MS-S2/S4 for <= 16 designs per family; holdout for <= 8 designs per family incl. extended phases",
+  "reduced_definition": "2 seeds x 384 valid per family; MS-S1 for <= 80; MS-S2/S4 for <= 8; holdout for <= 5 designs per family without extended phases",
+  "execution": "jobs of <= 100 min (session background limit 2 h), append-only resumable archive; completion verified by record counts"
+ },
+ "archive": "every candidate (valid, invalid, failed) with parameters, decode violations, all metrics, seeds, code and protocol hashes; replay check on a random sample (V9)",
+ "code_sha256": {
+  "sim/run_campaign.py": "97e8b0e43c0e5f5c564f06dcb808fe56a9712f33c30fb3f98571641fbd2af8be",
+  "sim/campaign_eval.py": "88c46a08ca88a4ac199c0b10d1456e6c09f54d6716e7e7d9a1b101d64ff9381f",
+  "sim/opt_eval.py": "ee3e2567e67ab5e7e9cd717c981699f75b1fb7806b6b8c1583c0a57af89fb794",
+  "sim/run_rebaseline.py": "ace1a967a8e7739a8e16270804474e8ba6f3c6adaa3b664b467691dfd8264b2a",
+  "sim/controller.py": "a4ea05e94cf4cb6ac201c425775d7577b12bce8a7c931a152c47e9613427ec21",
+  "sim/exact_kinematics.py": "4fdd321718eb438b5c5f689e67d8301749a1126fde1adbaa7f82959c943a0ea3",
+  "sim/psec_surface.py": "c3bbe6cc7158539814d32bb554e025a5652df5c658fd16e5b26f211bfef1cff6",
+  "sim/baselines.py": "efa2ff939d1ca8b5d70c7119a39877cf8107ec1334e92db9068fe3640e5aa244",
+  "sim/benchmark.py": "14f4762033db139b4c1a11789d1954d096789f4685e36747825282a5013bf875"
+ },
+ "software": {
+  "python": "3.13.16",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1 (qmc.Sobol with the seed= keyword)",
+  "opensmc": "2.0.0",
+  "pymoo": "not used"
+ },
+ "changes_from_rc1": [
+  {
+   "item": "training peak (author-approved)",
+   "rc1": "proposed: mean over {0.2*pi, 1.1*pi}",
+   "v1": "FROZEN: phase A = 0.2*pi (full record), phase B = 1.1*pi (four 3 s runs). Primary peak_e0 = mean of the two phases; worst-phase peak_e0 = max of the two, recorded for every candidate and used only for sensitivity (worst-rule fronts, MS candidate set). RMS from phase A only. No phase is selected retrospectively."
+  },
+  {
+   "item": "training feasibility",
+   "rc1": "settle <= 3.0 s at every e0",
+   "v1": "valid; all eight runs finite; settle_e0 <= 3.0 s at every e0 at BOTH training phases (primary rule; not a stability proof)"
+  },
+  {
+   "item": "holdout terminology",
+   "rc1": "Step-5 benchmark listed as holdout",
+   "v1": "the Step-5 benchmark (phases 2*pi*i/5, seeds 0-4) has been examined before: it may be used for reproducibility / re-benchmarking and is never described as an unseen holdout. The prospective independent holdout reserved for Step 6B-b is: 20 phases pi*(k+0.25)/10 with noise seeds 200-219, and noise amplitudes x0.5 and x2. None of these cases is run or inspected in Step 6B-a."
+  },
+  {
+   "item": "families",
+   "rc1": "TSM, NTSM",
+   "v1": "'modified TSM' (published law, dsigma/de capped at 24, |e| floor) and 'NTSM (reference)' (mathematically valid 1 < q/p < 2, lambda floor 1/24, sigma in rad) are labelled as such everywhere; no equal-actuator-authority claim"
+  },
+  {
+   "item": "method-selection disclosure",
+   "rc1": "addendum confirmed the fallback",
+   "v1": "SOBOL_REFINE was selected AFTER the initial evolutionary-method pilot. The supporting addendum (v0.2) was designed after the v0.1 results were seen: it is EXPLORATORY, not an independent confirmatory experiment. Preserved pilot outcomes: NSGA-II (5 objectives) was competitive or better for TSM (IGD 0.0082 vs 0.0090; additive epsilon 0.0124 vs 0.0170)."
+  },
+  {
+   "item": "accounting",
+   "rc1": "valid candidates counted",
+   "v1": "budget = NEW VALID SIMULATIONS per (family, seed): 384 Sobol + 192 + 192 refinement. Recorded: total proposed candidates, invalid candidates with reasons, valid simulations, cache hits, worker CPU time, wall time, parameter-bound activity, number of independently seeded searches (2 per family; Linear = one deterministic grid). Search efficiency (quality per evaluation) is reported separately from equal computational effort (evaluations, CPU)."
+  },
+  {
+   "item": "model-selection candidates",
+   "rc1": "per-e0 training-front members (union over seeds)",
+   "v1": "non-Linear families: union over seeds, e0 and rules {mean, worst-phase} of EACH SEED's per-e0 training fronts (a superset of the pooled fronts); Linear: every feasible grid point. Model selection is refused unless training is complete for every seed"
+  },
+  {
+   "item": "tiers in selection",
+   "rc1": "Tier R / Tier U",
+   "v1": "Linear selections are made twice: tier U (c <= 60) and tier R (c <= 24, the subset of the grid candidates); PSEC_R is tier R; PSEC_U, modified TSM and NTSM (reference) are tier U"
+  },
+  {
+   "item": "worker exceptions",
+   "rc1": "not specified",
+   "v1": "an unexpected exception in an evaluation is archived as a failed (non-finite) candidate with its traceback and counted; it does not abort the campaign"
+  },
+  {
+   "item": "screen and 6B-b designs",
+   "rc1": "<= 16 screened, <= 8 holdout designs",
+   "v1": "screen = first 16 of the ordered unique selection list (S2 at 0.6*pi, noise-free, seed field 101 unused; S4 at 0.6*pi, seeds 101-103; e0 = 0.3); designs proposed for 6B-b = first 8 passing the screen (NOT run in 6B-a)"
+  },
+  {
+   "item": "settling sensitivity",
+   "rc1": "attainment with 6 s extension runs",
+   "v1": "exclusion counts by family under 3.0 / 2.0 / 1.5 s and front effects from the recorded settle times; the 6 s extension runs are dropped (not needed for the counts; disclosed)"
+  }
+ ],
+ "known_limitations": [
+  "disturbance phase symmetry: d(t, phi + pi) = -d(t, phi) (benchmark.py). Steady-state RMS at the model-selection phases {0.6, 1.0, 1.4}*pi is therefore expected to be close to that at the Step-5 benchmark phases {1.6, 0, 0.4}*pi (not exactly: gyroscopic/kinematic even terms and the fixed-sign initial error break the symmetry). Training phase 0.2*pi mirrors benchmark phase 1.2*pi; 1.1*pi mirrors 0.1*pi (unused). No training or model-selection phase mirrors a reserved holdout phase; the 20 reserved holdout phases form 10 mirror pairs (k, k+10)",
+  "equal numbers of valid simulations do not imply equal coverage: 4-D PSEC boxes are sampled more sparsely than 2-D TSM/NTSM boxes; Linear is a 1-D grid",
+  "Tier U is not an equal-actuator-authority comparison (TSM cap, NTSM floor and units, PSEC effective slope)"
+ ],
+ "integrity_rules": [
+  "no superiority claim from training or model-selection data; any comparison in Step 6B-a is labelled 'model-selection data, not validated'",
+  "unfavourable outcomes are preserved: PSEC worse at e0 = 0.1 rad; possible TSM superiority in peak torque or accuracy; sampling-dependent high-frequency behaviour; scalar versus full Euler-system reaching guarantees",
+  "exact-kinematics implementation is primary; all torque statements refer to commanded torque",
+  "parameter ranges are not expanded; bound activity is reported",
+  "if a preflight fails, stop and report; the frozen protocol is not modified silently"
+ ],
+ "preflight": {
+  "P1": "evaluator reproduction: published configurations at B0 versus Step 5 (reproducibility use of the previously examined benchmark); campaign_eval phase-A records versus pilot archive records at 0.2*pi (identical x)",
+  "P2": "phase-B transient consistency: 3 s transient peaks/settles equal the opt_eval runs at 1.1*pi",
+  "P3": "separation assertions (code) for training, model-selection, Step-5 benchmark and reserved holdout phases/seeds",
+  "P4": "candidate logging: invalid reasons, cache hits, CPU/wall; interrupted-and-resumed run identical to an uninterrupted run; torn-line recovery",
+  "P5": "smoke tests PSEC_R and NTSM: 64 valid simulations each; FAIL if non-finite failures > 10 %",
+  "P6": "determinism: re-evaluation of archived records identical (timing fields excluded)",
+  "P7": "measured two-phase cost and updated compute estimate"
+ },
+ "campaign": {
+  "families": [
+   "Linear",
+   "PSEC_R",
+   "PSEC_U",
+   "TSM",
+   "NTSM"
+  ],
+  "seeds": [
+   10,
+   11
+  ],
+  "order": [
+   [
+    "Linear",
+    "grid"
+   ],
+   [
+    "PSEC_U",
+    10
+   ],
+   [
+    "TSM",
+    10
+   ],
+   [
+    "PSEC_R",
+    10
+   ],
+   [
+    "NTSM",
+    10
+   ],
+   [
+    "PSEC_U",
+    11
+   ],
+   [
+    "TSM",
+    11
+   ],
+   [
+    "PSEC_R",
+    11
+   ],
+   [
+    "NTSM",
+    11
+   ]
+  ],
+  "training_phases_rad": [
+   0.6283185307179586,
+   3.455751918948773
+  ],
+  "stage1_valid": 384,
+  "refine_valid": [
+   192,
+   192
+  ],
+  "half_widths": [
+   0.1,
+   0.05
+  ],
+  "stage1_seed_base": 30000,
+  "refine_seed_base": 40000,
+  "sobol_log2_block": 14,
+  "batch": 40,
+  "workers": 4,
+  "linear_grid": [
+   2.0,
+   2.5,
+   3.0,
+   3.5,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   7.0,
+   7.5,
+   8.0,
+   8.5,
+   9.0,
+   9.5,
+   10.0,
+   10.5,
+   11.0,
+   11.5,
+   12.0,
+   12.5,
+   13.0,
+   13.5,
+   14.0,
+   14.5,
+   15.0,
+   15.5,
+   16.0,
+   16.5,
+   17.0,
+   17.5,
+   18.0,
+   18.5,
+   19.0,
+   19.5,
+   20.0,
+   20.5,
+   21.0,
+   21.5,
+   22.0,
+   22.5,
+   23.0,
+   23.5,
+   24.0,
+   24.5,
+   25.0,
+   25.5,
+   26.0,
+   26.5,
+   27.0,
+   27.5,
+   28.0,
+   28.5,
+   29.0,
+   29.5,
+   30.0,
+   31.0,
+   32.0,
+   33.0,
+   34.0,
+   35.0,
+   36.0,
+   37.0,
+   38.0,
+   39.0,
+   40.0,
+   41.0,
+   42.0,
+   43.0,
+   44.0,
+   45.0,
+   46.0,
+   47.0,
+   48.0,
+   49.0,
+   50.0,
+   51.0,
+   52.0,
+   53.0,
+   54.0,
+   55.0,
+   56.0,
+   57.0,
+   58.0,
+   59.0,
+   60.0
+  ],
+  "smoke": {
+   "families": [
+    "PSEC_R",
+    "NTSM"
+   ],
+   "valid": 64,
+   "seed_base": 90000,
+   "max_failure_fraction": 0.1
+  },
+  "ms": {
+   "S1_phases_rad": [
+    1.8849555921538759,
+    3.141592653589793,
+    4.39822971502571
+   ],
+   "S2_phase_rad": 1.8849555921538759,
+   "S4_phase_rad": 1.8849555921538759,
+   "S4_seeds": [
+    101,
+    102,
+    103
+   ],
+   "front_rules": [
+    "mean",
+    "worst"
+   ],
+   "rms_levels_mrad": [
+    1.2062,
+    0.9101,
+    0.617,
+    0.5431,
+    0.3,
+    0.1,
+    0.03,
+    0.01
+   ],
+   "dual_peak_anchors_mNm": {
+    "c8": [
+     70.26363282546208,
+     128.48189867575755,
+     186.91087984659006,
+     286.8439746151083
+    ],
+    "c14": [
+     98.8231943559178,
+     189.01494258819548,
+     280.75429751680167,
+     442.68545163271375
+    ],
+    "c24": [
+     146.42246357334403,
+     289.90334910892545,
+     437.1599936338211,
+     702.4212466620563
+    ]
+   },
+   "selection_e0_order": [
+    "0.3",
+    "0.1",
+    "0.5",
+    "0.2"
+   ],
+   "screen_n": 16,
+   "holdout_designs": 8,
+   "linear_tiers": {
+    "R": 24.0,
+    "U": 60.0
+   }
+  },
+  "separation": {
+   "step5_benchmark_phases_rad": [
+    0.0,
+    1.2566370614359172,
+    2.5132741228718345,
+    3.7699111843077517,
+    5.026548245743669
+   ],
+   "step5_benchmark_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "reserved_holdout_phases_rad": [
+    0.07853981633974483,
+    0.39269908169872414,
+    0.7068583470577035,
+    1.0210176124166828,
+    1.335176877775662,
+    1.6493361431346414,
+    1.9634954084936207,
+    2.2776546738526,
+    2.5918139392115793,
+    2.9059732045705586,
+    3.2201324699295375,
+    3.5342917352885173,
+    3.848451000647496,
+    4.162610266006476,
+    4.476769531365455,
+    4.790928796724435,
+    5.105088062083413,
+    5.419247327442394,
+    5.733406592801372,
+    6.047565858160352
+   ],
+   "reserved_holdout_seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219
+   ]
+  }
+ }
+}

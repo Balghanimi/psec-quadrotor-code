@@ -1,0 +1,9 @@
+variant,base,perturbation,mu,reason,evidence_class
+r23|PSEC_R:s11:1362|alphax0.8,PSEC_R:s11:1362,alpha ×0.8,0.5455564168281853,"monotonicity alpha > beta/8 violated (alpha = 1.372, beta/8 = 1.574)",A
+r23|PSEC_R:s11:1362|betax1.25,PSEC_R:s11:1362,beta ×1.25,0.6819455210352318,"monotonicity alpha > beta/8 violated (alpha = 1.715, beta/8 = 1.968)",A
+r23|PSEC_U:s10:1046|alphax0.8,PSEC_U:s10:1046,alpha ×0.8,0.3623083650600165,"monotonicity alpha > beta/8 violated (alpha = 1.424, beta/8 = 1.766)",A
+r23|PSEC_U:s10:1046|betax1.25,PSEC_U:s10:1046,beta ×1.25,0.4528854563250207,"monotonicity alpha > beta/8 violated (alpha = 1.78, beta/8 = 2.207)",A
+r23|PSEC_U:s11:1056|alphax0.8,PSEC_U:s11:1056,alpha ×0.8,0.20257617640309036,"monotonicity alpha > beta/8 violated (alpha = 2.436, beta/8 = 2.789)",A
+r23|PSEC_U:s11:1056|betax1.25,PSEC_U:s11:1056,beta ×1.25,0.25322022050386295,"monotonicity alpha > beta/8 violated (alpha = 3.045, beta/8 = 3.486)",A
+r23|ref:PSEC|betax1.25,ref:PSEC,beta ×1.25,1.0,well-posedness mu = beta*sqrt(a)/4 < 1 violated (mu = 1),A
+r23|ref:PSEC|ax1.5625,ref:PSEC,a ×1.5625,1.0,well-posedness mu = beta*sqrt(a)/4 < 1 violated (mu = 1),A

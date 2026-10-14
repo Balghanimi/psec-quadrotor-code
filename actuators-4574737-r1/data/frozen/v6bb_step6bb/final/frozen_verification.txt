@@ -1,0 +1,14 @@
+v0_eta3.0 listed=20 failures=0
+v1_eta3.5 listed=20 failures=0
+v2_step2_exact listed=22 failures=0
+v2b_audit listed=24 failures=0
+v2b_step2b listed=23 failures=0
+v3_step3 listed=36 failures=0
+v4_step4 listed=58 failures=0
+v5_step5 listed=41 failures=0
+v6b1_step6b1 listed=140 failures=0
+v6ba_step6ba listed=160 failures=0
+frozen tree identical to the mid-step snapshot
+39e9a8b8591c7b6ef213334c6c8b10c55b0f356224116b7ce89371f74928d485  MANIFEST_v6ba_step6ba.txt
+a7acab181da5b2be4ded31c80b3277d84822dd10361dff39257ac0444cc4161c  v6ba_step6ba/protocol/opt_protocol_v1.0.json
+holdout protocol and frozen 6B-b code hashes OK

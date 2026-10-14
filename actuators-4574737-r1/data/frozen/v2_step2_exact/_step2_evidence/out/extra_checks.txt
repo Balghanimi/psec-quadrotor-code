@@ -1,0 +1,59 @@
+1. excursions after entry of the regulated sigma (counts per axis)
+   approx e0=0.1 dt=5.00e-04 phase=2.749: [1, 1, 0]  max|s| after entry [0.0561, 0.1971, 0.0479]
+   approx e0=0.1 dt=2.50e-04 phase=2.749: [1, 1, 0]  max|s| after entry [0.0562, 0.198, 0.049]
+   approx e0=0.2 dt=5.00e-04 phase=2.749: [2, 1, 0]  max|s| after entry [0.1668, 0.7015, 0.0485]
+   approx e0=0.2 dt=2.50e-04 phase=2.749: [2, 1, 0]  max|s| after entry [0.1677, 0.7019, 0.0496]
+   approx e0=0.3 dt=5.00e-04 phase=0.000: [1, 2, 0]  max|s| after entry [0.6389, 0.9839, 0.0499]
+   approx e0=0.3 dt=5.00e-04 phase=2.749: [1, 2, 0]  max|s| after entry [0.3709, 0.935, 0.0476]
+   approx e0=0.3 dt=2.50e-04 phase=2.749: [1, 2, 0]  max|s| after entry [0.3721, 0.9355, 0.0488]
+   approx e0=0.3 dt=1.25e-04 phase=2.749: [1, 2, 0]  max|s| after entry [0.3728, 0.9358, 0.05]
+   approx e0=0.5 dt=5.00e-04 phase=2.749: [1, 4, 1]  max|s| after entry [0.5232, 1.8649, 0.0692]
+   approx e0=0.5 dt=2.50e-04 phase=2.749: [1, 4, 1]  max|s| after entry [0.5241, 1.8666, 0.0695]
+   exact  e0=0.1 dt=5.00e-04 phase=2.749: [0, 0, 0]  max|s| after entry [0.0494, 0.0491, 0.0495]
+   exact  e0=0.1 dt=2.50e-04 phase=2.749: [0, 0, 0]  max|s| after entry [0.049, 0.0493, 0.0495]
+   exact  e0=0.2 dt=5.00e-04 phase=2.749: [0, 0, 0]  max|s| after entry [0.0478, 0.0488, 0.0495]
+   exact  e0=0.2 dt=2.50e-04 phase=2.749: [0, 0, 0]  max|s| after entry [0.0495, 0.0497, 0.0496]
+   exact  e0=0.3 dt=5.00e-04 phase=0.000: [0, 0, 0]  max|s| after entry [0.0487, 0.0479, 0.0491]
+   exact  e0=0.3 dt=5.00e-04 phase=2.749: [0, 0, 0]  max|s| after entry [0.048, 0.0492, 0.0495]
+   exact  e0=0.3 dt=2.50e-04 phase=2.749: [0, 0, 0]  max|s| after entry [0.0497, 0.0499, 0.0497]
+   exact  e0=0.3 dt=1.25e-04 phase=2.749: [0, 0, 0]  max|s| after entry [0.0499, 0.0497, 0.0498]
+   exact  e0=0.5 dt=5.00e-04 phase=2.749: [0, 0, 0]  max|s| after entry [0.0494, 0.0491, 0.0488]
+   exact  e0=0.5 dt=2.50e-04 phase=2.749: [0, 0, 0]  max|s| after entry [0.049, 0.0498, 0.0493]
+
+2. approx law: decomposition error sup |r_impl - (A + B)| vs dt (O(dt) => ratio 2)
+   e0=0.1: dt 5e-4 [0.1029, 0.111, 0.0985]  dt 2.5e-4 [0.0515, 0.0556, 0.0492]  ratio [2.0, 2.0, 2.0]   (residual itself, transient sup: [3.67, 4.39, 0.39] -> [3.69, 4.41, 0.38])
+   e0=0.2: dt 5e-4 [0.0589, 0.0634, 0.0589]  dt 2.5e-4 [0.0295, 0.0316, 0.0294]  ratio [2.0, 2.0, 2.0]   (residual itself, transient sup: [7.44, 11.57, 1.52] -> [7.47, 11.6, 1.52])
+   e0=0.3: dt 5e-4 [0.0584, 0.1934, 0.0574]  dt 2.5e-4 [0.0292, 0.096, 0.0287]  ratio [2.0, 2.02, 2.0]   (residual itself, transient sup: [9.78, 17.95, 2.89] -> [9.81, 18.04, 2.89])
+   e0=0.5: dt 5e-4 [0.0908, 0.8301, 0.0812]  dt 2.5e-4 [0.0454, 0.4025, 0.0406]  ratio [2.0, 2.06, 2.0]   (residual itself, transient sup: [8.76, 27.03, 5.51] -> [8.79, 26.98, 5.5])
+
+3. exact law, trajectory-conditional certificate (worst-case |d_j| <= D_j, transformed by |W|, plus sampling residual)
+   pre-entry : K|s| + eta - (1+mu) D~ - |r| > 0  => |sigma| strictly decreasing until the layer is entered
+   post-entry: K*phi + eta - (1+mu) D~ - |r| > 0  => the layer cannot be left
+   e0=0.1 dt=5.00e-04: roll entry 0.1990 pre min +0.508@0.199 post min +0.468 mono True | pitch entry 0.1970 pre min +1.043@0.197 post min +1.016 mono True | yaw entry 0.1965 pre min +3.017@0.196 post min +2.929 mono True
+   e0=0.1 dt=2.50e-04: roll entry 0.1995 pre min +0.500@0.199 post min +0.475 mono True | pitch entry 0.1978 pre min +1.042@0.198 post min +1.022 mono True | yaw entry 0.1968 pre min +3.014@0.197 post min +2.934 mono True
+   e0=0.2 dt=5.00e-04: roll entry 0.2575 pre min +0.478@0.257 post min +0.418 mono True | pitch entry 0.3490 pre min +1.002@0.349 post min +0.995 mono True | yaw entry 0.2440 pre min +2.980@0.244 post min +2.821 mono True
+   e0=0.2 dt=2.50e-04: roll entry 0.2575 pre min +0.480@0.257 post min +0.424 mono True | pitch entry 0.3490 pre min +1.005@0.349 post min +1.000 mono True | yaw entry 0.2443 pre min +2.977@0.244 post min +2.826 mono True
+   e0=0.3 dt=5.00e-04: roll entry 0.2995 pre min +0.433@0.299 post min +0.358 mono True | pitch entry 0.3980 pre min +0.991@0.398 post min +0.976 mono True | yaw entry 0.2860 pre min +2.909@0.286 post min +2.723 mono True
+   e0=0.3 dt=2.50e-04: roll entry 0.2995 pre min +0.437@0.299 post min +0.363 mono True | pitch entry 0.3980 pre min +0.991@0.398 post min +0.982 mono True | yaw entry 0.2862 pre min +2.905@0.286 post min +2.727 mono True
+   e0=0.5 dt=5.00e-04: roll entry 0.3660 pre min +0.284@0.366 post min +0.198 mono True | pitch entry 0.4570 pre min +0.967@0.457 post min +0.947 mono True | yaw entry 0.3550 pre min +2.712@0.355 post min +2.535 mono True
+   e0=0.5 dt=2.50e-04: roll entry 0.3665 pre min +0.284@0.366 post min +0.204 mono True | pitch entry 0.4570 pre min +0.968@0.457 post min +0.957 mono True | yaw entry 0.3552 pre min +2.709@0.355 post min +2.537 mono True
+
+4. a-priori attitude box |phi|,|theta| <= b in which the conditions hold for ANY state (roll is binding)
+   roll Theorem-1 form   eta > (1+mu) D~_roll      holds for b < 0.2045 rad (11.72 deg)
+   roll layer invariance eta + K phi > (1+mu) D~    holds for b < 0.3208 rad (18.38 deg)
+   pitch: (1+mu) D~ <= (1+mu)*1.552 = 2.794 < eta for every attitude
+   yaw  : Theorem-1 form holds for b < 0.8000 rad (45.84 deg)
+
+5. t = 0 composition of the commanded torque (pitch axis carries the exact-law peak)
+   e0=0.1 PSEC        tau(0) = [-179.7, -194.2, -57.0] mN.m | e = [-0.1, -0.1, -0.1] e_dot = eta_d_dot = [-0.358, -0.435, 0.0] | eta_d_ddot = [-0.52, -0.64, 0.0]
+                             sigma = [-1.61, -1.64, -1.397]  dsigma/de = [8.23, 8.61, 6.49]  lambda = [0.386, 0.401, 1.0]  B = [-14.49, -15.45, -10.49]  B/lambda = [-37.53, -38.52, -10.49]
+   e0=0.1 Linear c=24 tau(0) = [-120.7, -146.4, -109.8] mN.m | e = [-0.1, -0.1, -0.1] e_dot = eta_d_dot = [-0.358, -0.435, 0.0] | eta_d_ddot = [-0.52, -0.64, 0.0]
+                             sigma = [-2.758, -2.835, -2.4]  dsigma/de = [24.0, 24.0, 24.0]  lambda = [1.0, 1.0, 1.0]  B = [-25.87, -28.12, -15.5]  B/lambda = [-25.87, -28.12, -15.5]
+   e0=0.3 PSEC        tau(0) = [-128.1, -211.3, -31.0] mN.m | e = [-0.3, -0.3, -0.3] e_dot = eta_d_dot = [-0.796, -1.428, 0.0] | eta_d_ddot = [-0.92, -1.64, 0.0]
+                             sigma = [-3.431, -3.989, -2.698]  dsigma/de = [7.62, 7.99, 7.13]  lambda = [0.876, 0.896, 1.0]  B = [-26.72, -34.86, -16.99]  B/lambda = [-30.49, -38.89, -16.99]
+   e0=0.3 Linear c=24 tau(0) = [-251.6, -437.2, -102.6] mN.m | e = [-0.3, -0.3, -0.3] e_dot = eta_d_dot = [-0.796, -1.428, 0.0] | eta_d_ddot = [-0.92, -1.64, 0.0]
+                             sigma = [-7.996, -8.628, -7.2]  dsigma/de = [24.0, 24.0, 24.0]  lambda = [1.0, 1.0, 1.0]  B = [-62.57, -80.92, -39.5]  B/lambda = [-62.57, -80.92, -39.5]
+
+real	0m56.049s
+user	2m45.223s
+sys	0m0.659s

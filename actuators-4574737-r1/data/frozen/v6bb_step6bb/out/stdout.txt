@@ -1,0 +1,4 @@
+{"study": "all", "complete": false, "utc": "2026-10-12T07:27:29Z"}
+{"study": "all", "complete": false, "utc": "2026-10-12T09:08:08Z"}
+{"study": "all", "complete": false, "utc": "2026-10-12T10:48:37Z"}
+{"study": "all", "complete": true, "utc": "2026-10-12T11:01:12Z"}

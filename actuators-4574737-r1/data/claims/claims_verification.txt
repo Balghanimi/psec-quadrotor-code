@@ -1,0 +1,126 @@
+124 claims, 124 PASS, 0 FAIL
+
+PASS  INT-1        holdout runs archived (all studies): stated 12710 runs, recomputed 12710
+PASS  INT-2        failed holdout runs: stated 0 runs, recomputed 0
+PASS  INT-3        replayed runs identical: stated 25 runs, recomputed 25
+PASS  INT-4        main holdout runs: stated 10080 runs, recomputed 10080
+PASS  PROT-1       holdout phases: stated 20 phases, recomputed 20
+PASS  PROT-2       first holdout phase (deg): stated 6 deg, recomputed 6
+PASS  PROT-3       last holdout phase (deg): stated 354 deg, recomputed 354
+PASS  PUB-1        published PSEC S1 RMS: stated 0.617 mrad, recomputed 0.6168273238458284
+PASS  PUB-2        c = 24 S1 RMS: stated 0.617 mrad, recomputed 0.6169527706117887
+PASS  PUB-3        published PSEC − c = 24 S1 RMS (rel, %): stated -0.02 %, recomputed -0.0203332851291022
+PASS  PUB-4        published PSEC peak e0 = 0.3: stated 211.3 mN·m, recomputed 211.31915965509037
+PASS  PUB-5        c = 24 peak e0 = 0.3: stated 437.2 mN·m, recomputed 437.15999363382105
+PASS  PUB-6        published PSEC − c = 24 peak e0 = 0.3 (%): stated -51.7 %, recomputed -51.66091071176613
+PASS  PUB-7-0.1    published PSEC − c = 24 peak e0 = 0.1 (%): stated 32.6 %, recomputed 32.645728984480144
+PASS  PUB-7-0.2    published PSEC − c = 24 peak e0 = 0.2 (%): stated -41.6 %, recomputed -41.63601075045779
+PASS  PUB-7-0.5    published PSEC − c = 24 peak e0 = 0.5 (%): stated -57.3 %, recomputed -57.257273933022
+PASS  PUB-8-0.1    published PSEC peak e0 = 0.1: stated 194.2 mN·m, recomputed 194.22314420389705
+PASS  PUB-8-0.2    published PSEC peak e0 = 0.2: stated 169.2 mN·m, recomputed 169.19915950799611
+PASS  PUB-8-0.5    published PSEC peak e0 = 0.5: stated 300.2 mN·m, recomputed 300.2339892970147
+PASS  C24-PK-0.1   c = 24 peak e0 = 0.1: stated 146.4 mN·m, recomputed 146.42246357334403
+PASS  C24-PK-0.2   c = 24 peak e0 = 0.2: stated 289.9 mN·m, recomputed 289.9033491089255
+PASS  C24-PK-0.5   c = 24 peak e0 = 0.5: stated 702.4 mN·m, recomputed 702.4212466620562
+PASS  PUB-9        phases with published PSEC peak > c = 24 at e0 = 0.1: stated 20 of 20, recomputed 20
+PASS  PUB-10       published PSEC S2 RMS: stated 0.817 mrad, recomputed 0.8168214771137535
+PASS  PUB-11       c = 24 S2 RMS: stated 0.817 mrad, recomputed 0.8171258618032041
+PASS  PUB-12       published PSEC − c = 24 peak e0 = 0.3, S2 (%): stated -51.7 %, recomputed -51.66091071176613
+PASS  PUB-13       published PSEC S4 RMS: stated 0.688 mrad, recomputed 0.6878639446107928
+PASS  PUB-14       c = 24 S4 RMS: stated 0.690 mrad, recomputed 0.6900292364216501
+PASS  PUB-15       published PSEC − c = 24 peak e0 = 0.3, S4 (%): stated -51.6 %, recomputed -51.649421772307626
+PASS  PUB-16       published PSEC − c = 24 peak e0 = 0.1, S4 (%): stated 33.7 %, recomputed 33.691394074639334
+PASS  PUB-17       published PSEC − c = 24 noise-induced torque sd (%): stated 0.1 %, recomputed 0.12289571398972454
+PASS  PUB-18       published PSEC noise-induced torque sd: stated 12.3 mN·m, recomputed 12.283182329321786
+PASS  PUB-19       c = 24 noise-induced torque sd: stated 12.3 mN·m, recomputed 12.2681053536544
+PASS  PUB-20       published PSEC − c = 14 noise-induced torque sd (%): stated 50.1 %, recomputed 50.08171896495246
+PASS  PUB-21       published PSEC − c = 14 S1 RMS (%): stated -32.2 %, recomputed -32.22291961239413
+PASS  PUB-22-0.1   published PSEC − c = 14 peak e0 = 0.1 (%): stated 96.5 %, recomputed 96.53599083671642
+PASS  PUB-22-0.2   published PSEC − c = 14 peak e0 = 0.2 (%): stated -10.5 %, recomputed -10.483712456200772
+PASS  PUB-22-0.3   published PSEC − c = 14 peak e0 = 0.3 (%): stated -24.7 %, recomputed -24.731638473870916
+PASS  PUB-22-0.5   published PSEC − c = 14 peak e0 = 0.5 (%): stated -32.2 %, recomputed -32.178934683827805
+PASS  PUB-23       published PSEC worst S1 settle (s): stated 0.59 s, recomputed 0.589
+PASS  PUB-24       published PSEC λ min along S1 e0 = 0.3 trajectories (20 phases): stated 0.876 -, recomputed 0.8763497270695487
+PASS  PUB-25       published PSEC λ max along S1 e0 = 0.3 trajectories (20 phases): stated 1.525 -, recomputed 1.5245511974674035
+PASS  FR-1-0.1     published PSEC RMS below the Linear-frontier RMS at equal peak, e0 = 0.1 (% of frontier RMS; negative = above the frontier, i.e. less accurate): stated -34.5 %, recomputed -34.53405079207572
+PASS  FR-1-0.2     published PSEC RMS below the Linear-frontier RMS at equal peak, e0 = 0.2 (% of frontier RMS; negative = above the frontier, i.e. less accurate): stated 38.0 %, recomputed 38.020029142113955
+PASS  FR-1-0.3     published PSEC RMS below the Linear-frontier RMS at equal peak, e0 = 0.3 (% of frontier RMS; negative = above the frontier, i.e. less accurate): stated 44.9 %, recomputed 44.88095311609097
+PASS  FR-1-0.5     published PSEC RMS below the Linear-frontier RMS at equal peak, e0 = 0.5 (% of frontier RMS; negative = above the frontier, i.e. less accurate): stated 47.6 %, recomputed 47.58333507962216
+PASS  FR-2         frontier RMS at the published PSEC peak, e0 = 0.3: stated 1.12 mrad, recomputed 1.119081984753803
+PASS  FR-3         dominance gap, published PSEC e0 = 0.1 (%): stated -13.3 %, recomputed -13.263513043130226
+PASS  FR-4         smallest grid slope dominating published PSEC at e0 = 0.1: stated 24.5 c, recomputed 24.5
+PASS  FR-5         largest grid slope dominating published PSEC at e0 = 0.1: stated 34.0 c, recomputed 34.0
+PASS  FR-6         number of grid slopes dominating published PSEC at e0 = 0.1: stated 16 grid points, recomputed 16
+PASS  FR-7-0.1     s11:1056 accuracy advantage at equal peak, e0 = 0.1 (%): stated 60.0 %, recomputed 59.95426040142212
+PASS  FR-7-0.3     s11:1056 accuracy advantage at equal peak, e0 = 0.3 (%): stated 60.3 %, recomputed 60.2565595028165
+PASS  FR-7-0.5     s11:1056 accuracy advantage at equal peak, e0 = 0.5 (%): stated 60.3 %, recomputed 60.27754253609755
+PASS  U-1          s11:1056 − c = 24 S1 RMS (%): stated -4.3 %, recomputed -4.337993251247492
+PASS  U-2-0.1      s11:1056 − c = 24 peak e0 = 0.1 (%): stated -67.3 %, recomputed -67.26936084646782
+PASS  U-2-0.2      s11:1056 − c = 24 peak e0 = 0.2 (%): stated -72.7 %, recomputed -72.71318802832226
+PASS  U-2-0.3      s11:1056 − c = 24 peak e0 = 0.3 (%): stated -74.9 %, recomputed -74.86976090085771
+PASS  U-2-0.5      s11:1056 − c = 24 peak e0 = 0.5 (%): stated -77.4 %, recomputed -77.43970340103532
+PASS  U-3-0.1      s11:1056 peak e0 = 0.1: stated 47.9 mN·m, recomputed 47.92500819190334
+PASS  U-3-0.2      s11:1056 peak e0 = 0.2: stated 79.1 mN·m, recomputed 79.10538177094892
+PASS  U-3-0.3      s11:1056 peak e0 = 0.3: stated 109.9 mN·m, recomputed 109.8593516459745
+PASS  U-3-0.5      s11:1056 peak e0 = 0.5: stated 158.5 mN·m, recomputed 158.4683166211052
+PASS  U-4          s11:1056 S1 RMS: stated 0.590 mrad, recomputed 0.590189401059265
+PASS  U-5          s11:1056 − c = 24 S2 RMS (%): stated -4.4 %, recomputed -4.360731861848849
+PASS  U-6          s11:1056 − c = 24 S4 RMS (%): stated -2.7 %, recomputed -2.698107109407821
+PASS  U-7          s11:1056 − c = 24 noise-induced torque sd (%): stated 3.7 %, recomputed 3.670931495541919
+PASS  U-8          s11:1056 − c = 24 peak e0 = 0.1, S4 (%): stated -62.2 %, recomputed -62.19620886185433
+PASS  U-9          s11:1056 worst S1 settle (s): stated 1.04 s, recomputed 1.0395
+PASS  U-10         c = 24 worst S1 settle (s): stated 0.59 s, recomputed 0.5915
+PASS  U-11         s11:1056 mean settle e0 = 0.3 (s): stated 0.85 s, recomputed 0.8532000000000002
+PASS  U-12         c = 24 mean settle e0 = 0.3 (s): stated 0.52 s, recomputed 0.5208999999999999
+PASS  U-13         s11:1056 μ: stated 0.203 -, recomputed 0.20257617640309034
+PASS  U-14         s11:1056 certified equal-angle tilt (rad): stated 0.5 rad, recomputed 0.5
+PASS  U-15         s11:1056 monotonicity margin α/(β/8) − 1 (%): stated 9.2 %, recomputed 9.206417333486705
+PASS  U-16         s11:1056 α + β: stated 25.35 -, recomputed 25.353333547338845
+PASS  U-17         s11:1056 λ max along S1 e0 = 0.3 trajectories: stated 1.177 -, recomputed 1.1773001726117056
+PASS  R-1-0.1      s11:1189 − c = 24 peak e0 = 0.1 (%): stated -18.0 %, recomputed -18.01638174438135
+PASS  R-1-0.2      s11:1189 − c = 24 peak e0 = 0.2 (%): stated -21.9 %, recomputed -21.92687681575922
+PASS  R-1-0.3      s11:1189 − c = 24 peak e0 = 0.3 (%): stated -23.0 %, recomputed -22.967060645130992
+PASS  R-1-0.5      s11:1189 − c = 24 peak e0 = 0.5 (%): stated -23.9 %, recomputed -23.934040670126187
+PASS  R-2          s11:1189 − c = 24 S1 RMS (%): stated -0.2 %, recomputed -0.21171674780993902
+PASS  R-3          s11:1189 − c = 24 S4 RMS (%): stated -3.0 %, recomputed -3.0321695984013615
+PASS  R-4          s11:1189 certified equal-angle tilt (rad): stated 0.3 rad, recomputed 0.3
+PASS  PUB-C1       published PSEC certified equal-angle tilt (rad): stated 0.2 rad, recomputed 0.2
+PASS  T-1          tuned TSM S1 RMS: stated 0.00678 mrad, recomputed 0.006776762768375999
+PASS  T-2          tuned TSM peak e0 = 0.3: stated 220.7 mN·m, recomputed 220.66959085379284
+PASS  T-3          tuned TSM − published PSEC S1 RMS (%): stated -98.9 %, recomputed -98.9013517225333
+PASS  T-4          tuned TSM − published PSEC S4 RMS (%): stated -25.3 %, recomputed -25.316314369566022
+PASS  T-5          tuned TSM / published PSEC noise-induced torque sd (ratio): stated 2.7 ×, recomputed 2.7491636167182705
+PASS  T-6          tuned TSM outside-layer fraction S4 (measured σ): stated 0.95 -, recomputed 0.9523166666666665
+PASS  T-7          tuned TSM cap active fraction (S1 steady): stated 1.00 -, recomputed 1.0
+PASS  T-8          TSM s10:705 S1 settle censored (>3 s) runs: stated 2 runs, recomputed 2
+PASS  T-9          s11:1056 − TSM s10:705 S4 RMS (%): stated -21.7 %, recomputed -21.73017540958158
+PASS  T-10         s11:1056 − TSM s10:705 S1 RMS (%): stated 22.6 %, recomputed 22.578927777094833
+PASS  T-11         s11:847 − TSM s11:744 S4 RMS (%): stated -33.3 %, recomputed -33.326814808478645
+PASS  T-12         s11:932 − TSM s10:705 S4 RMS (%) [looser level]: stated 39.2 %, recomputed 39.19817493759653
+PASS  T-13         s10:1046 − TSM s10:705 S4 RMS (%) [looser level]: stated 0.9 %, recomputed 0.9408598320959286
+PASS  N-1          tuned NTSM peak e0 = 0.3: stated 749.3 mN·m, recomputed 749.2893224959913
+PASS  N-2          tuned NTSM − published PSEC peak e0 = 0.3 (%): stated 254.6 %, recomputed 254.5770879076756
+PASS  N-3          tuned NTSM − published PSEC S1 RMS (%): stated 1.9 %, recomputed 1.9398078310009366
+PASS  NA-1-0.5     s11:1056 − c = 24 S4 RMS at noise ×0.5 (%): stated -4.1 %, recomputed -4.108628632305385
+PASS  NA-1-1.0     s11:1056 − c = 24 S4 RMS at noise ×1.0 (%): stated -2.7 %, recomputed -2.698107109407821
+PASS  NA-1-2.0     s11:1056 − c = 24 S4 RMS at noise ×2.0 (%): stated -1.2 %, recomputed -1.20785872112007
+PASS  NA-2-0.5     s11:1056 − TSM s11:744 S4 RMS at noise ×0.5 (%): stated 10.6 %, recomputed 10.578287981554992
+PASS  NA-2-1.0     s11:1056 − TSM s11:744 S4 RMS at noise ×1.0 (%): stated -8.4 %, recomputed -8.418969544276097
+PASS  NA-2-2.0     s11:1056 − TSM s11:744 S4 RMS at noise ×2.0 (%): stated -12.4 %, recomputed -12.382635414568755
+PASS  SA-1         max S1 RMS change across Ts 0.125–1 ms, representative designs (%): stated 0.06 %, recomputed 0.06205355182409278
+PASS  SA-2         D1 sampled-data flags among representative designs: stated 0 designs, recomputed 0
+PASS  R13-1        max |PSEC/Linear peak-ratio change| over PD variants (%): stated 4.4 %, recomputed 4.369721405105831
+PASS  R13-2        max |RMS change| over PD variants, all representative designs (%): stated 0.00 %, recomputed 0.0025192679029251153
+PASS  R21-1        s11:1056 RMS change, disturbance ×1.5 (%): stated 50.1 %, recomputed 50.06259580823315
+PASS  R21-2        failed runs in R2-1 study: stated 0 runs, recomputed 0
+PASS  R21-3        η needed, published PSEC, D underestimated 20 %, tilt 0: stated 4.05 -, recomputed 4.05
+PASS  R23-1        published PSEC e0 = 0.1 peak change, γ ×0.5 (%): stated 86.1 %, recomputed 86.06413342436066
+PASS  R23-2        published PSEC e0 = 0.1 peak change, γ ×2 (%): stated -37.4 %, recomputed -37.364366446194644
+PASS  R23-3        s11:1056 RMS change, β ×0.8 (%): stated 16.6 %, recomputed 16.6499765954144
+PASS  R23-4        inadmissible R2-3 perturbations: stated 8 of 40, recomputed 8
+PASS  ENV-1        max mean peak commanded torque over all PSEC configurations, scenarios, e0: stated 674.8 mN·m, recomputed 674.7580841136008
+PASS  ENV-2        max worst-phase peak commanded torque over all PSEC configurations, scenarios, e0: stated 677.1 mN·m, recomputed 677.0874575989584
+PASS  SC-1         scalar max |sigma_dot - RHS|, undisturbed (eta = 3.5): stated 7.1e-15 -, recomputed 7.105e-15
+PASS  SC-2         scalar max |sigma_dot - RHS|, d = 2 sin 6t (eta = 3.5): stated 1.07e-14 -, recomputed 1.066e-14
+PASS  V-1          upper bound: max S1 RMS phase sd / mean, Linear and PSEC designs, is below the stated value: stated 0.0001 -, recomputed 3.3960574222085e-05
+PASS  V-2          fraction of phases with peak at t = 0, published PSEC, S1 e0 = 0.3: stated 1.00 -, recomputed 1.0

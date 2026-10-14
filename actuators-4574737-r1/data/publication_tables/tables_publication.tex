@@ -1,0 +1,75 @@
+% Replacement data for results/tables.tex (generated; numbers traceable to analysis_6bb.json)
+\begin{table}[H]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Surface & Peak torque & Steady-state RMS & Worst settling \\
+ & (\si{\milli\newton\metre}) & (\si{\milli\radian}) & (\si{\second}) \\
+\midrule
+Linear $c=8$ & 186.9 & 1.206 & 0.72 \\
+Linear $c=14$ & 280.8 & 0.910 & 0.59 \\
+Linear $c=24$ & 437.2 & 0.617 & 0.59 \\
+Linear $c=28.5$ & 507.5 & 0.535 & 0.60 \\
+Linear $c=54$ & 906.4 & 0.300 & 0.65 \\
+Terminal & 255.7 & 0.127 & 0.48 \\
+Terminal (tuned) & 220.7 & 0.0068 & 0.43 \\
+Nonsingular terminal (tuned) & 749.3 & 0.629 & 0.27 \\
+\midrule
+\textbf{PSEC (submitted)} & 211.3 & 0.617 & 0.59 \\
+\textbf{PSEC-R (selected)} & 336.8 & 0.616 & 0.58 \\
+\textbf{PSEC-U (selected)} & 109.9 & 0.590 & 1.04 \\
+\bottomrule
+\end{tabular}
+\caption{Dual-regime benchmark, nominal plant (S1), prospective holdout: mean over 20 disturbance phase offsets not used for tuning or selection. Peak commanded torque at $e_0=\SI{0.3}{\radian}$ (identical in all 20 phases, attained at $t=0$); steady-state RMS of the true attitude error on $[10,15)$~s; worst settling time over all $e_0\in\{0.1,0.2,0.3,0.5\}$~rad and phases. Phase-to-phase standard deviations are below the last digit shown. Terminal surfaces use the published law with $\partial\sigma/\partial e$ capped at 24 (active in the steady state); the nonsingular terminal law floors $\lambda$ at 1/24. PSEC-R and the linear surfaces up to $c=24$ have origin slope $\le 24$; PSEC-U ($\alpha+\beta=25.35$) and $c>24$ do not, so the comparison is not one of equal actuator authority. PSEC (submitted): $\alpha=8$, $\beta=16$, $\gamma=168$, $a=1/25$; PSEC-R and PSEC-U (selected): chosen by the common tuning procedure at the accuracy of $c=24$ before the holdout.}
+\label{tab:s1}
+\end{table}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Surface & Peak torque & Steady-state RMS & Worst settling \\
+ & (\si{\milli\newton\metre}) & (\si{\milli\radian}) & (\si{\second}) \\
+\midrule
+Linear $c=8$ & 186.9 & 1.605 & 0.72 \\
+Linear $c=14$ & 280.8 & 1.210 & 0.57 \\
+Linear $c=24$ & 437.2 & 0.817 & 0.56 \\
+Linear $c=28.5$ & 507.5 & 0.707 & 0.58 \\
+Linear $c=54$ & 906.4 & 0.394 & 0.64 \\
+Terminal & 255.7 & 0.185 & 0.46 \\
+Terminal (tuned) & 220.7 & 0.0112 & 0.51 \\
+Nonsingular terminal (tuned) & 749.3 & 0.831 & 0.27 \\
+\midrule
+\textbf{PSEC (submitted)} & 211.3 & 0.817 & 0.58 \\
+\textbf{PSEC-R (selected)} & 336.8 & 0.814 & 0.55 \\
+\textbf{PSEC-U (selected)} & 109.9 & 0.781 & 1.07 \\
+\bottomrule
+\end{tabular}
+\caption{As Table~\ref{tab:s1}, with a \SI{30}{\percent} inertia increase applied to the plant but not to the controller model (S2). Peak torques equal the S1 values because the peak is the initial command.}
+\label{tab:s2}
+\end{table}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Surface & Peak torque & Steady-state RMS & Noise-induced \\
+ & (\si{\milli\newton\metre}) & (\si{\milli\radian}) & torque s.d. (\si{\milli\newton\metre}) \\
+\midrule
+Linear $c=8$ & 186.8 & 1.212 & 5.5 \\
+Linear $c=14$ & 280.6 & 0.930 & 8.2 \\
+Linear $c=24$ & 436.9 & 0.690 & 12.3 \\
+Linear $c=28.5$ & 507.2 & 0.634 & 13.8 \\
+Linear $c=54$ & 905.8 & 0.500 & 19.2 \\
+Terminal & 255.6 & 0.519 & 22.4 \\
+Terminal (tuned) & 220.6 & 0.514 & 33.8 \\
+Nonsingular terminal (tuned) & 749.1 & 0.644 & 12.9 \\
+\midrule
+\textbf{PSEC (submitted)} & 211.2 & 0.688 & 12.3 \\
+\textbf{PSEC-R (selected)} & 336.6 & 0.669 & 12.4 \\
+\textbf{PSEC-U (selected)} & 109.9 & 0.671 & 12.7 \\
+\bottomrule
+\end{tabular}
+\caption{As Table~\ref{tab:s1}, with additive measurement noise (S4): independent Gaussian samples with standard deviation \SI{1}{\milli\radian} on the Euler angles and \SI{5}{\milli\radian\per\second} on the body rates at every controller sample ($T_s=\SI{0.5}{\milli\second}$), 20 phase--seed pairs. Peak: mean over the pairs. Last column: standard deviation of the noise-induced commanded torque (commanded torque minus the same law evaluated on the true state), pooled over axes. Unlike S1, the S4 peaks vary across the pairs and are not always attained at $t=0$ (for example 18 of 20 pairs for PSEC-U at $e_0=\SI{0.3}{\radian}$), and the phase-to-phase standard deviation of the RMS is 0.009--0.017~mrad.}
+\label{tab:s4}
+\end{table}

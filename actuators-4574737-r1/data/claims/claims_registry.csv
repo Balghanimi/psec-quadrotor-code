@@ -1,0 +1,125 @@
+id,manuscript_location,statement,stated_value,unit,recomputed_value,status,source,evidence_class
+INT-1,§6 protocol,holdout runs archived (all studies),12710,runs,12710,PASS,final/integrity_6bb.json,H
+INT-2,§6 protocol,failed holdout runs,0,runs,0,PASS,final/integrity_6bb.json,H
+INT-3,§6 protocol,replayed runs identical,25,runs,25,PASS,final/integrity_6bb.json,H
+INT-4,§6 protocol,main holdout runs,10080,runs,10080,PASS,final/integrity_6bb.json,H
+PROT-1,§6 protocol,holdout phases,20,phases,20,PASS,protocol/holdout_protocol_6Bb_v1.0.json,H
+PROT-2,§6 protocol,first holdout phase (deg),6,deg,6,PASS,protocol,H
+PROT-3,§6 protocol,last holdout phase (deg),354,deg,354,PASS,protocol,H
+PUB-1,abstract/§6/§7,published PSEC S1 RMS,0.617,mrad,0.6168273238458284,PASS,final/analysis_6bb.json designs.ref:PSEC.scen.S1.rms.mean,H
+PUB-2,abstract/§6/§7,c = 24 S1 RMS,0.617,mrad,0.6169527706117887,PASS,final/analysis_6bb.json,H
+PUB-3,§6,"published PSEC − c = 24 S1 RMS (rel, %)",-0.02,%,-0.0203332851291022,PASS,final/analysis_6bb.json paired_comparisons,H
+PUB-4,abstract/§6/§7,published PSEC peak e0 = 0.3,211.3,mN·m,211.31915965509037,PASS,final/analysis_6bb.json,H
+PUB-5,abstract/§6/§7,c = 24 peak e0 = 0.3,437.2,mN·m,437.15999363382105,PASS,final/analysis_6bb.json,H
+PUB-6,abstract/§6/§7,published PSEC − c = 24 peak e0 = 0.3 (%),-51.7,%,-51.66091071176613,PASS,final/analysis_6bb.json,H
+PUB-7-0.1,§6 upset sweep,published PSEC − c = 24 peak e0 = 0.1 (%),32.6,%,32.645728984480144,PASS,final/analysis_6bb.json,H
+PUB-7-0.2,§6 upset sweep,published PSEC − c = 24 peak e0 = 0.2 (%),-41.6,%,-41.63601075045779,PASS,final/analysis_6bb.json,H
+PUB-7-0.5,§6 upset sweep,published PSEC − c = 24 peak e0 = 0.5 (%),-57.3,%,-57.257273933022,PASS,final/analysis_6bb.json,H
+PUB-8-0.1,§6 upset sweep,published PSEC peak e0 = 0.1,194.2,mN·m,194.22314420389705,PASS,final/analysis_6bb.json,H
+PUB-8-0.2,§6 upset sweep,published PSEC peak e0 = 0.2,169.2,mN·m,169.19915950799611,PASS,final/analysis_6bb.json,H
+PUB-8-0.5,§6 upset sweep,published PSEC peak e0 = 0.5,300.2,mN·m,300.2339892970147,PASS,final/analysis_6bb.json,H
+C24-PK-0.1,§6 upset sweep,c = 24 peak e0 = 0.1,146.4,mN·m,146.42246357334403,PASS,final/analysis_6bb.json,H
+C24-PK-0.2,§6 upset sweep,c = 24 peak e0 = 0.2,289.9,mN·m,289.9033491089255,PASS,final/analysis_6bb.json,H
+C24-PK-0.5,§6 upset sweep,c = 24 peak e0 = 0.5,702.4,mN·m,702.4212466620562,PASS,final/analysis_6bb.json,H
+PUB-9,§6,phases with published PSEC peak > c = 24 at e0 = 0.1,20,of 20,20,PASS,final/analysis_6bb.json,H
+PUB-10,§6 S2,published PSEC S2 RMS,0.817,mrad,0.8168214771137535,PASS,final/analysis_6bb.json,H
+PUB-11,§6 S2,c = 24 S2 RMS,0.817,mrad,0.8171258618032041,PASS,final/analysis_6bb.json,H
+PUB-12,§6 S2,"published PSEC − c = 24 peak e0 = 0.3, S2 (%)",-51.7,%,-51.66091071176613,PASS,final/analysis_6bb.json,H
+PUB-13,§6 S4,published PSEC S4 RMS,0.688,mrad,0.6878639446107928,PASS,final/analysis_6bb.json,H
+PUB-14,§6 S4,c = 24 S4 RMS,0.690,mrad,0.6900292364216501,PASS,final/analysis_6bb.json,H
+PUB-15,§6 S4,"published PSEC − c = 24 peak e0 = 0.3, S4 (%)",-51.6,%,-51.649421772307626,PASS,final/analysis_6bb.json,H
+PUB-16,§6 S4,"published PSEC − c = 24 peak e0 = 0.1, S4 (%)",33.7,%,33.691394074639334,PASS,final/analysis_6bb.json,H
+PUB-17,§6 S4,published PSEC − c = 24 noise-induced torque sd (%),0.1,%,0.12289571398972454,PASS,final/analysis_6bb.json,H
+PUB-18,§6 S4,published PSEC noise-induced torque sd,12.3,mN·m,12.283182329321786,PASS,final/analysis_6bb.json,H
+PUB-19,§6 S4,c = 24 noise-induced torque sd,12.3,mN·m,12.2681053536544,PASS,final/analysis_6bb.json,H
+PUB-20,§6 S4,published PSEC − c = 14 noise-induced torque sd (%),50.1,%,50.08171896495246,PASS,final/analysis_6bb.json,H
+PUB-21,§6,published PSEC − c = 14 S1 RMS (%),-32.2,%,-32.22291961239413,PASS,final/analysis_6bb.json,H
+PUB-22-0.1,§6,published PSEC − c = 14 peak e0 = 0.1 (%),96.5,%,96.53599083671642,PASS,final/analysis_6bb.json,H
+PUB-22-0.2,§6,published PSEC − c = 14 peak e0 = 0.2 (%),-10.5,%,-10.483712456200772,PASS,final/analysis_6bb.json,H
+PUB-22-0.3,§6,published PSEC − c = 14 peak e0 = 0.3 (%),-24.7,%,-24.731638473870916,PASS,final/analysis_6bb.json,H
+PUB-22-0.5,§6,published PSEC − c = 14 peak e0 = 0.5 (%),-32.2,%,-32.178934683827805,PASS,final/analysis_6bb.json,H
+PUB-23,§6,published PSEC worst S1 settle (s),0.59,s,0.589,PASS,final/analysis_6bb.json,H
+PUB-24,§6 λ-range (§6.3 of manuscript),published PSEC λ min along S1 e0 = 0.3 trajectories (20 phases),0.876,-,0.8763497270695487,PASS,out/main.jsonl metrics.lam_used_range,H
+PUB-25,§6 λ-range,published PSEC λ max along S1 e0 = 0.3 trajectories (20 phases),1.525,-,1.5245511974674035,PASS,out/main.jsonl metrics.lam_used_range,H
+FR-1-0.1,§6 frontier,"published PSEC RMS below the Linear-frontier RMS at equal peak, e0 = 0.1 (% of frontier RMS; negative = above the frontier, i.e. less accurate)",-34.5,%,-34.53405079207572,PASS,final/linfront_6bb.json,H design vs MS frontier
+FR-1-0.2,§6 frontier,"published PSEC RMS below the Linear-frontier RMS at equal peak, e0 = 0.2 (% of frontier RMS; negative = above the frontier, i.e. less accurate)",38.0,%,38.020029142113955,PASS,final/linfront_6bb.json,H design vs MS frontier
+FR-1-0.3,§6 frontier,"published PSEC RMS below the Linear-frontier RMS at equal peak, e0 = 0.3 (% of frontier RMS; negative = above the frontier, i.e. less accurate)",44.9,%,44.88095311609097,PASS,final/linfront_6bb.json,H design vs MS frontier
+FR-1-0.5,§6 frontier,"published PSEC RMS below the Linear-frontier RMS at equal peak, e0 = 0.5 (% of frontier RMS; negative = above the frontier, i.e. less accurate)",47.6,%,47.58333507962216,PASS,final/linfront_6bb.json,H design vs MS frontier
+FR-2,§6 frontier,"frontier RMS at the published PSEC peak, e0 = 0.3",1.12,mrad,1.119081984753803,PASS,final/linfront_6bb.json,MS
+FR-3,§6 frontier,"dominance gap, published PSEC e0 = 0.1 (%)",-13.3,%,-13.263513043130226,PASS,final/linfront_6bb.json,H design vs MS frontier
+FR-4,§6 frontier,smallest grid slope dominating published PSEC at e0 = 0.1,24.5,c,24.5,PASS,frozen 6B-a ms/Linear/ms_summary.json,H design vs MS frontier
+FR-5,§6 frontier,largest grid slope dominating published PSEC at e0 = 0.1,34.0,c,34.0,PASS,frozen 6B-a ms/Linear/ms_summary.json,H design vs MS frontier
+FR-6,§6 frontier,number of grid slopes dominating published PSEC at e0 = 0.1,16,grid points,16,PASS,frozen 6B-a ms/Linear/ms_summary.json,H design vs MS frontier
+FR-7-0.1,§6 frontier,"s11:1056 accuracy advantage at equal peak, e0 = 0.1 (%)",60.0,%,59.95426040142212,PASS,final/linfront_6bb.json,H design vs MS frontier
+FR-7-0.3,§6 frontier,"s11:1056 accuracy advantage at equal peak, e0 = 0.3 (%)",60.3,%,60.2565595028165,PASS,final/linfront_6bb.json,H design vs MS frontier
+FR-7-0.5,§6 frontier,"s11:1056 accuracy advantage at equal peak, e0 = 0.5 (%)",60.3,%,60.27754253609755,PASS,final/linfront_6bb.json,H design vs MS frontier
+U-1,abstract/§6,s11:1056 − c = 24 S1 RMS (%),-4.3,%,-4.337993251247492,PASS,final/analysis_6bb.json,H
+U-2-0.1,abstract/§6,s11:1056 − c = 24 peak e0 = 0.1 (%),-67.3,%,-67.26936084646782,PASS,final/analysis_6bb.json,H
+U-2-0.2,abstract/§6,s11:1056 − c = 24 peak e0 = 0.2 (%),-72.7,%,-72.71318802832226,PASS,final/analysis_6bb.json,H
+U-2-0.3,abstract/§6,s11:1056 − c = 24 peak e0 = 0.3 (%),-74.9,%,-74.86976090085771,PASS,final/analysis_6bb.json,H
+U-2-0.5,abstract/§6,s11:1056 − c = 24 peak e0 = 0.5 (%),-77.4,%,-77.43970340103532,PASS,final/analysis_6bb.json,H
+U-3-0.1,§6,s11:1056 peak e0 = 0.1,47.9,mN·m,47.92500819190334,PASS,final/analysis_6bb.json,H
+U-3-0.2,§6,s11:1056 peak e0 = 0.2,79.1,mN·m,79.10538177094892,PASS,final/analysis_6bb.json,H
+U-3-0.3,§6,s11:1056 peak e0 = 0.3,109.9,mN·m,109.8593516459745,PASS,final/analysis_6bb.json,H
+U-3-0.5,§6,s11:1056 peak e0 = 0.5,158.5,mN·m,158.4683166211052,PASS,final/analysis_6bb.json,H
+U-4,§6,s11:1056 S1 RMS,0.590,mrad,0.590189401059265,PASS,final/analysis_6bb.json,H
+U-5,§6 S2,s11:1056 − c = 24 S2 RMS (%),-4.4,%,-4.360731861848849,PASS,final/analysis_6bb.json,H
+U-6,§6 S4,s11:1056 − c = 24 S4 RMS (%),-2.7,%,-2.698107109407821,PASS,final/analysis_6bb.json,H
+U-7,§6 S4,s11:1056 − c = 24 noise-induced torque sd (%),3.7,%,3.670931495541919,PASS,final/analysis_6bb.json,H
+U-8,§6 S4,"s11:1056 − c = 24 peak e0 = 0.1, S4 (%)",-62.2,%,-62.19620886185433,PASS,final/analysis_6bb.json,H
+U-9,§6,s11:1056 worst S1 settle (s),1.04,s,1.0395,PASS,final/analysis_6bb.json,H
+U-10,§6,c = 24 worst S1 settle (s),0.59,s,0.5915,PASS,final/analysis_6bb.json,H
+U-11,§6,s11:1056 mean settle e0 = 0.3 (s),0.85,s,0.8532000000000002,PASS,final/analysis_6bb.json,H
+U-12,§6,c = 24 mean settle e0 = 0.3 (s),0.52,s,0.5208999999999999,PASS,final/analysis_6bb.json,H
+U-13,§4/§6 certificate,s11:1056 μ,0.203,-,0.20257617640309034,PASS,protocol designs[].certificate,A
+U-14,§4/§6 certificate,s11:1056 certified equal-angle tilt (rad),0.5,rad,0.5,PASS,protocol,A
+U-15,§6,s11:1056 monotonicity margin α/(β/8) − 1 (%),9.2,%,9.206417333486705,PASS,final/bounds_6bb.json,A
+U-16,§6,s11:1056 α + β,25.35,-,25.353333547338845,PASS,protocol,MS
+U-17,§6 λ-range,s11:1056 λ max along S1 e0 = 0.3 trajectories,1.177,-,1.1773001726117056,PASS,out/main.jsonl,H
+R-1-0.1,§6,s11:1189 − c = 24 peak e0 = 0.1 (%),-18.0,%,-18.01638174438135,PASS,final/analysis_6bb.json,H
+R-1-0.2,§6,s11:1189 − c = 24 peak e0 = 0.2 (%),-21.9,%,-21.92687681575922,PASS,final/analysis_6bb.json,H
+R-1-0.3,§6,s11:1189 − c = 24 peak e0 = 0.3 (%),-23.0,%,-22.967060645130992,PASS,final/analysis_6bb.json,H
+R-1-0.5,§6,s11:1189 − c = 24 peak e0 = 0.5 (%),-23.9,%,-23.934040670126187,PASS,final/analysis_6bb.json,H
+R-2,§6,s11:1189 − c = 24 S1 RMS (%),-0.2,%,-0.21171674780993902,PASS,final/analysis_6bb.json,H
+R-3,§6,s11:1189 − c = 24 S4 RMS (%),-3.0,%,-3.0321695984013615,PASS,final/analysis_6bb.json,H
+R-4,§4/§6 certificate,s11:1189 certified equal-angle tilt (rad),0.3,rad,0.3,PASS,protocol,A
+PUB-C1,§4 certificate,published PSEC certified equal-angle tilt (rad),0.2,rad,0.2,PASS,protocol,A
+T-1,§6 terminal,tuned TSM S1 RMS,0.00678,mrad,0.006776762768375999,PASS,final/analysis_6bb.json,H
+T-2,§6 terminal,tuned TSM peak e0 = 0.3,220.7,mN·m,220.66959085379284,PASS,final/analysis_6bb.json,H
+T-3,§6 terminal,tuned TSM − published PSEC S1 RMS (%),-98.9,%,-98.9013517225333,PASS,final/analysis_6bb.json,H
+T-4,§6 terminal,tuned TSM − published PSEC S4 RMS (%),-25.3,%,-25.316314369566022,PASS,final/analysis_6bb.json,H
+T-5,§6 terminal,tuned TSM / published PSEC noise-induced torque sd (ratio),2.7,×,2.7491636167182705,PASS,final/analysis_6bb.json,H
+T-6,§6 terminal,tuned TSM outside-layer fraction S4 (measured σ),0.95,-,0.9523166666666665,PASS,final/analysis_6bb.json,H
+T-7,§6 terminal,tuned TSM cap active fraction (S1 steady),1.00,-,1.0,PASS,final/analysis_6bb.json,H
+T-8,§6 terminal,TSM s10:705 S1 settle censored (>3 s) runs,2,runs,2,PASS,final/analysis_6bb.json,H
+T-9,§6 terminal,s11:1056 − TSM s10:705 S4 RMS (%),-21.7,%,-21.73017540958158,PASS,final/analysis_6bb.json,H
+T-10,§6 terminal,s11:1056 − TSM s10:705 S1 RMS (%),22.6,%,22.578927777094833,PASS,final/analysis_6bb.json,H
+T-11,§6 terminal,s11:847 − TSM s11:744 S4 RMS (%),-33.3,%,-33.326814808478645,PASS,final/analysis_6bb.json,H
+T-12,§6 terminal,s11:932 − TSM s10:705 S4 RMS (%) [looser level],39.2,%,39.19817493759653,PASS,final/analysis_6bb.json,H
+T-13,§6 terminal,s10:1046 − TSM s10:705 S4 RMS (%) [looser level],0.9,%,0.9408598320959286,PASS,final/analysis_6bb.json,H
+N-1,§6 terminal,tuned NTSM peak e0 = 0.3,749.3,mN·m,749.2893224959913,PASS,final/analysis_6bb.json,H
+N-2,§6 terminal,tuned NTSM − published PSEC peak e0 = 0.3 (%),254.6,%,254.5770879076756,PASS,final/analysis_6bb.json,H
+N-3,§6 terminal,tuned NTSM − published PSEC S1 RMS (%),1.9,%,1.9398078310009366,PASS,final/analysis_6bb.json,H
+NA-1-0.5,§6 noise,s11:1056 − c = 24 S4 RMS at noise ×0.5 (%),-4.1,%,-4.108628632305385,PASS,final/analysis_6bb.json,H
+NA-1-1.0,§6 noise,s11:1056 − c = 24 S4 RMS at noise ×1.0 (%),-2.7,%,-2.698107109407821,PASS,final/analysis_6bb.json,H
+NA-1-2.0,§6 noise,s11:1056 − c = 24 S4 RMS at noise ×2.0 (%),-1.2,%,-1.20785872112007,PASS,final/analysis_6bb.json,H
+NA-2-0.5,§6 noise,s11:1056 − TSM s11:744 S4 RMS at noise ×0.5 (%),10.6,%,10.578287981554992,PASS,final/analysis_6bb.json,H
+NA-2-1.0,§6 noise,s11:1056 − TSM s11:744 S4 RMS at noise ×1.0 (%),-8.4,%,-8.418969544276097,PASS,final/analysis_6bb.json,H
+NA-2-2.0,§6 noise,s11:1056 − TSM s11:744 S4 RMS at noise ×2.0 (%),-12.4,%,-12.382635414568755,PASS,final/analysis_6bb.json,H
+SA-1,§6 sampling,"max S1 RMS change across Ts 0.125–1 ms, representative designs (%)",0.06,%,0.06205355182409278,PASS,final/analysis_6bb.json sampling,H
+SA-2,§6 sampling,D1 sampled-data flags among representative designs,0,designs,0,PASS,final/analysis_6bb.json,H
+R13-1,§5 PD gains,max |PSEC/Linear peak-ratio change| over PD variants (%),4.4,%,4.369721405105831,PASS,final/analysis_6bb.json r1_3,H
+R13-2,§5 PD gains,"max |RMS change| over PD variants, all representative designs (%)",0.00,%,0.0025192679029251153,PASS,final/analysis_6bb.json r1_3,H
+R21-1,§4 remark (R2-1),"s11:1056 RMS change, disturbance ×1.5 (%)",50.1,%,50.06259580823315,PASS,final/analysis_6bb.json r2_1,H
+R21-2,§4 remark (R2-1),failed runs in R2-1 study,0,runs,0,PASS,final/integrity_6bb.json,H
+R21-3,§4 remark (R2-1),"η needed, published PSEC, D underestimated 20 %, tilt 0",4.05,-,4.05,PASS,final/analysis_6bb.json,A
+R23-1,§6 sensitivity,"published PSEC e0 = 0.1 peak change, γ ×0.5 (%)",86.1,%,86.06413342436066,PASS,final/analysis_6bb.json r2_3,H
+R23-2,§6 sensitivity,"published PSEC e0 = 0.1 peak change, γ ×2 (%)",-37.4,%,-37.364366446194644,PASS,final/analysis_6bb.json r2_3,H
+R23-3,§6 sensitivity,"s11:1056 RMS change, β ×0.8 (%)",16.6,%,16.6499765954144,PASS,final/analysis_6bb.json r2_3,H
+R23-4,§6 sensitivity,inadmissible R2-3 perturbations,8,of 40,8,PASS,final/analysis_6bb.json,A
+ENV-1,§5 remark (actuator interpretation),"max mean peak commanded torque over all PSEC configurations, scenarios, e0",674.8,mN·m,674.7580841136008,PASS,final/analysis_6bb.json,H
+ENV-2,§5 remark (actuator interpretation),"max worst-phase peak commanded torque over all PSEC configurations, scenarios, e0",677.1,mN·m,677.0874575989584,PASS,final/analysis_6bb.json,H
+SC-1,§6.2 proof-implementation consistency,"scalar max |sigma_dot - RHS|, undisturbed (eta = 3.5)",7.1e-15,-,7.105e-15,PASS,frozen/v1_eta3.5/_step1_evidence/validate_step1.txt,X
+SC-2,§6.2 proof-implementation consistency,"scalar max |sigma_dot - RHS|, d = 2 sin 6t (eta = 3.5)",1.07e-14,-,1.066e-14,PASS,frozen/v1_eta3.5/_step1_evidence/validate_step1.txt,X
+V-1,§6 protocol (R1-4),"upper bound: max S1 RMS phase sd / mean, Linear and PSEC designs, is below the stated value",0.0001,-,3.3960574222085e-05,PASS,final/analysis_6bb.json,H
+V-2,§6 protocol (R1-4),"fraction of phases with peak at t = 0, published PSEC, S1 e0 = 0.3",1.00,-,1.0,PASS,final/analysis_6bb.json,H

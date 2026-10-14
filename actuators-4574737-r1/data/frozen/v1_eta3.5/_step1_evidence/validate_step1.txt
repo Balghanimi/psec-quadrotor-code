@@ -1,0 +1,62 @@
+==================================================================================
+A. PARAMETER CONDITIONS
+==================================================================================
+  ok  unweighted tuning refused: well-posedness violated: beta*sqrt(a)=16.000 must be < 4
+  ok  a=1/25 accepted: beta*sqrt(a) = 3.200 < 4
+      1 + dh/dedot in [0.200, 1.800]   eta inflation = 1.800
+==================================================================================
+B. CERTIFIED BOUND vs DENSE GRID
+==================================================================================
+  a=1/   25  certified 0.800000 | grid 0.799628 | min(1+dh/dedot) = +0.2004
+  a=1/   36  certified 0.666667 | grid 0.666347 | min(1+dh/dedot) = +0.3337
+  a=1/  100  certified 0.400000 | grid 0.399814 | min(1+dh/dedot) = +0.6002
+==================================================================================
+C. PROOF-CODE CORRESPONDENCE (single axis)
+==================================================================================
+  gains K=5.0, eta=3.5, phi=0.05; with d = 2 sin(6t), (1+mu)*D = 3.60 > eta, so reaching is not assumed
+  no disturbance   max |sigma_dot_actual - sigma_dot_proven| = 7.105e-15 (relative 4.74e-15) | min(1+dh/dedot) = 1.0000
+  d = 2.0*sin(6t)  max |sigma_dot_actual - sigma_dot_proven| = 1.066e-14 (relative 7.11e-15) | min(1+dh/dedot) = 0.9993
+  -> on the scalar plant the implemented law IS the proven law (to round-off);
+     an algebraic identity, independent of the reaching condition. The 6-DOF
+     small-angle inner loop is not covered by this check.
+==================================================================================
+D. DUAL-REGIME ADVANTAGE UNDER THE CORRECTED LAW
+==================================================================================
+  surface                  peak(mN.m)      ss-RMS(rad)
+  Linear c=8                    136.4       1.5297e-03
+  Linear c=10                   162.8       1.4058e-03
+  Linear c=12                   189.2       1.2782e-03
+  Linear c=14                   215.6       1.1590e-03
+  Linear c=16                   242.0       1.0527e-03
+  Linear c=18                   268.4       9.5969e-04
+  Linear c=20                   294.8       8.7904e-04
+  Linear c=24                   347.6       7.4829e-04
+  Linear c=28                   400.4       6.4847e-04
+  PSEC 8/16/168 a=1/25          149.5       7.4829e-04   <-- corrected PSEC
+
+  no constant gain matches PSEC on both coordinates
+  at matched accuracy  (Linear c=24): peak 347.6 -> 149.5 mN.m  = -57.0%
+  at matched peak      (Linear c=8): rms 1.5297e-03 -> 7.4829e-04  = -51.1%
+  closest constant gain still falls short by 30.7% on its better coordinate
+==================================================================================
+E. REACHING CONDITION eta > (1 + mu) * D_i  (benchmark disturbance)
+==================================================================================
+  ok  bound D = [1.8, 1.5, 0.4] rad/s^2, sampled sup = [1.8, 1.5, 0.4] (valid for every phase, attained)
+  ok  PSEC at eta=3.5, K=5.0, phi=0.05: sup|lambda| = 1 + mu = 1.800
+      axis       D   (1+mu)D    eta-(1+mu)D  eta+K*phi-(1+mu)D   |s0|/kappa (s)    to layer, K (s)
+      roll    1.80     3.240          0.260              0.510            10.38               0.66
+      pitch   1.50     2.700          0.800              1.050             3.37               0.52
+      yaw     0.40     0.720          2.780              3.030             0.97               0.34
+      reaching-time bounds are scalar, from sigma(0) = 2.698 at e0 = 0.3 rad;
+      6-DOF entry into the boundary layer must be measured, not inferred from them.
+  ok  constant slope / terminal (lambda = 1): eta - D = roll +1.70, pitch +2.00, yaw +3.10
+  --  nonsingular terminal: certified=False (input coefficient unbounded in edot)
+  ok  the original eta = 3.0 is refused: reaching condition violated on roll: eta=3.0 <= sup|lambda|*D = 1.800*1.800 = 3.240
+  scope: the scalar plant of Theorem 1 (matched d, exact state). Not covered:
+         S2 inertia mismatch (an input-gain error), S4 measurement noise, and
+         the 6-DOF identification of Euler rates with body rates.
+
+real	0m40.376s
+user	0m38.859s
+sys	0m1.216s
+exit=0

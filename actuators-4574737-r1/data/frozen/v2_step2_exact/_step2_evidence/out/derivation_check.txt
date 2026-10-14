@@ -1,0 +1,26 @@
+1. kinematics and invertibility
+  ok  W*omega reproduces the plant's Euler kinematics
+  ok  det W = 1/cos(theta)  (singular only at |theta| = pi/2)
+  ok  closed-form W^-1 satisfies W*W^-1 = I
+  ok  W^-1 = W.inv()
+2. derivative of W
+  ok  hand-derived dW/dphi, dW/dtheta used in the controller
+  ok  W does not depend on psi
+3. rotation convention
+  ok  R e3 (ZYX) reproduces the plant's thrust direction
+  ok  R^T R_dot = [omega]x  (W maps BODY rates, consistent with R)
+4. rotational dynamics and gyroscopic term
+  ok  plant omega_dot = J^-1(tau - omega x J omega) + d
+  ok  controller's '- coupling' term equals '+ omega x J omega'
+5. exact-kinematics closed loop (nominal inertia)
+  ok  e_ddot = -Lambda^-1 B - W d
+  ok  sigma_dot = F e_dot + Lambda e_ddot = -K sigma - eta sat - Lambda W d
+6. approximate law: residual of the implemented sliding variable
+  ok  sigma_impl_dot = -K s - eta sat - Lambda d + F*eta_d_dot - F*(W - I)*omega
+7. disturbance transformation: (W d)_i = sum_j W_ij d_j  -> bound sum_j |W_ij| D_j
+
+ALL SYMBOLIC CHECKS PASSED
+
+real	1m6.075s
+user	1m5.212s
+sys	0m0.076s

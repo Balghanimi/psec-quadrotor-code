@@ -1,0 +1,3391 @@
+{
+ "version": "holdout-6Bb-v1.0",
+ "created_utc": "2026-10-12T05:40:49Z",
+ "status": "FROZEN before any holdout simulation. Step 6B-b only. No selection, retuning or reselection uses these results.",
+ "parents": {
+  "opt_protocol_v1.0": "a7acab181da5b2be4ded31c80b3277d84822dd10361dff39257ac0444cc4161c (preserved unchanged)",
+  "frozen_6Ba_evidence_manifest": "39e9a8b8591c7b6ef213334c6c8b10c55b0f356224116b7ce89371f74928d485",
+  "6Ba_end_manifest": "aa610e653e0bbfdbde028f6d0b1bf6306ae1267d61b34bbfd59d404956605d3b"
+ },
+ "data_classes": {
+  "training (6B-a)": "S1 at 0.2*pi and 1.1*pi",
+  "model_selection (6B-a)": "S1 at 0.6*pi, pi, 1.4*pi; S2 at 0.6*pi; S4 at 0.6*pi seeds 101-103",
+  "previously_examined_step5": "phases 2*pi*i/5 with seeds 0-4: reproducibility only, NOT an unseen holdout, not run in 6B-b except the preflight reproduction check",
+  "prospective_holdout (this protocol)": "the 20 phases and seeds below"
+ },
+ "amendment": {
+  "what": "the reserved holdout phases pi*(k + 0.25)/10 of opt-v1.0 are replaced, before any holdout run, by 20 phases from a deterministic stratified rule",
+  "why": "the reserved set formed 10 exact antipodal pairs (k, k + 10); the benchmark disturbance satisfies d(t, phi + pi) = -d(t, phi), so antipodal phases give nearly mirror-image steady-state conditions",
+  "rule": "phi_k = pi (k + 1/3) / 10 for k = 0..9 and pi (k + 2/3) / 10 for k = 10..19 (one phase in each 18-degree stratum [18k, 18k + 18) degrees at offset 6 or 12 degrees; the offset differs between a stratum and its antipodal stratum)",
+  "verification": {
+   "min_separation_from_training_MS_step5_phases_and_their_antipodes_deg": 6.0,
+   "min_separation_between_a_holdout_phase_and_any_holdout_antipode_deg": 6.0,
+   "min_separation_between_holdout_phases_deg": 12.0,
+   "gaps_deg": [
+    12.0,
+    18.0,
+    24.0
+   ],
+   "coverage": "every 18-degree stratum of [0, 360) contains exactly one phase",
+   "upper_bound_note": "52 points (20 phases, their 20 antipodes, 12 used phases/antipodes) cannot all be separated by more than 360/52 = 6.9 degrees"
+  },
+  "seeds": "S4 noise seed for phase k is 200 + k (the seeds reserved in opt-v1.0, never used); S1/S2 are noise-free"
+ },
+ "holdout": {
+  "phases_rad": [
+   0.10471975511965977,
+   0.41887902047863906,
+   0.7330382858376184,
+   1.0471975511965979,
+   1.361356816555577,
+   1.6755160819145563,
+   1.9896753472735356,
+   2.3038346126325147,
+   2.6179938779914944,
+   2.9321531433504737,
+   3.3510321638291125,
+   3.6651914291880923,
+   3.979350694547071,
+   4.293509959906051,
+   4.607669225265029,
+   4.9218284906240095,
+   5.235987755982989,
+   5.550147021341968,
+   5.8643062867009474,
+   6.178465552059927
+  ],
+  "phases_deg": [
+   6,
+   24,
+   42,
+   60,
+   78,
+   96,
+   114,
+   132,
+   150,
+   168,
+   192,
+   210,
+   228,
+   246,
+   264,
+   282,
+   300,
+   318,
+   336,
+   354
+  ],
+  "seeds": [
+   200,
+   201,
+   202,
+   203,
+   204,
+   205,
+   206,
+   207,
+   208,
+   209,
+   210,
+   211,
+   212,
+   213,
+   214,
+   215,
+   216,
+   217,
+   218,
+   219
+  ]
+ },
+ "designs": [
+  {
+   "id": "Linear:grid:13",
+   "family": "Linear",
+   "label": "Linear grid:13",
+   "role": "validated",
+   "tier": "R",
+   "surface": {
+    "type": "decode",
+    "family": "Linear",
+    "x": [
+     8.5
+    ]
+   },
+   "x": [
+    8.5
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=1.2062",
+    "e0=0.1|rms<=1.2062",
+    "e0=0.5|rms<=1.2062",
+    "e0=0.2|rms<=1.2062",
+    "e0=0.3|rms<=1.2062",
+    "e0=0.1|rms<=1.2062",
+    "e0=0.5|rms<=1.2062",
+    "e0=0.2|rms<=1.2062"
+   ],
+   "ms_rms_mrad": 1.1776739908210272,
+   "ms_peak_mean_mNm": {
+    "0.1": 72.64359628633339,
+    "0.2": 133.52631900179404,
+    "0.3": 194.73116465244098,
+    "0.5": 299.83076436657547
+   }
+  },
+  {
+   "id": "Linear:grid:24",
+   "family": "Linear",
+   "label": "Linear grid:24",
+   "role": "validated",
+   "tier": "R",
+   "surface": {
+    "type": "decode",
+    "family": "Linear",
+    "x": [
+     14.0
+    ]
+   },
+   "x": [
+    14.0
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=0.9101",
+    "e0=0.3|peak<=c14",
+    "e0=0.1|rms<=0.9101",
+    "e0=0.1|peak<=c14",
+    "e0=0.5|rms<=0.9101",
+    "e0=0.5|peak<=c14",
+    "e0=0.2|rms<=0.9101",
+    "e0=0.2|peak<=c14",
+    "e0=0.3|rms<=0.9101",
+    "e0=0.3|peak<=c14",
+    "e0=0.1|rms<=0.9101",
+    "e0=0.1|peak<=c14",
+    "e0=0.5|rms<=0.9101",
+    "e0=0.5|peak<=c14",
+    "e0=0.2|rms<=0.9101",
+    "e0=0.2|peak<=c14"
+   ],
+   "ms_rms_mrad": 0.9100831767474897,
+   "ms_peak_mean_mNm": {
+    "0.1": 98.8231943559178,
+    "0.2": 189.01494258819548,
+    "0.3": 280.75429751680167,
+    "0.5": 442.68545163271375
+   }
+  },
+  {
+   "id": "Linear:grid:44",
+   "family": "Linear",
+   "label": "Linear grid:44",
+   "role": "validated",
+   "tier": "R",
+   "surface": {
+    "type": "decode",
+    "family": "Linear",
+    "x": [
+     24.0
+    ]
+   },
+   "x": [
+    24.0
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=0.617",
+    "e0=0.3|peak<=c24",
+    "e0=0.1|rms<=0.617",
+    "e0=0.1|peak<=c24",
+    "e0=0.5|rms<=0.617",
+    "e0=0.5|peak<=c24",
+    "e0=0.2|rms<=0.617",
+    "e0=0.2|peak<=c24",
+    "e0=0.3|rms<=0.617",
+    "e0=0.3|peak<=c24",
+    "e0=0.1|rms<=0.617",
+    "e0=0.1|peak<=c24",
+    "e0=0.5|rms<=0.617",
+    "e0=0.5|peak<=c24",
+    "e0=0.2|rms<=0.617",
+    "e0=0.2|peak<=c24"
+   ],
+   "ms_rms_mrad": 0.616953264225375,
+   "ms_peak_mean_mNm": {
+    "0.1": 146.42246357334403,
+    "0.2": 289.90334910892545,
+    "0.3": 437.1599936338211,
+    "0.5": 702.4212466620562
+   }
+  },
+  {
+   "id": "Linear:grid:53",
+   "family": "Linear",
+   "label": "Linear grid:53",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "Linear",
+    "x": [
+     28.5
+    ]
+   },
+   "x": [
+    28.5
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=0.5431",
+    "e0=0.1|rms<=0.5431",
+    "e0=0.5|rms<=0.5431",
+    "e0=0.2|rms<=0.5431"
+   ],
+   "ms_rms_mrad": 0.5350143512939458,
+   "ms_peak_mean_mNm": {
+    "0.1": 167.84213472118583,
+    "0.2": 335.303132043254,
+    "0.3": 507.5425568864799,
+    "0.5": 819.3023544252602
+   }
+  },
+  {
+   "id": "Linear:grid:80",
+   "family": "Linear",
+   "label": "Linear grid:80",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "Linear",
+    "x": [
+     54.0
+    ]
+   },
+   "x": [
+    54.0
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=0.3",
+    "e0=0.1|rms<=0.3",
+    "e0=0.5|rms<=0.3",
+    "e0=0.2|rms<=0.3"
+   ],
+   "ms_rms_mrad": 0.299842747233579,
+   "ms_peak_mean_mNm": {
+    "0.1": 289.22027122562275,
+    "0.2": 592.5685686711151,
+    "0.3": 906.3770819848795,
+    "0.5": 1481.6286317500835
+   }
+  },
+  {
+   "id": "Linear:grid:12",
+   "family": "Linear",
+   "label": "Linear grid:12",
+   "role": "validated",
+   "tier": "R",
+   "surface": {
+    "type": "decode",
+    "family": "Linear",
+    "x": [
+     8.0
+    ]
+   },
+   "x": [
+    8.0
+   ],
+   "selected_for": [
+    "e0=0.3|peak<=c8",
+    "e0=0.1|peak<=c8",
+    "e0=0.5|peak<=c8",
+    "e0=0.2|peak<=c8",
+    "e0=0.3|peak<=c8",
+    "e0=0.1|peak<=c8",
+    "e0=0.5|peak<=c8",
+    "e0=0.2|peak<=c8"
+   ],
+   "ms_rms_mrad": 1.206235520311929,
+   "ms_peak_mean_mNm": {
+    "0.1": 70.26363282546208,
+    "0.2": 128.48189867575755,
+    "0.3": 186.91087984659006,
+    "0.5": 286.8439746151083
+   }
+  },
+  {
+   "id": "PSEC_R:s10:1452",
+   "family": "PSEC_R",
+   "label": "PSEC-R s10:1452",
+   "role": "validated",
+   "tier": "R",
+   "surface": {
+    "type": "decode",
+    "family": "PSEC_R",
+    "x": [
+     1.0,
+     7.619084233045578,
+     3.4752216135617346,
+     0.38511912571266294
+    ]
+   },
+   "x": [
+    1.0,
+    7.619084233045578,
+    3.4752216135617346,
+    0.38511912571266294
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=1.2062",
+    "e0=0.1|rms<=1.2062",
+    "e0=0.5|rms<=1.2062",
+    "e0=0.2|rms<=1.2062"
+   ],
+   "ms_rms_mrad": 1.1670384835096805,
+   "ms_peak_mean_mNm": {
+    "0.1": 38.234374654834795,
+    "0.2": 58.40077985700864,
+    "0.3": 77.77085915123264,
+    "0.5": 105.22771398022799
+   },
+   "certificate": {
+    "mu": 0.38511912571266294,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": true,
+     "0.5": true
+    }
+   }
+  },
+  {
+   "id": "PSEC_R:s11:1362",
+   "family": "PSEC_R",
+   "label": "PSEC-R s11:1362",
+   "role": "validated",
+   "tier": "R",
+   "surface": {
+    "type": "decode",
+    "family": "PSEC_R",
+    "x": [
+     1.7151414005085825,
+     12.595567718148232,
+     3.3924661613535134,
+     0.5455564168281853
+    ]
+   },
+   "x": [
+    1.7151414005085825,
+    12.595567718148232,
+    3.3924661613535134,
+    0.5455564168281853
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=0.9101",
+    "e0=0.5|rms<=0.9101",
+    "e0=0.2|rms<=0.9101"
+   ],
+   "ms_rms_mrad": 0.8951311260797321,
+   "ms_peak_mean_mNm": {
+    "0.1": 43.01268046499908,
+    "0.2": 66.20891511236645,
+    "0.3": 89.33884737175414,
+    "0.5": 124.02343058873191
+   },
+   "certificate": {
+    "mu": 0.5455564168281853,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": true,
+     "0.5": false
+    }
+   }
+  },
+  {
+   "id": "PSEC_R:s11:1189",
+   "family": "PSEC_R",
+   "label": "PSEC-R s11:1189",
+   "role": "validated",
+   "tier": "R",
+   "surface": {
+    "type": "decode",
+    "family": "PSEC_R",
+    "x": [
+     17.500280850566924,
+     6.497055817209184,
+     3.252531177457422,
+     0.500802753516473
+    ]
+   },
+   "x": [
+    17.500280850566924,
+    6.497055817209184,
+    3.252531177457422,
+    0.500802753516473
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=0.617",
+    "e0=0.1|rms<=0.617",
+    "e0=0.5|rms<=0.617",
+    "e0=0.2|rms<=0.617"
+   ],
+   "ms_rms_mrad": 0.6156470818718565,
+   "ms_peak_mean_mNm": {
+    "0.1": 120.04243357644265,
+    "0.2": 226.33659886505097,
+    "0.3": 336.7571927796906,
+    "0.5": 534.3034598103524
+   },
+   "certificate": {
+    "mu": 0.500802753516473,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": true,
+     "0.5": false
+    }
+   }
+  },
+  {
+   "id": "PSEC_R:s11:1392",
+   "family": "PSEC_R",
+   "label": "PSEC-R s11:1392",
+   "role": "validated",
+   "tier": "R",
+   "surface": {
+    "type": "decode",
+    "family": "PSEC_R",
+    "x": [
+     3.4743313777260485,
+     20.492921454831958,
+     2.862145084608346,
+     0.10671278114896268
+    ]
+   },
+   "x": [
+    3.4743313777260485,
+    20.492921454831958,
+    2.862145084608346,
+    0.10671278114896268
+   ],
+   "selected_for": [
+    "e0=0.3|peak<=c8",
+    "e0=0.3|peak<=c14",
+    "e0=0.1|peak<=c8",
+    "e0=0.1|peak<=c14",
+    "e0=0.5|peak<=c8",
+    "e0=0.2|peak<=c8",
+    "e0=0.2|peak<=c14"
+   ],
+   "ms_rms_mrad": 0.6177243643822364,
+   "ms_peak_mean_mNm": {
+    "0.1": 51.770201303950756,
+    "0.2": 84.14953243619367,
+    "0.3": 117.0800988750121,
+    "0.5": 170.0145376904349
+   },
+   "certificate": {
+    "mu": 0.10671278114896268,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": true,
+     "0.5": true
+    }
+   }
+  },
+  {
+   "id": "PSEC_R:s10:1117",
+   "family": "PSEC_R",
+   "label": "PSEC-R s10:1117",
+   "role": "validated",
+   "tier": "R",
+   "surface": {
+    "type": "decode",
+    "family": "PSEC_R",
+    "x": [
+     22.934206272661687,
+     1.0,
+     3.13224128363654,
+     0.6771315180230886
+    ]
+   },
+   "x": [
+    22.934206272661687,
+    1.0,
+    3.13224128363654,
+    0.6771315180230886
+   ],
+   "selected_for": [
+    "e0=0.3|peak<=c24",
+    "e0=0.1|peak<=c24",
+    "e0=0.5|peak<=c24",
+    "e0=0.2|peak<=c24"
+   ],
+   "ms_rms_mrad": 0.6122289770489955,
+   "ms_peak_mean_mNm": {
+    "0.1": 141.39977677581726,
+    "0.2": 279.18151910694115,
+    "0.3": 420.5151317538812,
+    "0.5": 674.758084113601
+   },
+   "certificate": {
+    "mu": 0.6771315180230886,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": true,
+     "0.5": false
+    }
+   }
+  },
+  {
+   "id": "PSEC_R:s11:1324",
+   "family": "PSEC_R",
+   "label": "PSEC-R s11:1324",
+   "role": "validated",
+   "tier": "R",
+   "surface": {
+    "type": "decode",
+    "family": "PSEC_R",
+    "x": [
+     1.8958325521089137,
+     12.468221759982407,
+     3.459133312664926,
+     0.23427671971730887
+    ]
+   },
+   "x": [
+    1.8958325521089137,
+    12.468221759982407,
+    3.459133312664926,
+    0.23427671971730887
+   ],
+   "selected_for": [
+    "e0=0.1|rms<=0.9101"
+   ],
+   "ms_rms_mrad": 0.8957057887473819,
+   "ms_peak_mean_mNm": {
+    "0.1": 42.22919422297726,
+    "0.2": 67.38035227853707,
+    "0.3": 91.76889810911904,
+    "0.5": 128.50579179306013
+   },
+   "certificate": {
+    "mu": 0.23427671971730887,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": true,
+     "0.5": true
+    }
+   }
+  },
+  {
+   "id": "PSEC_R:s10:1262",
+   "family": "PSEC_R",
+   "label": "PSEC-R s10:1262",
+   "role": "validated",
+   "tier": "R",
+   "surface": {
+    "type": "decode",
+    "family": "PSEC_R",
+    "x": [
+     9.563999137934298,
+     14.405239180661738,
+     1.6325405033305287,
+     0.46524511980824174
+    ]
+   },
+   "x": [
+    9.563999137934298,
+    14.405239180661738,
+    1.6325405033305287,
+    0.46524511980824174
+   ],
+   "selected_for": [
+    "e0=0.5|peak<=c14"
+   ],
+   "ms_rms_mrad": 0.6175825239704613,
+   "ms_peak_mean_mNm": {
+    "0.1": 169.97846311061534,
+    "0.2": 245.86237009665354,
+    "0.3": 284.4318118458707,
+    "0.5": 369.8607935732028
+   },
+   "certificate": {
+    "mu": 0.46524511980824174,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": true,
+     "0.5": true
+    }
+   }
+  },
+  {
+   "id": "PSEC_U:s11:932",
+   "family": "PSEC_U",
+   "label": "PSEC-U s11:932",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "PSEC_U",
+    "x": [
+     1.0,
+     7.059747945237905,
+     3.2412263322621584,
+     0.3760349819436669
+    ]
+   },
+   "x": [
+    1.0,
+    7.059747945237905,
+    3.2412263322621584,
+    0.3760349819436669
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=1.2062",
+    "e0=0.5|rms<=1.2062",
+    "e0=0.2|rms<=1.2062"
+   ],
+   "ms_rms_mrad": 1.2002882064041296,
+   "ms_peak_mean_mNm": {
+    "0.1": 39.00459488787208,
+    "0.2": 58.72077580964379,
+    "0.3": 77.9731032027884,
+    "0.5": 105.34449913338352
+   },
+   "certificate": {
+    "mu": 0.3760349819436669,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": true,
+     "0.5": true
+    }
+   }
+  },
+  {
+   "id": "PSEC_U:s10:1046",
+   "family": "PSEC_U",
+   "label": "PSEC-U s10:1046",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "PSEC_U",
+    "x": [
+     1.7804121053777635,
+     14.126584575418383,
+     2.072724029747769,
+     0.3623083650600165
+    ]
+   },
+   "x": [
+    1.7804121053777635,
+    14.126584575418383,
+    2.072724029747769,
+    0.3623083650600165
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=0.9101",
+    "e0=0.5|rms<=0.9101"
+   ],
+   "ms_rms_mrad": 0.8377548462511974,
+   "ms_peak_mean_mNm": {
+    "0.1": 74.27749107503794,
+    "0.2": 84.39220809623932,
+    "0.3": 102.00573588543163,
+    "0.5": 132.6838439785226
+   },
+   "certificate": {
+    "mu": 0.3623083650600165,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": true,
+     "0.5": true
+    }
+   }
+  },
+  {
+   "id": "PSEC_U:s11:1056",
+   "family": "PSEC_U",
+   "label": "PSEC-U s11:1056",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "PSEC_U",
+    "x": [
+     3.0452344719320537,
+     22.30809907540679,
+     3.3344526001252235,
+     0.20257617640309034
+    ]
+   },
+   "x": [
+    3.0452344719320537,
+    22.30809907540679,
+    3.3344526001252235,
+    0.20257617640309034
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=0.617",
+    "e0=0.1|rms<=0.617",
+    "e0=0.5|rms<=0.617",
+    "e0=0.2|rms<=0.617"
+   ],
+   "ms_rms_mrad": 0.5901898855534874,
+   "ms_peak_mean_mNm": {
+    "0.1": 47.925008191903345,
+    "0.2": 79.10538177094891,
+    "0.3": 109.85935164597447,
+    "0.5": 158.46831662110517
+   },
+   "certificate": {
+    "mu": 0.20257617640309034,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": true,
+     "0.5": true
+    }
+   }
+  },
+  {
+   "id": "PSEC_U:s10:1062",
+   "family": "PSEC_U",
+   "label": "PSEC-U s10:1062",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "PSEC_U",
+    "x": [
+     3.4075201421044765,
+     25.39258349724114,
+     3.3424124837853015,
+     0.6048039152519777
+    ]
+   },
+   "x": [
+    3.4075201421044765,
+    25.39258349724114,
+    3.3424124837853015,
+    0.6048039152519777
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=0.5431",
+    "e0=0.5|rms<=0.5431",
+    "e0=0.2|rms<=0.5431"
+   ],
+   "ms_rms_mrad": 0.5300446593880876,
+   "ms_peak_mean_mNm": {
+    "0.1": 52.55284380619285,
+    "0.2": 84.05275830105283,
+    "0.3": 116.35474595203077,
+    "0.5": 168.32580876107588
+   },
+   "certificate": {
+    "mu": 0.6048039152519777,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": true,
+     "0.5": false
+    }
+   }
+  },
+  {
+   "id": "PSEC_U:s11:847",
+   "family": "PSEC_U",
+   "label": "PSEC-U s11:847",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "PSEC_U",
+    "x": [
+     6.239882325381041,
+     49.321243742201474,
+     3.5,
+     0.8
+    ]
+   },
+   "x": [
+    6.239882325381041,
+    49.321243742201474,
+    3.5,
+    0.8
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=0.3",
+    "e0=0.1|rms<=0.3",
+    "e0=0.1|peak<=c8",
+    "e0=0.5|rms<=0.3",
+    "e0=0.2|rms<=0.3"
+   ],
+   "ms_rms_mrad": 0.2918127098373123,
+   "ms_peak_mean_mNm": {
+    "0.1": 66.02938288116218,
+    "0.2": 112.7210646362696,
+    "0.3": 160.75469838867326,
+    "0.5": 241.98508451055253
+   },
+   "certificate": {
+    "mu": 0.8,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.2,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": false,
+     "0.5": false
+    }
+   }
+  },
+  {
+   "id": "PSEC_U:s11:1011",
+   "family": "PSEC_U",
+   "label": "PSEC-U s11:1011",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "PSEC_U",
+    "x": [
+     7.665219529904425,
+     49.96920326892286,
+     3.3572391146328298,
+     0.7987918958999217
+    ]
+   },
+   "x": [
+    7.665219529904425,
+    49.96920326892286,
+    3.3572391146328298,
+    0.7987918958999217
+   ],
+   "selected_for": [
+    "e0=0.3|peak<=c8",
+    "e0=0.5|peak<=c8",
+    "e0=0.2|peak<=c8"
+   ],
+   "ms_rms_mrad": 0.28181675674805734,
+   "ms_peak_mean_mNm": {
+    "0.1": 74.89190391873473,
+    "0.2": 128.1019039855856,
+    "0.3": 183.73174073660644,
+    "0.5": 279.4245166165247
+   },
+   "certificate": {
+    "mu": 0.7987918958999217,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.2,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": false,
+     "0.5": false
+    }
+   }
+  },
+  {
+   "id": "PSEC_U:s11:961",
+   "family": "PSEC_U",
+   "label": "PSEC-U s11:961",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "PSEC_U",
+    "x": [
+     12.35324285151437,
+     47.587750430498275,
+     3.253462381102145,
+     0.7724588433513419
+    ]
+   },
+   "x": [
+    12.35324285151437,
+    47.587750430498275,
+    3.253462381102145,
+    0.7724588433513419
+   ],
+   "selected_for": [
+    "e0=0.3|peak<=c14",
+    "e0=0.1|peak<=c24",
+    "e0=0.5|peak<=c14",
+    "e0=0.2|peak<=c14"
+   ],
+   "ms_rms_mrad": 0.271449772437649,
+   "ms_peak_mean_mNm": {
+    "0.1": 100.45514463475071,
+    "0.2": 177.03277256441052,
+    "0.3": 258.16114182569555,
+    "0.5": 401.8299809092887
+   },
+   "certificate": {
+    "mu": 0.7724588433513419,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.2,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": false,
+     "0.5": false
+    }
+   }
+  },
+  {
+   "id": "PSEC_U:s10:446",
+   "family": "PSEC_U",
+   "label": "PSEC-U s10:446",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "PSEC_U",
+    "x": [
+     15.015018865466118,
+     44.93864693492651,
+     1.7291280054487288,
+     0.3495274453423917
+    ]
+   },
+   "x": [
+    15.015018865466118,
+    44.93864693492651,
+    1.7291280054487288,
+    0.3495274453423917
+   ],
+   "selected_for": [
+    "e0=0.3|peak<=c24",
+    "e0=0.5|peak<=c24",
+    "e0=0.2|peak<=c24"
+   ],
+   "ms_rms_mrad": 0.2714078414958825,
+   "ms_peak_mean_mNm": {
+    "0.1": 216.7855622718225,
+    "0.2": 279.00323220713426,
+    "0.3": 350.2951648503243,
+    "0.5": 502.1087395606111
+   },
+   "certificate": {
+    "mu": 0.3495274453423917,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": true,
+     "0.5": true
+    }
+   }
+  },
+  {
+   "id": "TSM:s10:705",
+   "family": "TSM",
+   "label": "modified TSM s10:705",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "TSM",
+    "x": [
+     -0.3,
+     0.46547226127237074
+    ]
+   },
+   "x": [
+    -0.3,
+    0.46547226127237074
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=1.2062",
+    "e0=0.3|rms<=0.9101",
+    "e0=0.3|rms<=0.617",
+    "e0=0.3|rms<=0.5431",
+    "e0=0.1|rms<=0.9101",
+    "e0=0.1|rms<=0.617",
+    "e0=0.1|rms<=0.5431",
+    "e0=0.5|rms<=1.2062",
+    "e0=0.5|rms<=0.9101",
+    "e0=0.5|rms<=0.617",
+    "e0=0.5|rms<=0.5431",
+    "e0=0.2|rms<=1.2062",
+    "e0=0.2|rms<=0.9101",
+    "e0=0.2|rms<=0.617",
+    "e0=0.2|rms<=0.5431"
+   ],
+   "ms_rms_mrad": 0.48138716128494785,
+   "ms_peak_mean_mNm": {
+    "0.1": 38.42354353203718,
+    "0.2": 56.94737209025005,
+    "0.3": 73.32737087841375,
+    "0.5": 93.94826512236371
+   }
+  },
+  {
+   "id": "TSM:s11:744",
+   "family": "TSM",
+   "label": "modified TSM s11:744",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "TSM",
+    "x": [
+     -0.3,
+     0.42914595439564435
+    ]
+   },
+   "x": [
+    -0.3,
+    0.42914595439564435
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=0.3",
+    "e0=0.1|rms<=0.3",
+    "e0=0.5|rms<=0.3",
+    "e0=0.2|rms<=0.3"
+   ],
+   "ms_rms_mrad": 0.29997516053836004,
+   "ms_peak_mean_mNm": {
+    "0.1": 38.8253521041399,
+    "0.2": 57.299811994628364,
+    "0.3": 73.60348743272512,
+    "0.5": 94.05185241264535
+   }
+  },
+  {
+   "id": "TSM:s11:691",
+   "family": "TSM",
+   "label": "modified TSM s11:691",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "TSM",
+    "x": [
+     -0.3,
+     0.36715185835026204
+    ]
+   },
+   "x": [
+    -0.3,
+    0.36715185835026204
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=0.1",
+    "e0=0.1|rms<=0.1",
+    "e0=0.5|rms<=0.1",
+    "e0=0.2|rms<=0.1"
+   ],
+   "ms_rms_mrad": 0.09938298587586807,
+   "ms_peak_mean_mNm": {
+    "0.1": 39.563801013723946,
+    "0.2": 57.92238193910516,
+    "0.3": 74.07823064331035,
+    "0.5": 94.21831163950458
+   }
+  },
+  {
+   "id": "TSM:s11:579",
+   "family": "TSM",
+   "label": "modified TSM s11:579",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "TSM",
+    "x": [
+     -0.3,
+     0.3199089939985424
+    ]
+   },
+   "x": [
+    -0.3,
+    0.3199089939985424
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=0.03",
+    "e0=0.1|rms<=0.03",
+    "e0=0.5|rms<=0.03",
+    "e0=0.2|rms<=0.03"
+   ],
+   "ms_rms_mrad": 0.028086523566715,
+   "ms_peak_mean_mNm": {
+    "0.1": 40.173483111025966,
+    "0.2": 58.41416701716202,
+    "0.3": 74.44188879629552,
+    "0.5": 94.33564800304559
+   }
+  },
+  {
+   "id": "TSM:s10:656",
+   "family": "TSM",
+   "label": "modified TSM s10:656",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "TSM",
+    "x": [
+     -0.2446147964335978,
+     0.3
+    ]
+   },
+   "x": [
+    -0.2446147964335978,
+    0.3
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=0.01",
+    "e0=0.1|rms<=0.01",
+    "e0=0.5|rms<=0.01",
+    "e0=0.2|rms<=0.01"
+   ],
+   "ms_rms_mrad": 0.00973602886936313,
+   "ms_peak_mean_mNm": {
+    "0.1": 42.7199024008574,
+    "0.2": 60.10217126869312,
+    "0.3": 76.33760234744526,
+    "0.5": 96.46720609074039
+   }
+  },
+  {
+   "id": "TSM:s10:615",
+   "family": "TSM",
+   "label": "modified TSM s10:615",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "TSM",
+    "x": [
+     0.6252869842294603,
+     0.4426894267695024
+    ]
+   },
+   "x": [
+    0.6252869842294603,
+    0.4426894267695024
+   ],
+   "selected_for": [
+    "e0=0.3|peak<=c8",
+    "e0=0.1|peak<=c14",
+    "e0=0.5|peak<=c8",
+    "e0=0.2|peak<=c8"
+   ],
+   "ms_rms_mrad": 0.005199464900442358,
+   "ms_peak_mean_mNm": {
+    "0.1": 90.73249792481074,
+    "0.2": 126.88225505473794,
+    "0.3": 160.41258752588698,
+    "0.5": 204.99772499854024
+   }
+  },
+  {
+   "id": "TSM:s11:656",
+   "family": "TSM",
+   "label": "modified TSM s11:656",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "TSM",
+    "x": [
+     0.9636758239567278,
+     0.5084563499176873
+    ]
+   },
+   "x": [
+    0.9636758239567278,
+    0.5084563499176873
+   ],
+   "selected_for": [
+    "e0=0.3|peak<=c14",
+    "e0=0.1|peak<=c24"
+   ],
+   "ms_rms_mrad": 0.004858489673698028,
+   "ms_peak_mean_mNm": {
+    "0.1": 138.4746546053881,
+    "0.2": 208.7371369295516,
+    "0.3": 267.63573870050993,
+    "0.5": 350.0188625343688
+   }
+  },
+  {
+   "id": "TSM:s10:667",
+   "family": "TSM",
+   "label": "modified TSM s10:667",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "TSM",
+    "x": [
+     1.1305641603656114,
+     0.5387094105081632
+    ]
+   },
+   "x": [
+    1.1305641603656114,
+    0.5387094105081632
+   ],
+   "selected_for": [
+    "e0=0.3|peak<=c24",
+    "e0=0.5|peak<=c24",
+    "e0=0.2|peak<=c24"
+   ],
+   "ms_rms_mrad": 0.0046820094848781255,
+   "ms_peak_mean_mNm": {
+    "0.1": 180.25915388742453,
+    "0.2": 276.687445204715,
+    "0.3": 357.991297364632,
+    "0.5": 474.46617627055065
+   }
+  },
+  {
+   "id": "NTSM:s10:547",
+   "family": "NTSM",
+   "label": "NTSM (reference) s10:547",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "NTSM",
+    "x": [
+     1.247577731180936,
+     1.080958695989102
+    ]
+   },
+   "x": [
+    1.247577731180936,
+    1.080958695989102
+   ],
+   "selected_for": [
+    "e0=0.3|rms<=1.2062",
+    "e0=0.3|rms<=0.9101"
+   ],
+   "ms_rms_mrad": 0.6317539032688227,
+   "ms_peak_mean_mNm": {
+    "0.1": 765.9547584946422,
+    "0.2": 747.2765009756441,
+    "0.3": 676.7647715173408,
+    "0.5": 892.7469722823254
+   }
+  },
+  {
+   "id": "NTSM:s11:612",
+   "family": "NTSM",
+   "label": "NTSM (reference) s11:612",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "NTSM",
+    "x": [
+     0.18049325286410745,
+     1.05
+    ]
+   },
+   "x": [
+    0.18049325286410745,
+    1.05
+   ],
+   "selected_for": [
+    "e0=0.3|peak<=c8"
+   ],
+   "ms_rms_mrad": 1.6073062396747548,
+   "ms_peak_mean_mNm": {
+    "0.1": 191.99573832912108,
+    "0.2": 194.98726761947304,
+    "0.3": 185.0742087973599,
+    "0.5": 174.41436089184586
+   }
+  },
+  {
+   "id": "NTSM:s10:579",
+   "family": "NTSM",
+   "label": "NTSM (reference) s10:579",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "NTSM",
+    "x": [
+     0.3451154284458607,
+     1.05
+    ]
+   },
+   "x": [
+    0.3451154284458607,
+    1.05
+   ],
+   "selected_for": [
+    "e0=0.3|peak<=c14",
+    "e0=0.2|peak<=c24"
+   ],
+   "ms_rms_mrad": 1.5705898476228617,
+   "ms_peak_mean_mNm": {
+    "0.1": 281.5842980194756,
+    "0.2": 289.38948955101785,
+    "0.3": 280.4985059351984,
+    "0.5": 229.65697735053774
+   }
+  },
+  {
+   "id": "NTSM:s11:402",
+   "family": "NTSM",
+   "label": "NTSM (reference) s11:402",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "NTSM",
+    "x": [
+     0.45528003292158237,
+     1.05
+    ]
+   },
+   "x": [
+    0.45528003292158237,
+    1.05
+   ],
+   "selected_for": [
+    "e0=0.3|peak<=c24"
+   ],
+   "ms_rms_mrad": 1.5287049797214893,
+   "ms_peak_mean_mNm": {
+    "0.1": 363.5753552960551,
+    "0.2": 375.7859894186119,
+    "0.3": 367.83040455314466,
+    "0.5": 293.73591368784497
+   }
+  },
+  {
+   "id": "NTSM:s10:713",
+   "family": "NTSM",
+   "label": "NTSM (reference) s10:713",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "NTSM",
+    "x": [
+     1.3870463323872535,
+     1.05
+    ]
+   },
+   "x": [
+    1.3870463323872535,
+    1.05
+   ],
+   "selected_for": [
+    "e0=0.1|rms<=1.2062",
+    "e0=0.1|rms<=0.9101"
+   ],
+   "ms_rms_mrad": 0.6525005348039181,
+   "ms_peak_mean_mNm": {
+    "0.1": 740.5849111321774,
+    "0.2": 730.4211322854271,
+    "0.3": 883.8942772810711,
+    "0.5": 1144.0707196354651
+   }
+  },
+  {
+   "id": "NTSM:s10:115",
+   "family": "NTSM",
+   "label": "NTSM (reference) s10:115",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "NTSM",
+    "x": [
+     0.9963294468820094,
+     1.1120817560702563
+    ]
+   },
+   "x": [
+    0.9963294468820094,
+    1.1120817560702563
+   ],
+   "selected_for": [
+    "e0=0.5|rms<=1.2062",
+    "e0=0.5|rms<=0.9101"
+   ],
+   "ms_rms_mrad": 0.8417482429482028,
+   "ms_peak_mean_mNm": {
+    "0.1": 796.0549422588774,
+    "0.2": 818.2889941330831,
+    "0.3": 799.6761021351049,
+    "0.5": 638.3014747247449
+   }
+  },
+  {
+   "id": "NTSM:s11:696",
+   "family": "NTSM",
+   "label": "NTSM (reference) s11:696",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "NTSM",
+    "x": [
+     0.4362455502338707,
+     1.05
+    ]
+   },
+   "x": [
+    0.4362455502338707,
+    1.05
+   ],
+   "selected_for": [
+    "e0=0.5|peak<=c8"
+   ],
+   "ms_rms_mrad": 1.5372301211760646,
+   "ms_peak_mean_mNm": {
+    "0.1": 347.88251458908826,
+    "0.2": 359.24996030645997,
+    "0.3": 351.1153429455676,
+    "0.5": 278.8235344070321
+   }
+  },
+  {
+   "id": "NTSM:s11:624",
+   "family": "NTSM",
+   "label": "NTSM (reference) s11:624",
+   "role": "validated",
+   "tier": "U",
+   "surface": {
+    "type": "decode",
+    "family": "NTSM",
+    "x": [
+     0.5928289826400578,
+     1.05
+    ]
+   },
+   "x": [
+    0.5928289826400578,
+    1.05
+   ],
+   "selected_for": [
+    "e0=0.5|peak<=c14"
+   ],
+   "ms_rms_mrad": 1.4482257003429337,
+   "ms_peak_mean_mNm": {
+    "0.1": 499.9357925448919,
+    "0.2": 519.4731778759246,
+    "0.3": 513.0732673344238,
+    "0.5": 423.314655811276
+   }
+  },
+  {
+   "id": "ref:PSEC",
+   "family": "PSEC_ref",
+   "label": "PSEC (published) (published reference)",
+   "role": "published_reference",
+   "tier": "R (slope 24)",
+   "surface": {
+    "type": "ref",
+    "name": "PSEC"
+   },
+   "params": {
+    "alpha": 8.0,
+    "beta": 16.0,
+    "gamma": 168.0,
+    "a": 0.04
+   },
+   "certificate": {
+    "mu": 0.8,
+    "scalar_condition": true,
+    "euler_certified_equal_angle_tilt_up_to_rad": 0.2,
+    "euler_certified_at": {
+     "0.0": true,
+     "0.1": true,
+     "0.2": true,
+     "0.3": false,
+     "0.5": false
+    }
+   }
+  },
+  {
+   "id": "ref:TSM textbook [cap]",
+   "family": "TSM",
+   "label": "TSM textbook [cap] (published reference)",
+   "role": "published_reference",
+   "tier": "U",
+   "surface": {
+    "type": "ref",
+    "name": "TSM textbook [cap]"
+   },
+   "params": {
+    "beta": 10.0,
+    "r": 0.7142857142857143
+   }
+  },
+  {
+   "id": "ref:TSM tuned [cap]",
+   "family": "TSM",
+   "label": "TSM tuned [cap] (published reference)",
+   "role": "published_reference",
+   "tier": "U",
+   "surface": {
+    "type": "ref",
+    "name": "TSM tuned [cap]"
+   },
+   "params": {
+    "beta": 7.0979,
+    "r": 0.5082
+   }
+  },
+  {
+   "id": "ref:NTSM tuned [floor]",
+   "family": "NTSM",
+   "label": "NTSM tuned [floor] (published reference)",
+   "role": "published_reference",
+   "tier": "U",
+   "surface": {
+    "type": "ref",
+    "name": "NTSM tuned [floor]"
+   },
+   "params": {
+    "beta": 19.7137,
+    "q_over_p": 1.0559
+   }
+  },
+  {
+   "id": "diag:NTSM textbook [invalid]",
+   "family": "NTSM",
+   "label": "NTSM textbook q/p = 5/7 (INVALID, diagnostic only)",
+   "role": "diagnostic_invalid",
+   "tier": "\u2014",
+   "surface": {
+    "type": "ref",
+    "name": "NTSM textbook [invalid]"
+   },
+   "params": {
+    "beta": 10.0,
+    "q_over_p": 0.7142857142857143
+   }
+  }
+ ],
+ "representative_designs": [
+  "Linear:grid:24",
+  "Linear:grid:44",
+  "PSEC_R:s11:1362",
+  "PSEC_R:s11:1189",
+  "PSEC_U:s10:1046",
+  "PSEC_U:s11:1056",
+  "TSM:s10:705",
+  "TSM:s11:744",
+  "NTSM:s10:547",
+  "NTSM:s11:612"
+ ],
+ "representative_rule": "per family, the e0 = 0.3 model-selection selections at RMS <= 0.9101 and RMS <= 0.617 mrad (tier R for PSEC-R, tier U otherwise); if they coincide or one is unattainable, the next distinct design of the frozen ordered selection list",
+ "matched_map_frozen_from_model_selection": {
+  "Linear[U]": {
+   "e0=0.3|rms<=1.2062": "grid:13",
+   "e0=0.3|rms<=0.9101": "grid:24",
+   "e0=0.3|rms<=0.617": "grid:44",
+   "e0=0.3|rms<=0.5431": "grid:53",
+   "e0=0.3|rms<=0.3": "grid:80",
+   "e0=0.3|rms<=0.1": null,
+   "e0=0.3|rms<=0.03": null,
+   "e0=0.3|rms<=0.01": null,
+   "e0=0.3|peak<=c8": "grid:12",
+   "e0=0.3|peak<=c14": "grid:24",
+   "e0=0.3|peak<=c24": "grid:44",
+   "e0=0.1|rms<=1.2062": "grid:13",
+   "e0=0.1|rms<=0.9101": "grid:24",
+   "e0=0.1|rms<=0.617": "grid:44",
+   "e0=0.1|rms<=0.5431": "grid:53",
+   "e0=0.1|rms<=0.3": "grid:80",
+   "e0=0.1|rms<=0.1": null,
+   "e0=0.1|rms<=0.03": null,
+   "e0=0.1|rms<=0.01": null,
+   "e0=0.1|peak<=c8": "grid:12",
+   "e0=0.1|peak<=c14": "grid:24",
+   "e0=0.1|peak<=c24": "grid:44",
+   "e0=0.5|rms<=1.2062": "grid:13",
+   "e0=0.5|rms<=0.9101": "grid:24",
+   "e0=0.5|rms<=0.617": "grid:44",
+   "e0=0.5|rms<=0.5431": "grid:53",
+   "e0=0.5|rms<=0.3": "grid:80",
+   "e0=0.5|rms<=0.1": null,
+   "e0=0.5|rms<=0.03": null,
+   "e0=0.5|rms<=0.01": null,
+   "e0=0.5|peak<=c8": "grid:12",
+   "e0=0.5|peak<=c14": "grid:24",
+   "e0=0.5|peak<=c24": "grid:44",
+   "e0=0.2|rms<=1.2062": "grid:13",
+   "e0=0.2|rms<=0.9101": "grid:24",
+   "e0=0.2|rms<=0.617": "grid:44",
+   "e0=0.2|rms<=0.5431": "grid:53",
+   "e0=0.2|rms<=0.3": "grid:80",
+   "e0=0.2|rms<=0.1": null,
+   "e0=0.2|rms<=0.03": null,
+   "e0=0.2|rms<=0.01": null,
+   "e0=0.2|peak<=c8": "grid:12",
+   "e0=0.2|peak<=c14": "grid:24",
+   "e0=0.2|peak<=c24": "grid:44"
+  },
+  "Linear[R]": {
+   "e0=0.3|rms<=1.2062": "grid:13",
+   "e0=0.3|rms<=0.9101": "grid:24",
+   "e0=0.3|rms<=0.617": "grid:44",
+   "e0=0.3|rms<=0.5431": null,
+   "e0=0.3|rms<=0.3": null,
+   "e0=0.3|rms<=0.1": null,
+   "e0=0.3|rms<=0.03": null,
+   "e0=0.3|rms<=0.01": null,
+   "e0=0.3|peak<=c8": "grid:12",
+   "e0=0.3|peak<=c14": "grid:24",
+   "e0=0.3|peak<=c24": "grid:44",
+   "e0=0.1|rms<=1.2062": "grid:13",
+   "e0=0.1|rms<=0.9101": "grid:24",
+   "e0=0.1|rms<=0.617": "grid:44",
+   "e0=0.1|rms<=0.5431": null,
+   "e0=0.1|rms<=0.3": null,
+   "e0=0.1|rms<=0.1": null,
+   "e0=0.1|rms<=0.03": null,
+   "e0=0.1|rms<=0.01": null,
+   "e0=0.1|peak<=c8": "grid:12",
+   "e0=0.1|peak<=c14": "grid:24",
+   "e0=0.1|peak<=c24": "grid:44",
+   "e0=0.5|rms<=1.2062": "grid:13",
+   "e0=0.5|rms<=0.9101": "grid:24",
+   "e0=0.5|rms<=0.617": "grid:44",
+   "e0=0.5|rms<=0.5431": null,
+   "e0=0.5|rms<=0.3": null,
+   "e0=0.5|rms<=0.1": null,
+   "e0=0.5|rms<=0.03": null,
+   "e0=0.5|rms<=0.01": null,
+   "e0=0.5|peak<=c8": "grid:12",
+   "e0=0.5|peak<=c14": "grid:24",
+   "e0=0.5|peak<=c24": "grid:44",
+   "e0=0.2|rms<=1.2062": "grid:13",
+   "e0=0.2|rms<=0.9101": "grid:24",
+   "e0=0.2|rms<=0.617": "grid:44",
+   "e0=0.2|rms<=0.5431": null,
+   "e0=0.2|rms<=0.3": null,
+   "e0=0.2|rms<=0.1": null,
+   "e0=0.2|rms<=0.03": null,
+   "e0=0.2|rms<=0.01": null,
+   "e0=0.2|peak<=c8": "grid:12",
+   "e0=0.2|peak<=c14": "grid:24",
+   "e0=0.2|peak<=c24": "grid:44"
+  },
+  "PSEC_R[R]": {
+   "e0=0.3|rms<=1.2062": "s10:1452",
+   "e0=0.3|rms<=0.9101": "s11:1362",
+   "e0=0.3|rms<=0.617": "s11:1189",
+   "e0=0.3|rms<=0.5431": null,
+   "e0=0.3|rms<=0.3": null,
+   "e0=0.3|rms<=0.1": null,
+   "e0=0.3|rms<=0.03": null,
+   "e0=0.3|rms<=0.01": null,
+   "e0=0.3|peak<=c8": "s11:1392",
+   "e0=0.3|peak<=c14": "s11:1392",
+   "e0=0.3|peak<=c24": "s10:1117",
+   "e0=0.1|rms<=1.2062": "s10:1452",
+   "e0=0.1|rms<=0.9101": "s11:1324",
+   "e0=0.1|rms<=0.617": "s11:1189",
+   "e0=0.1|rms<=0.5431": null,
+   "e0=0.1|rms<=0.3": null,
+   "e0=0.1|rms<=0.1": null,
+   "e0=0.1|rms<=0.03": null,
+   "e0=0.1|rms<=0.01": null,
+   "e0=0.1|peak<=c8": "s11:1392",
+   "e0=0.1|peak<=c14": "s11:1392",
+   "e0=0.1|peak<=c24": "s10:1117",
+   "e0=0.5|rms<=1.2062": "s10:1452",
+   "e0=0.5|rms<=0.9101": "s11:1362",
+   "e0=0.5|rms<=0.617": "s11:1189",
+   "e0=0.5|rms<=0.5431": null,
+   "e0=0.5|rms<=0.3": null,
+   "e0=0.5|rms<=0.1": null,
+   "e0=0.5|rms<=0.03": null,
+   "e0=0.5|rms<=0.01": null,
+   "e0=0.5|peak<=c8": "s11:1392",
+   "e0=0.5|peak<=c14": "s10:1262",
+   "e0=0.5|peak<=c24": "s10:1117",
+   "e0=0.2|rms<=1.2062": "s10:1452",
+   "e0=0.2|rms<=0.9101": "s11:1362",
+   "e0=0.2|rms<=0.617": "s11:1189",
+   "e0=0.2|rms<=0.5431": null,
+   "e0=0.2|rms<=0.3": null,
+   "e0=0.2|rms<=0.1": null,
+   "e0=0.2|rms<=0.03": null,
+   "e0=0.2|rms<=0.01": null,
+   "e0=0.2|peak<=c8": "s11:1392",
+   "e0=0.2|peak<=c14": "s11:1392",
+   "e0=0.2|peak<=c24": "s10:1117"
+  },
+  "PSEC_U[U]": {
+   "e0=0.3|rms<=1.2062": "s11:932",
+   "e0=0.3|rms<=0.9101": "s10:1046",
+   "e0=0.3|rms<=0.617": "s11:1056",
+   "e0=0.3|rms<=0.5431": "s10:1062",
+   "e0=0.3|rms<=0.3": "s11:847",
+   "e0=0.3|rms<=0.1": null,
+   "e0=0.3|rms<=0.03": null,
+   "e0=0.3|rms<=0.01": null,
+   "e0=0.3|peak<=c8": "s11:1011",
+   "e0=0.3|peak<=c14": "s11:961",
+   "e0=0.3|peak<=c24": "s10:446",
+   "e0=0.1|rms<=1.2062": "s11:955",
+   "e0=0.1|rms<=0.9101": "s11:824",
+   "e0=0.1|rms<=0.617": "s11:1056",
+   "e0=0.1|rms<=0.5431": "s10:849",
+   "e0=0.1|rms<=0.3": "s11:847",
+   "e0=0.1|rms<=0.1": null,
+   "e0=0.1|rms<=0.03": null,
+   "e0=0.1|rms<=0.01": null,
+   "e0=0.1|peak<=c8": "s11:847",
+   "e0=0.1|peak<=c14": "s11:1043",
+   "e0=0.1|peak<=c24": "s11:961",
+   "e0=0.5|rms<=1.2062": "s11:932",
+   "e0=0.5|rms<=0.9101": "s10:1046",
+   "e0=0.5|rms<=0.617": "s11:1056",
+   "e0=0.5|rms<=0.5431": "s10:1062",
+   "e0=0.5|rms<=0.3": "s11:847",
+   "e0=0.5|rms<=0.1": null,
+   "e0=0.5|rms<=0.03": null,
+   "e0=0.5|rms<=0.01": null,
+   "e0=0.5|peak<=c8": "s11:1011",
+   "e0=0.5|peak<=c14": "s11:961",
+   "e0=0.5|peak<=c24": "s10:446",
+   "e0=0.2|rms<=1.2062": "s11:932",
+   "e0=0.2|rms<=0.9101": "s11:824",
+   "e0=0.2|rms<=0.617": "s11:1056",
+   "e0=0.2|rms<=0.5431": "s10:1062",
+   "e0=0.2|rms<=0.3": "s11:847",
+   "e0=0.2|rms<=0.1": null,
+   "e0=0.2|rms<=0.03": null,
+   "e0=0.2|rms<=0.01": null,
+   "e0=0.2|peak<=c8": "s11:1011",
+   "e0=0.2|peak<=c14": "s11:961",
+   "e0=0.2|peak<=c24": "s10:446"
+  },
+  "TSM[U]": {
+   "e0=0.3|rms<=1.2062": "s10:705",
+   "e0=0.3|rms<=0.9101": "s10:705",
+   "e0=0.3|rms<=0.617": "s10:705",
+   "e0=0.3|rms<=0.5431": "s10:705",
+   "e0=0.3|rms<=0.3": "s11:744",
+   "e0=0.3|rms<=0.1": "s11:691",
+   "e0=0.3|rms<=0.03": "s11:579",
+   "e0=0.3|rms<=0.01": "s10:656",
+   "e0=0.3|peak<=c8": "s10:615",
+   "e0=0.3|peak<=c14": "s11:656",
+   "e0=0.3|peak<=c24": "s10:667",
+   "e0=0.1|rms<=1.2062": "s10:669",
+   "e0=0.1|rms<=0.9101": "s10:705",
+   "e0=0.1|rms<=0.617": "s10:705",
+   "e0=0.1|rms<=0.5431": "s10:705",
+   "e0=0.1|rms<=0.3": "s11:744",
+   "e0=0.1|rms<=0.1": "s11:691",
+   "e0=0.1|rms<=0.03": "s11:579",
+   "e0=0.1|rms<=0.01": "s10:656",
+   "e0=0.1|peak<=c8": "s11:560",
+   "e0=0.1|peak<=c14": "s10:615",
+   "e0=0.1|peak<=c24": "s11:656",
+   "e0=0.5|rms<=1.2062": "s10:705",
+   "e0=0.5|rms<=0.9101": "s10:705",
+   "e0=0.5|rms<=0.617": "s10:705",
+   "e0=0.5|rms<=0.5431": "s10:705",
+   "e0=0.5|rms<=0.3": "s11:744",
+   "e0=0.5|rms<=0.1": "s11:691",
+   "e0=0.5|rms<=0.03": "s11:579",
+   "e0=0.5|rms<=0.01": "s10:656",
+   "e0=0.5|peak<=c8": "s10:615",
+   "e0=0.5|peak<=c14": "s11:537",
+   "e0=0.5|peak<=c24": "s10:667",
+   "e0=0.2|rms<=1.2062": "s10:705",
+   "e0=0.2|rms<=0.9101": "s10:705",
+   "e0=0.2|rms<=0.617": "s10:705",
+   "e0=0.2|rms<=0.5431": "s10:705",
+   "e0=0.2|rms<=0.3": "s11:744",
+   "e0=0.2|rms<=0.1": "s11:691",
+   "e0=0.2|rms<=0.03": "s11:579",
+   "e0=0.2|rms<=0.01": "s10:656",
+   "e0=0.2|peak<=c8": "s10:615",
+   "e0=0.2|peak<=c14": "s11:749",
+   "e0=0.2|peak<=c24": "s10:667"
+  },
+  "NTSM[U]": {
+   "e0=0.3|rms<=1.2062": "s10:547",
+   "e0=0.3|rms<=0.9101": "s10:547",
+   "e0=0.3|rms<=0.617": null,
+   "e0=0.3|rms<=0.5431": null,
+   "e0=0.3|rms<=0.3": null,
+   "e0=0.3|rms<=0.1": null,
+   "e0=0.3|rms<=0.03": null,
+   "e0=0.3|rms<=0.01": null,
+   "e0=0.3|peak<=c8": "s11:612",
+   "e0=0.3|peak<=c14": "s10:579",
+   "e0=0.3|peak<=c24": "s11:402",
+   "e0=0.1|rms<=1.2062": "s10:713",
+   "e0=0.1|rms<=0.9101": "s10:713",
+   "e0=0.1|rms<=0.617": null,
+   "e0=0.1|rms<=0.5431": null,
+   "e0=0.1|rms<=0.3": null,
+   "e0=0.1|rms<=0.1": null,
+   "e0=0.1|rms<=0.03": null,
+   "e0=0.1|rms<=0.01": null,
+   "e0=0.1|peak<=c8": null,
+   "e0=0.1|peak<=c14": null,
+   "e0=0.1|peak<=c24": null,
+   "e0=0.5|rms<=1.2062": "s10:115",
+   "e0=0.5|rms<=0.9101": "s10:115",
+   "e0=0.5|rms<=0.617": null,
+   "e0=0.5|rms<=0.5431": null,
+   "e0=0.5|rms<=0.3": null,
+   "e0=0.5|rms<=0.1": null,
+   "e0=0.5|rms<=0.03": null,
+   "e0=0.5|rms<=0.01": null,
+   "e0=0.5|peak<=c8": "s11:696",
+   "e0=0.5|peak<=c14": "s11:624",
+   "e0=0.5|peak<=c24": "s11:407",
+   "e0=0.2|rms<=1.2062": "s10:612",
+   "e0=0.2|rms<=0.9101": "s10:612",
+   "e0=0.2|rms<=0.617": null,
+   "e0=0.2|rms<=0.5431": null,
+   "e0=0.2|rms<=0.3": null,
+   "e0=0.2|rms<=0.1": null,
+   "e0=0.2|rms<=0.03": null,
+   "e0=0.2|rms<=0.01": null,
+   "e0=0.2|peak<=c8": null,
+   "e0=0.2|peak<=c14": "s11:428",
+   "e0=0.2|peak<=c24": "s10:579"
+  }
+ },
+ "studies": {
+  "main": {
+   "scenarios": [
+    "S1",
+    "S2",
+    "S4"
+   ],
+   "e0": [
+    0.1,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "phases": "all 20",
+   "length": "e0 = 0.3: full 15 s run, Step-5 metrics (rb.analyse); other e0: 3 s transient (peak, peak time, peak axis, settle)",
+   "Ts_s": 0.0005,
+   "n_sub": 1,
+   "noise_convention": "per-sample sigma (1 mrad attitude, 5 mrad/s rate), as in the benchmark"
+  },
+  "sampling": {
+   "designs": "representative",
+   "Ts_s": [
+    0.000125,
+    0.00025,
+    0.0005,
+    0.001
+   ],
+   "plant_step_s": 0.000125,
+   "phase_indices": [
+    0,
+    4,
+    8,
+    12,
+    16
+   ],
+   "scenarios": "S1 and S4 (per-sample sigma); S4 also with the fixed-PSD convention (sigma * sqrt(0.5 ms / Ts)) for Ts != 0.5 ms",
+   "e0": [
+    0.3
+   ]
+  },
+  "noise_amp": {
+   "designs": "representative",
+   "noise_scales": [
+    0.5,
+    2.0
+   ],
+   "nominal": "main study (scale 1)",
+   "phases": "all 20 (paired seeds)",
+   "Ts_s": 0.0005,
+   "convention": "per-sample sigma scaled",
+   "e0": [
+    0.3
+   ]
+  },
+  "r2_3": {
+   "bases": [
+    "PSEC_R:s11:1362",
+    "PSEC_R:s11:1189",
+    "PSEC_U:s10:1046",
+    "PSEC_U:s11:1056",
+    "ref:PSEC"
+   ],
+   "perturbations": [
+    "alpha x 0.8",
+    "alpha x 1.25",
+    "beta x 0.8",
+    "beta x 1.25",
+    "gamma x 0.5",
+    "gamma x 2",
+    "a x 0.64",
+    "a x 1.5625"
+   ],
+   "variants": [
+    {
+     "id": "r23|PSEC_R:s11:1362|alphax0.8",
+     "base": "PSEC_R:s11:1362",
+     "family": "PSEC_R",
+     "parameter": "alpha",
+     "factor": 0.8,
+     "params": {
+      "alpha": 1.3721131204068662,
+      "beta": 12.595567718148232,
+      "gamma": 2468.6877462418734,
+      "a": 0.03001676083744128
+     },
+     "mu": 0.5455564168281853,
+     "admissible": false,
+     "flags": [],
+     "certificate": null
+    },
+    {
+     "id": "r23|PSEC_R:s11:1362|alphax1.25",
+     "base": "PSEC_R:s11:1362",
+     "family": "PSEC_R",
+     "parameter": "alpha",
+     "factor": 1.25,
+     "params": {
+      "alpha": 2.1439267506357282,
+      "beta": 12.595567718148232,
+      "gamma": 2468.6877462418734,
+      "a": 0.03001676083744128
+     },
+     "mu": 0.5455564168281853,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.5455564168281853,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 2.1439267506357282,
+      "beta": 12.595567718148232,
+      "gamma": 2468.6877462418734,
+      "weight": 0.03001676083744128
+     }
+    },
+    {
+     "id": "r23|PSEC_R:s11:1362|betax0.8",
+     "base": "PSEC_R:s11:1362",
+     "family": "PSEC_R",
+     "parameter": "beta",
+     "factor": 0.8,
+     "params": {
+      "alpha": 1.7151414005085825,
+      "beta": 10.076454174518586,
+      "gamma": 2468.6877462418734,
+      "a": 0.03001676083744128
+     },
+     "mu": 0.4364451334625484,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.4364451334625484,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 1.7151414005085825,
+      "beta": 10.076454174518586,
+      "gamma": 2468.6877462418734,
+      "weight": 0.03001676083744128
+     }
+    },
+    {
+     "id": "r23|PSEC_R:s11:1362|betax1.25",
+     "base": "PSEC_R:s11:1362",
+     "family": "PSEC_R",
+     "parameter": "beta",
+     "factor": 1.25,
+     "params": {
+      "alpha": 1.7151414005085825,
+      "beta": 15.74445964768529,
+      "gamma": 2468.6877462418734,
+      "a": 0.03001676083744128
+     },
+     "mu": 0.6819455210352318,
+     "admissible": false,
+     "flags": [],
+     "certificate": null
+    },
+    {
+     "id": "r23|PSEC_R:s11:1362|gammax0.5",
+     "base": "PSEC_R:s11:1362",
+     "family": "PSEC_R",
+     "parameter": "gamma",
+     "factor": 0.5,
+     "params": {
+      "alpha": 1.7151414005085825,
+      "beta": 12.595567718148232,
+      "gamma": 1234.3438731209367,
+      "a": 0.03001676083744128
+     },
+     "mu": 0.5455564168281853,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.5455564168281853,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 1.7151414005085825,
+      "beta": 12.595567718148232,
+      "gamma": 1234.3438731209367,
+      "weight": 0.03001676083744128
+     }
+    },
+    {
+     "id": "r23|PSEC_R:s11:1362|gammax2",
+     "base": "PSEC_R:s11:1362",
+     "family": "PSEC_R",
+     "parameter": "gamma",
+     "factor": 2.0,
+     "params": {
+      "alpha": 1.7151414005085825,
+      "beta": 12.595567718148232,
+      "gamma": 4937.375492483747,
+      "a": 0.03001676083744128
+     },
+     "mu": 0.5455564168281853,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.5455564168281853,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 1.7151414005085825,
+      "beta": 12.595567718148232,
+      "gamma": 4937.375492483747,
+      "weight": 0.03001676083744128
+     }
+    },
+    {
+     "id": "r23|PSEC_R:s11:1362|ax0.64",
+     "base": "PSEC_R:s11:1362",
+     "family": "PSEC_R",
+     "parameter": "a",
+     "factor": 0.64,
+     "params": {
+      "alpha": 1.7151414005085825,
+      "beta": 12.595567718148232,
+      "gamma": 2468.6877462418734,
+      "a": 0.01921072693596242
+     },
+     "mu": 0.4364451334625483,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.4364451334625483,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 1.7151414005085825,
+      "beta": 12.595567718148232,
+      "gamma": 2468.6877462418734,
+      "weight": 0.01921072693596242
+     }
+    },
+    {
+     "id": "r23|PSEC_R:s11:1362|ax1.5625",
+     "base": "PSEC_R:s11:1362",
+     "family": "PSEC_R",
+     "parameter": "a",
+     "factor": 1.5625,
+     "params": {
+      "alpha": 1.7151414005085825,
+      "beta": 12.595567718148232,
+      "gamma": 2468.6877462418734,
+      "a": 0.046901188808502
+     },
+     "mu": 0.6819455210352318,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.6819455210352318,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 1.7151414005085825,
+      "beta": 12.595567718148232,
+      "gamma": 2468.6877462418734,
+      "weight": 0.046901188808502
+     }
+    },
+    {
+     "id": "r23|PSEC_R:s11:1189|alphax0.8",
+     "base": "PSEC_R:s11:1189",
+     "family": "PSEC_R",
+     "parameter": "alpha",
+     "factor": 0.8,
+     "params": {
+      "alpha": 14.00022468045354,
+      "beta": 6.497055817209184,
+      "gamma": 1788.6739311621502,
+      "a": 0.095064901601115
+     },
+     "mu": 0.500802753516473,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.500802753516473,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 14.00022468045354,
+      "beta": 6.497055817209184,
+      "gamma": 1788.6739311621502,
+      "weight": 0.095064901601115
+     }
+    },
+    {
+     "id": "r23|PSEC_R:s11:1189|alphax1.25",
+     "base": "PSEC_R:s11:1189",
+     "family": "PSEC_R",
+     "parameter": "alpha",
+     "factor": 1.25,
+     "params": {
+      "alpha": 21.875351063208655,
+      "beta": 6.497055817209184,
+      "gamma": 1788.6739311621502,
+      "a": 0.095064901601115
+     },
+     "mu": 0.500802753516473,
+     "admissible": true,
+     "flags": [
+      "alpha + beta above tier cap"
+     ],
+     "certificate": {
+      "mu": 0.500802753516473,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 21.875351063208655,
+      "beta": 6.497055817209184,
+      "gamma": 1788.6739311621502,
+      "weight": 0.095064901601115
+     }
+    },
+    {
+     "id": "r23|PSEC_R:s11:1189|betax0.8",
+     "base": "PSEC_R:s11:1189",
+     "family": "PSEC_R",
+     "parameter": "beta",
+     "factor": 0.8,
+     "params": {
+      "alpha": 17.500280850566924,
+      "beta": 5.197644653767348,
+      "gamma": 1788.6739311621502,
+      "a": 0.095064901601115
+     },
+     "mu": 0.4006422028131784,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.4006422028131784,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 17.500280850566924,
+      "beta": 5.197644653767348,
+      "gamma": 1788.6739311621502,
+      "weight": 0.095064901601115
+     }
+    },
+    {
+     "id": "r23|PSEC_R:s11:1189|betax1.25",
+     "base": "PSEC_R:s11:1189",
+     "family": "PSEC_R",
+     "parameter": "beta",
+     "factor": 1.25,
+     "params": {
+      "alpha": 17.500280850566924,
+      "beta": 8.12131977151148,
+      "gamma": 1788.6739311621502,
+      "a": 0.095064901601115
+     },
+     "mu": 0.6260034418955912,
+     "admissible": true,
+     "flags": [
+      "alpha + beta above tier cap"
+     ],
+     "certificate": {
+      "mu": 0.6260034418955912,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 17.500280850566924,
+      "beta": 8.12131977151148,
+      "gamma": 1788.6739311621502,
+      "weight": 0.095064901601115
+     }
+    },
+    {
+     "id": "r23|PSEC_R:s11:1189|gammax0.5",
+     "base": "PSEC_R:s11:1189",
+     "family": "PSEC_R",
+     "parameter": "gamma",
+     "factor": 0.5,
+     "params": {
+      "alpha": 17.500280850566924,
+      "beta": 6.497055817209184,
+      "gamma": 894.3369655810751,
+      "a": 0.095064901601115
+     },
+     "mu": 0.500802753516473,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.500802753516473,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 17.500280850566924,
+      "beta": 6.497055817209184,
+      "gamma": 894.3369655810751,
+      "weight": 0.095064901601115
+     }
+    },
+    {
+     "id": "r23|PSEC_R:s11:1189|gammax2",
+     "base": "PSEC_R:s11:1189",
+     "family": "PSEC_R",
+     "parameter": "gamma",
+     "factor": 2.0,
+     "params": {
+      "alpha": 17.500280850566924,
+      "beta": 6.497055817209184,
+      "gamma": 3577.3478623243004,
+      "a": 0.095064901601115
+     },
+     "mu": 0.500802753516473,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.500802753516473,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 17.500280850566924,
+      "beta": 6.497055817209184,
+      "gamma": 3577.3478623243004,
+      "weight": 0.095064901601115
+     }
+    },
+    {
+     "id": "r23|PSEC_R:s11:1189|ax0.64",
+     "base": "PSEC_R:s11:1189",
+     "family": "PSEC_R",
+     "parameter": "a",
+     "factor": 0.64,
+     "params": {
+      "alpha": 17.500280850566924,
+      "beta": 6.497055817209184,
+      "gamma": 1788.6739311621502,
+      "a": 0.0608415370247136
+     },
+     "mu": 0.40064220281317836,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.40064220281317836,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 17.500280850566924,
+      "beta": 6.497055817209184,
+      "gamma": 1788.6739311621502,
+      "weight": 0.0608415370247136
+     }
+    },
+    {
+     "id": "r23|PSEC_R:s11:1189|ax1.5625",
+     "base": "PSEC_R:s11:1189",
+     "family": "PSEC_R",
+     "parameter": "a",
+     "factor": 1.5625,
+     "params": {
+      "alpha": 17.500280850566924,
+      "beta": 6.497055817209184,
+      "gamma": 1788.6739311621502,
+      "a": 0.1485389087517422
+     },
+     "mu": 0.6260034418955912,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.6260034418955912,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 17.500280850566924,
+      "beta": 6.497055817209184,
+      "gamma": 1788.6739311621502,
+      "weight": 0.1485389087517422
+     }
+    },
+    {
+     "id": "r23|PSEC_U:s10:1046|alphax0.8",
+     "base": "PSEC_U:s10:1046",
+     "family": "PSEC_U",
+     "parameter": "alpha",
+     "factor": 0.8,
+     "params": {
+      "alpha": 1.4243296843022109,
+      "beta": 14.126584575418383,
+      "gamma": 118.22900366967112,
+      "a": 0.010524521442799193
+     },
+     "mu": 0.3623083650600165,
+     "admissible": false,
+     "flags": [],
+     "certificate": null
+    },
+    {
+     "id": "r23|PSEC_U:s10:1046|alphax1.25",
+     "base": "PSEC_U:s10:1046",
+     "family": "PSEC_U",
+     "parameter": "alpha",
+     "factor": 1.25,
+     "params": {
+      "alpha": 2.2255151317222044,
+      "beta": 14.126584575418383,
+      "gamma": 118.22900366967112,
+      "a": 0.010524521442799193
+     },
+     "mu": 0.3623083650600165,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.3623083650600165,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 2.2255151317222044,
+      "beta": 14.126584575418383,
+      "gamma": 118.22900366967112,
+      "weight": 0.010524521442799193
+     }
+    },
+    {
+     "id": "r23|PSEC_U:s10:1046|betax0.8",
+     "base": "PSEC_U:s10:1046",
+     "family": "PSEC_U",
+     "parameter": "beta",
+     "factor": 0.8,
+     "params": {
+      "alpha": 1.7804121053777635,
+      "beta": 11.301267660334707,
+      "gamma": 118.22900366967112,
+      "a": 0.010524521442799193
+     },
+     "mu": 0.2898466920480133,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.2898466920480133,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 1.7804121053777635,
+      "beta": 11.301267660334707,
+      "gamma": 118.22900366967112,
+      "weight": 0.010524521442799193
+     }
+    },
+    {
+     "id": "r23|PSEC_U:s10:1046|betax1.25",
+     "base": "PSEC_U:s10:1046",
+     "family": "PSEC_U",
+     "parameter": "beta",
+     "factor": 1.25,
+     "params": {
+      "alpha": 1.7804121053777635,
+      "beta": 17.65823071927298,
+      "gamma": 118.22900366967112,
+      "a": 0.010524521442799193
+     },
+     "mu": 0.4528854563250207,
+     "admissible": false,
+     "flags": [],
+     "certificate": null
+    },
+    {
+     "id": "r23|PSEC_U:s10:1046|gammax0.5",
+     "base": "PSEC_U:s10:1046",
+     "family": "PSEC_U",
+     "parameter": "gamma",
+     "factor": 0.5,
+     "params": {
+      "alpha": 1.7804121053777635,
+      "beta": 14.126584575418383,
+      "gamma": 59.11450183483556,
+      "a": 0.010524521442799193
+     },
+     "mu": 0.3623083650600165,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.3623083650600165,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 1.7804121053777635,
+      "beta": 14.126584575418383,
+      "gamma": 59.11450183483556,
+      "weight": 0.010524521442799193
+     }
+    },
+    {
+     "id": "r23|PSEC_U:s10:1046|gammax2",
+     "base": "PSEC_U:s10:1046",
+     "family": "PSEC_U",
+     "parameter": "gamma",
+     "factor": 2.0,
+     "params": {
+      "alpha": 1.7804121053777635,
+      "beta": 14.126584575418383,
+      "gamma": 236.45800733934223,
+      "a": 0.010524521442799193
+     },
+     "mu": 0.3623083650600165,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.3623083650600165,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 1.7804121053777635,
+      "beta": 14.126584575418383,
+      "gamma": 236.45800733934223,
+      "weight": 0.010524521442799193
+     }
+    },
+    {
+     "id": "r23|PSEC_U:s10:1046|ax0.64",
+     "base": "PSEC_U:s10:1046",
+     "family": "PSEC_U",
+     "parameter": "a",
+     "factor": 0.64,
+     "params": {
+      "alpha": 1.7804121053777635,
+      "beta": 14.126584575418383,
+      "gamma": 118.22900366967112,
+      "a": 0.006735693723391484
+     },
+     "mu": 0.2898466920480133,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.2898466920480133,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 1.7804121053777635,
+      "beta": 14.126584575418383,
+      "gamma": 118.22900366967112,
+      "weight": 0.006735693723391484
+     }
+    },
+    {
+     "id": "r23|PSEC_U:s10:1046|ax1.5625",
+     "base": "PSEC_U:s10:1046",
+     "family": "PSEC_U",
+     "parameter": "a",
+     "factor": 1.5625,
+     "params": {
+      "alpha": 1.7804121053777635,
+      "beta": 14.126584575418383,
+      "gamma": 118.22900366967112,
+      "a": 0.01644456475437374
+     },
+     "mu": 0.4528854563250207,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.4528854563250207,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 1.7804121053777635,
+      "beta": 14.126584575418383,
+      "gamma": 118.22900366967112,
+      "weight": 0.01644456475437374
+     }
+    },
+    {
+     "id": "r23|PSEC_U:s11:1056|alphax0.8",
+     "base": "PSEC_U:s11:1056",
+     "family": "PSEC_U",
+     "parameter": "alpha",
+     "factor": 0.8,
+     "params": {
+      "alpha": 2.436187577545643,
+      "beta": 22.30809907540679,
+      "gamma": 2159.9942752847733,
+      "a": 0.0013193851529678313
+     },
+     "mu": 0.20257617640309036,
+     "admissible": false,
+     "flags": [],
+     "certificate": null
+    },
+    {
+     "id": "r23|PSEC_U:s11:1056|alphax1.25",
+     "base": "PSEC_U:s11:1056",
+     "family": "PSEC_U",
+     "parameter": "alpha",
+     "factor": 1.25,
+     "params": {
+      "alpha": 3.806543089915067,
+      "beta": 22.30809907540679,
+      "gamma": 2159.9942752847733,
+      "a": 0.0013193851529678313
+     },
+     "mu": 0.20257617640309036,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.20257617640309036,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 3.806543089915067,
+      "beta": 22.30809907540679,
+      "gamma": 2159.9942752847733,
+      "weight": 0.0013193851529678313
+     }
+    },
+    {
+     "id": "r23|PSEC_U:s11:1056|betax0.8",
+     "base": "PSEC_U:s11:1056",
+     "family": "PSEC_U",
+     "parameter": "beta",
+     "factor": 0.8,
+     "params": {
+      "alpha": 3.0452344719320537,
+      "beta": 17.846479260325435,
+      "gamma": 2159.9942752847733,
+      "a": 0.0013193851529678313
+     },
+     "mu": 0.1620609411224723,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.1620609411224723,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 3.0452344719320537,
+      "beta": 17.846479260325435,
+      "gamma": 2159.9942752847733,
+      "weight": 0.0013193851529678313
+     }
+    },
+    {
+     "id": "r23|PSEC_U:s11:1056|betax1.25",
+     "base": "PSEC_U:s11:1056",
+     "family": "PSEC_U",
+     "parameter": "beta",
+     "factor": 1.25,
+     "params": {
+      "alpha": 3.0452344719320537,
+      "beta": 27.885123844258487,
+      "gamma": 2159.9942752847733,
+      "a": 0.0013193851529678313
+     },
+     "mu": 0.25322022050386295,
+     "admissible": false,
+     "flags": [],
+     "certificate": null
+    },
+    {
+     "id": "r23|PSEC_U:s11:1056|gammax0.5",
+     "base": "PSEC_U:s11:1056",
+     "family": "PSEC_U",
+     "parameter": "gamma",
+     "factor": 0.5,
+     "params": {
+      "alpha": 3.0452344719320537,
+      "beta": 22.30809907540679,
+      "gamma": 1079.9971376423866,
+      "a": 0.0013193851529678313
+     },
+     "mu": 0.20257617640309036,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.20257617640309036,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 3.0452344719320537,
+      "beta": 22.30809907540679,
+      "gamma": 1079.9971376423866,
+      "weight": 0.0013193851529678313
+     }
+    },
+    {
+     "id": "r23|PSEC_U:s11:1056|gammax2",
+     "base": "PSEC_U:s11:1056",
+     "family": "PSEC_U",
+     "parameter": "gamma",
+     "factor": 2.0,
+     "params": {
+      "alpha": 3.0452344719320537,
+      "beta": 22.30809907540679,
+      "gamma": 4319.9885505695465,
+      "a": 0.0013193851529678313
+     },
+     "mu": 0.20257617640309036,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.20257617640309036,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 3.0452344719320537,
+      "beta": 22.30809907540679,
+      "gamma": 4319.9885505695465,
+      "weight": 0.0013193851529678313
+     }
+    },
+    {
+     "id": "r23|PSEC_U:s11:1056|ax0.64",
+     "base": "PSEC_U:s11:1056",
+     "family": "PSEC_U",
+     "parameter": "a",
+     "factor": 0.64,
+     "params": {
+      "alpha": 3.0452344719320537,
+      "beta": 22.30809907540679,
+      "gamma": 2159.9942752847733,
+      "a": 0.000844406497899412
+     },
+     "mu": 0.16206094112247227,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.16206094112247227,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 3.0452344719320537,
+      "beta": 22.30809907540679,
+      "gamma": 2159.9942752847733,
+      "weight": 0.000844406497899412
+     }
+    },
+    {
+     "id": "r23|PSEC_U:s11:1056|ax1.5625",
+     "base": "PSEC_U:s11:1056",
+     "family": "PSEC_U",
+     "parameter": "a",
+     "factor": 1.5625,
+     "params": {
+      "alpha": 3.0452344719320537,
+      "beta": 22.30809907540679,
+      "gamma": 2159.9942752847733,
+      "a": 0.0020615393015122364
+     },
+     "mu": 0.2532202205038629,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.2532202205038629,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.5,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": true
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 3.0452344719320537,
+      "beta": 22.30809907540679,
+      "gamma": 2159.9942752847733,
+      "weight": 0.0020615393015122364
+     }
+    },
+    {
+     "id": "r23|ref:PSEC|alphax0.8",
+     "base": "ref:PSEC",
+     "family": "PSEC_ref",
+     "parameter": "alpha",
+     "factor": 0.8,
+     "params": {
+      "alpha": 6.4,
+      "beta": 16.0,
+      "gamma": 168.0,
+      "a": 0.04
+     },
+     "mu": 0.8,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.8,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.2,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": false,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 6.4,
+      "beta": 16.0,
+      "gamma": 168.0,
+      "weight": 0.04
+     }
+    },
+    {
+     "id": "r23|ref:PSEC|alphax1.25",
+     "base": "ref:PSEC",
+     "family": "PSEC_ref",
+     "parameter": "alpha",
+     "factor": 1.25,
+     "params": {
+      "alpha": 10.0,
+      "beta": 16.0,
+      "gamma": 168.0,
+      "a": 0.04
+     },
+     "mu": 0.8,
+     "admissible": true,
+     "flags": [
+      "alpha + beta above tier cap"
+     ],
+     "certificate": {
+      "mu": 0.8,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.2,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": false,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 10.0,
+      "beta": 16.0,
+      "gamma": 168.0,
+      "weight": 0.04
+     }
+    },
+    {
+     "id": "r23|ref:PSEC|betax0.8",
+     "base": "ref:PSEC",
+     "family": "PSEC_ref",
+     "parameter": "beta",
+     "factor": 0.8,
+     "params": {
+      "alpha": 8.0,
+      "beta": 12.8,
+      "gamma": 168.0,
+      "a": 0.04
+     },
+     "mu": 0.6400000000000001,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.6400000000000001,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 8.0,
+      "beta": 12.8,
+      "gamma": 168.0,
+      "weight": 0.04
+     }
+    },
+    {
+     "id": "r23|ref:PSEC|betax1.25",
+     "base": "ref:PSEC",
+     "family": "PSEC_ref",
+     "parameter": "beta",
+     "factor": 1.25,
+     "params": {
+      "alpha": 8.0,
+      "beta": 20.0,
+      "gamma": 168.0,
+      "a": 0.04
+     },
+     "mu": 1.0,
+     "admissible": false,
+     "flags": [
+      "mu > 0.8 (outside search restriction)",
+      "alpha + beta above tier cap"
+     ],
+     "certificate": null
+    },
+    {
+     "id": "r23|ref:PSEC|gammax0.5",
+     "base": "ref:PSEC",
+     "family": "PSEC_ref",
+     "parameter": "gamma",
+     "factor": 0.5,
+     "params": {
+      "alpha": 8.0,
+      "beta": 16.0,
+      "gamma": 84.0,
+      "a": 0.04
+     },
+     "mu": 0.8,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.8,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.2,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": false,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 8.0,
+      "beta": 16.0,
+      "gamma": 84.0,
+      "weight": 0.04
+     }
+    },
+    {
+     "id": "r23|ref:PSEC|gammax2",
+     "base": "ref:PSEC",
+     "family": "PSEC_ref",
+     "parameter": "gamma",
+     "factor": 2.0,
+     "params": {
+      "alpha": 8.0,
+      "beta": 16.0,
+      "gamma": 336.0,
+      "a": 0.04
+     },
+     "mu": 0.8,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.8,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.2,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": false,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 8.0,
+      "beta": 16.0,
+      "gamma": 336.0,
+      "weight": 0.04
+     }
+    },
+    {
+     "id": "r23|ref:PSEC|ax0.64",
+     "base": "ref:PSEC",
+     "family": "PSEC_ref",
+     "parameter": "a",
+     "factor": 0.64,
+     "params": {
+      "alpha": 8.0,
+      "beta": 16.0,
+      "gamma": 168.0,
+      "a": 0.0256
+     },
+     "mu": 0.64,
+     "admissible": true,
+     "flags": [],
+     "certificate": {
+      "mu": 0.64,
+      "scalar_condition": true,
+      "euler_certified_equal_angle_tilt_up_to_rad": 0.3,
+      "euler_certified_at": {
+       "0.0": true,
+       "0.1": true,
+       "0.2": true,
+       "0.3": true,
+       "0.5": false
+      }
+     },
+     "surface": {
+      "type": "psec_params",
+      "alpha": 8.0,
+      "beta": 16.0,
+      "gamma": 168.0,
+      "weight": 0.0256
+     }
+    },
+    {
+     "id": "r23|ref:PSEC|ax1.5625",
+     "base": "ref:PSEC",
+     "family": "PSEC_ref",
+     "parameter": "a",
+     "factor": 1.5625,
+     "params": {
+      "alpha": 8.0,
+      "beta": 16.0,
+      "gamma": 168.0,
+      "a": 0.0625
+     },
+     "mu": 1.0,
+     "admissible": false,
+     "flags": [
+      "mu > 0.8 (outside search restriction)"
+     ],
+     "certificate": null
+    }
+   ],
+   "e0": [
+    0.1,
+    0.3,
+    0.5
+   ],
+   "phase_indices": [
+    0,
+    4,
+    8,
+    12,
+    16
+   ],
+   "scenario": "S1",
+   "baseline": "main-study runs of the same base design at the same phases",
+   "rule": "one-at-a-time; inadmissible perturbations (alpha <= beta/8 or mu >= 1) are recorded, not simulated; search-restriction exceedances are flagged"
+  },
+  "r1_3": {
+   "variants": [
+    {
+     "overrides": {
+      "kp_pos": 4.0
+     }
+    },
+    {
+     "overrides": {
+      "kp_pos": 9.0
+     }
+    },
+    {
+     "overrides": {
+      "kd_pos": 3.0
+     }
+    },
+    {
+     "overrides": {
+      "kd_pos": 5.0
+     }
+    }
+   ],
+   "nominal": "kp = 6, kd = 4 (main study)",
+   "designs": "representative",
+   "e0": [
+    0.1,
+    0.3,
+    0.5
+   ],
+   "phase_indices": [
+    0,
+    4,
+    8,
+    12,
+    16
+   ],
+   "scenario": "S1"
+  },
+  "r2_1": {
+   "variants": [
+    {
+     "dist_scale": 1.25
+    },
+    {
+     "dist_scale": 1.5
+    },
+    {
+     "overrides": {
+      "eta_att": 2.5
+     }
+    },
+    {
+     "overrides": {
+      "eta_att": 5.0
+     }
+    }
+   ],
+   "nominal": "disturbance scale 1, eta = 3.5 (main study)",
+   "designs": "representative",
+   "e0": [
+    0.1,
+    0.3,
+    0.5
+   ],
+   "phase_indices": [
+    0,
+    4,
+    8,
+    12,
+    16
+   ],
+   "scenario": "S1",
+   "meaning": "disturbance x1.25 / x1.5 = the design bound D is underestimated by 20 % / 33 %; eta 2.5 / 5.0 = under / over-designed switching gain"
+  }
+ },
+ "metrics": {
+  "true_rms": "true attitude-error RMS on [10, 15) s, mrad (e0 = 0.3 runs)",
+  "peak": "max |commanded torque| over axes, t in [0, 3] s, mN.m; mean and worst (max) over the 20 holdout phases (S4: phase-seed pairs)",
+  "settle": "last sample with ||e_true|| > 2 % of ||e(0)||, + 1 sample",
+  "peak_time": "time of the peak sample",
+  "hf_spectral": "leakage-free commanded-torque band RMS on [11, 15) s: hp10, hp50 (per axis, pooled)",
+  "noise_induced_torque": "S4: sd of tau - tau_cf (same law on the true state) on [10, 15) s, per axis, pooled",
+  "boundary_layer": "fraction of steady samples with |sigma| > phi, sign flips and traverses per second, exits after first entry (true sigma)",
+  "reaching_residual_and_certificate": "S1 exact-law runs: |d sigma/dt - (-K sigma - eta sat - lambda W d)| p99 and the reaching-condition margins (pre-/post-layer-entry minima) including that residual; conditional on the assumed bound D",
+  "cap_floor": "fraction of samples where the implemented law differs from the ideal surface law (TSM cap, NTSM floor)"
+ },
+ "reporting_rules": {
+  "no_reselection": "the 37 designs, the representative set and the matched map are frozen here; holdout results never change them",
+  "settle_filter": "primary: holdout-feasible = settle <= 3.0 s for every e0 and every phase in S1; reported as well with no filter and with 2.0 s and 1.5 s, by family and scenario",
+  "statistics": "per design, scenario and e0: mean, sd, min and max (worst) over the 20 phases; paired differences between designs over the same 20 phase(-seed) pairs with t-based 95 % intervals and sign counts",
+  "matched_tables": "frozen model-selection map evaluated on the holdout; whether each selected design still attains its level on the holdout is reported; selections not carried to the holdout (cap of 8) are marked",
+  "claims": "only holdout results support validated statements; model-selection and training results are labelled as such; commanded torque only; no actuator-torque claim; no 33x chattering claim",
+  "optimizer_seeds": "two search seeds are not evidence of global convergence"
+ },
+ "integrity": {
+  "archive": "every run (ok or failed) is one JSONL line with its full spec",
+  "replay": "10 random holdout runs re-evaluated and compared field by field (timing excluded)",
+  "manifests": "sha256 of protocol, code, outputs; frozen evidence re-verified"
+ },
+ "execution": {
+  "workers": 4,
+  "batch": 40,
+  "jobs": "<= 100 min each, resumable"
+ },
+ "code_files": [
+  "holdout_sim.py",
+  "run_holdout.py",
+  "run_rebaseline.py",
+  "opt_eval.py",
+  "controller.py",
+  "exact_kinematics.py",
+  "psec_surface.py",
+  "baselines.py",
+  "benchmark.py"
+ ],
+ "code_sha256": {
+  "holdout_sim.py": "5df09cacbc5edbb786e87c358a8378ec989b84fcde10e9cd024cde3aa6acf751",
+  "run_holdout.py": "312a39250526ba9afe229e79ac0ac1fb5f535f104db2e8ca7af6cb35d26fe532",
+  "run_rebaseline.py": "ace1a967a8e7739a8e16270804474e8ba6f3c6adaa3b664b467691dfd8264b2a",
+  "opt_eval.py": "ee3e2567e67ab5e7e9cd717c981699f75b1fb7806b6b8c1583c0a57af89fb794",
+  "controller.py": "a4ea05e94cf4cb6ac201c425775d7577b12bce8a7c931a152c47e9613427ec21",
+  "exact_kinematics.py": "4fdd321718eb438b5c5f689e67d8301749a1126fde1adbaa7f82959c943a0ea3",
+  "psec_surface.py": "c3bbe6cc7158539814d32bb554e025a5652df5c658fd16e5b26f211bfef1cff6",
+  "baselines.py": "efa2ff939d1ca8b5d70c7119a39877cf8107ec1334e92db9068fe3640e5aa244",
+  "benchmark.py": "14f4762033db139b4c1a11789d1954d096789f4685e36747825282a5013bf875"
+ }
+}
